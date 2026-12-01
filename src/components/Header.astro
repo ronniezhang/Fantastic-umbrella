@@ -20,15 +20,8 @@ const active = (href) => path === href || path.startsWith(href);
 <header class="site-header">
   <div class="wrap header-inner">
     <a class="brand" href={L('/')}>
-      <img
-        class="brand-logo"
-        src="/images/brand/fantastic-logo-red.png"
-        width="2739"
-        height="1237"
-        alt=""
-        decoding="async"
-      />
-      <span class="sr-only">Fantastic Umbrella</span>
+      <img class="brand-mark" src="/favicon.svg" width="32" height="32" alt="" decoding="async" />
+      <span class="brand-name">Fantastic<span class="brand-accent">Umbrella</span></span>
     </a>
     <nav class="site-nav" aria-label={t.nav.mainNav}>
       {links.map((l) => (
