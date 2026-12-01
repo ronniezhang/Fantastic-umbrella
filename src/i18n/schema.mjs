@@ -79,3 +79,22 @@ export function productSchema(locale, product, name, description) {
     manufacturer: { '@id': ORG_ID },
   };
 }
+
+/**
+ * AboutPage node for the five-locale brand-history page. The description is
+ * taken from the page's own visible intro paragraph, so the structured data
+ * can never drift away from the copy a human or an answer engine reads.
+ */
+export function aboutPageSchema(locale, title, description) {
+  const url = `${SITE}${localePath(locale, '/our-story/')}`;
+  return {
+    '@type': 'AboutPage',
+    '@id': `${url}#webpage`,
+    url,
+    name: cleanText(title),
+    description: cleanText(description),
+    inLanguage: locale,
+    isPartOf: { '@id': WEBSITE_ID },
+    about: { '@id': ORG_ID },
+  };
+}

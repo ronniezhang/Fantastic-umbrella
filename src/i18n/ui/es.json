@@ -6,6 +6,7 @@
     "disambiguating": "Fabricante de paraguas de lluvia de mano con sede en Guangzhou (China) que atiende programas mayoristas y promocionales."
   },
   "nav": {
+    "story": "Nuestra historia",
     "products": "Productos",
     "services": "Servicios OEM y ODM",
     "shipping": "Envío y entrega",
@@ -161,6 +162,7 @@
     "tagline": "Fantastic Umbrella · paraguas compactos y plegables a medida"
   },
   "seo": {
+    "our-story": { "title": "Nuestra historia | Del estampado al paraguas a medida", "description": "Desde abril de 2010 imprimíamos telas para paraguas en un taller digital de Guangzhou. La entidad actual se registró el 31 de julio de 2017." },
     "home": { "title": "Fabricante de paraguas compactos a medida | Fantastic Umbrella", "description": "Fabricante OEM/ODM en Guangzhou de paraguas de lluvia compactos, plegables y rectos. Diseño, muestreo, producción e inspección en una sola cadena de suministro para compradores B2B." },
     "contact": { "title": "Contacto | Fabricante OEM de paraguas de lluvia a medida", "description": "Envíenos una consulta sobre paraguas compactos, plegables o rectos a medida. Indíquenos sus especificaciones y la cantidad para recibir un presupuesto por escrito." },
     "services": { "title": "Servicios OEM y ODM | Fabricante de paraguas a medida", "description": "Impresión digital, muestreo, marca propia y control de calidad en una sola cadena de suministro. Descubra nuestras capacidades OEM/ODM para paraguas de mano a medida." },

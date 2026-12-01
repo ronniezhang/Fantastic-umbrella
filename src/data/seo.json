@@ -24,5 +24,9 @@
   "product-template": {
     "title": "{{Product Name}} | Custom Umbrella OEM Supplier",
     "description": "{{Product Name}} — custom printing, {{Size}} and {{Frame}} options. MOQ {{X}} pcs, lead time {{X}} days. Request a quote for your market."
+  },
+  "our-story": {
+    "title": "Our Story | From Canopy Printing to Custom Umbrellas",
+    "description": "Began in April 2010 as a Guangzhou digital-printing workshop printing umbrella canopies. The present legal entity was registered on 31 July 2017."
   }
 }

@@ -5,7 +5,7 @@ import pages from '../../data/pages.json';
 import { DEFAULT_LOCALE } from '../../i18n/config.mjs';
 import { pageTexts, pageTitle } from '../../i18n/dict.mjs';
 import { localizeHtml, localizeLinks } from '../../i18n/html.mjs';
-import { faqSchema } from '../../i18n/schema.mjs';
+import { faqSchema, aboutPageSchema } from '../../i18n/schema.mjs';
 import enPages from '../../i18n/pages/en.json';
 
 const { locale = DEFAULT_LOCALE, slug } = Astro.props;
@@ -29,8 +29,15 @@ const heading = pageTitle(locale, slug) || page.title;
 const faqNode = page.slug === 'faqs'
   ? faqSchema(locale, enPages.pages.faqs.texts, translated)
   : null;
+
+// The brand-history page exposes its visible intro as an AboutPage node, so
+// answer engines can attach the two-register company history to the Organization.
+const aboutNode = page.slug === 'our-story'
+  ? aboutPageSchema(locale, heading, translated[1] || heading)
+  : null;
+const extraNodes = [faqNode, aboutNode].filter(Boolean);
 ---
-<Base seoKey={page.slug} path={`/${page.slug}/`} locale={locale} structuredData={faqNode ? [faqNode] : []}>
+<Base seoKey={page.slug} path={`/${page.slug}/`} locale={locale} structuredData={extraNodes}>
   <article class="wrap prose">
     {!hasH1 && <h1 set:html={heading} />}
     <div set:html={parts[0]} />

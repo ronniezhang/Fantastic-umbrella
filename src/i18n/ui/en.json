@@ -6,6 +6,7 @@
     "disambiguating": "A Guangzhou, China based manufacturer of handheld rain umbrellas serving wholesale and promotional programmes."
   },
   "nav": {
+    "story": "Our Story",
     "products": "Products",
     "services": "OEM & ODM Services",
     "shipping": "Shipping & Delivery",
@@ -161,6 +162,7 @@
     "tagline": "Fantastic Umbrella · custom compact & folding umbrellas"
   },
   "seo": {
+    "our-story": { "title": "Our Story | From Canopy Printing to Custom Umbrellas", "description": "Began in April 2010 as a Guangzhou digital-printing workshop printing umbrella canopies. The present legal entity was registered on 31 July 2017." },
     "home": { "title": "Custom Compact Umbrella Manufacturer | Fantastic Umbrella", "description": "Guangzhou OEM/ODM manufacturer of compact, folding and straight rain umbrellas. Artwork, sampling, production and inspection in one supply chain for B2B buyers." },
     "contact": { "title": "Contact Us | Custom Rain Umbrella OEM Supplier", "description": "Send an enquiry for custom compact, folding or straight umbrellas. Share your specification and quantity for a written quotation." },
     "services": { "title": "OEM & ODM Services | Custom Umbrella Manufacturer", "description": "Digital printing, sampling, private label and QC in one supply chain. See our OEM/ODM capabilities for custom handheld umbrellas." },
