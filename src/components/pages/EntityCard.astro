@@ -1,0 +1,36 @@
+---
+/**
+ * Verified legal-entity details at the foot of the five-locale Our Story page.
+ *
+ * The Chinese registered name and the predecessor's full Chinese name are
+ * deliberately NOT dropped into a running English/Spanish/French/German
+ * sentence. They are presented as labelled data with lang="zh-CN" so both
+ * people and answer engines can tell a legal name from unreadable noise.
+ * The same names also live in Organization.legalName / additionalProperty
+ * (JSON-LD, on every page) and in the fully Chinese /zh/our-story/ page.
+ */
+import { ui } from '../../i18n/dict.mjs';
+import { DEFAULT_LOCALE } from '../../i18n/config.mjs';
+
+const { locale = DEFAULT_LOCALE } = Astro.props;
+const card = ui(locale).entityCard;
+const rows = [
+  { key: 'trading', zh: false },
+  { key: 'legal', zh: true },
+  { key: 'predecessor', zh: true },
+  { key: 'code', zh: false },
+];
+---
+<section class="entity-card" aria-labelledby="entity-card-title">
+  <h2 id="entity-card-title">{card.title}</h2>
+  <p>{card.intro}</p>
+  <dl class="entity-card-list">
+    {rows.map(({ key, zh }) => (
+      <Fragment>
+        <dt>{card.labels[key]}</dt>
+        <dd lang={zh ? 'zh-CN' : undefined}>{card.values[key]}</dd>
+      </Fragment>
+    ))}
+  </dl>
+  <p class="entity-card-note">{card.footnote}</p>
+</section>

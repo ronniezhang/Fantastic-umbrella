@@ -52,16 +52,34 @@
     "supplyTitle": "One supply chain, from artwork to shipment",
     "supplyBody": "We started in digital printing and grew into full custom manufacturing. That means print, construction and finishing are managed together rather than handed between suppliers.",
     "capabilities": [
-      { "title": "Digital printing", "text": "All-over custom print, Pantone matching and a digital layout for approval before any strike-off is produced." },
-      { "title": "Sampling & tooling", "text": "Printed strike-off or full prototype, with changes confirmed in writing before bulk production starts." },
-      { "title": "Quality control", "text": "In-line checks and pre-shipment inspection against an agreed specification sheet, with third-party audits on request." }
+      {
+        "title": "Digital printing",
+        "text": "All-over custom print, Pantone matching and a digital layout for approval before any strike-off is produced."
+      },
+      {
+        "title": "Sampling & tooling",
+        "text": "Printed strike-off or full prototype, with changes confirmed in writing before bulk production starts."
+      },
+      {
+        "title": "Quality control",
+        "text": "In-line checks and pre-shipment inspection against an agreed specification sheet, with third-party audits on request."
+      }
     ],
     "programmesTitle": "Built for programmes, not one-off orders",
     "programmesBody": "Everything below is agreed in writing before production, so repeat orders stay consistent.",
     "programmes": [
-      { "title": "OEM & ODM", "text": "Your design and specification, or ours adapted to your market." },
-      { "title": "Private label", "text": "Custom labels, packaging and retail-ready presentation." },
-      { "title": "Export-ready", "text": "EXW, FOB and CIF terms, packing data and shipment documents." }
+      {
+        "title": "OEM & ODM",
+        "text": "Your design and specification, or ours adapted to your market."
+      },
+      {
+        "title": "Private label",
+        "text": "Custom labels, packaging and retail-ready presentation."
+      },
+      {
+        "title": "Export-ready",
+        "text": "EXW, FOB and CIF terms, packing data and shipment documents."
+      }
     ],
     "rangeTitle": "Compact and folding umbrellas",
     "rangeBody": "Our core range is handheld rain umbrellas — three-fold, five-fold, straight, golf and kids styles. A few beach umbrellas are available for resort and promotional programmes. Every item can be adapted in size, frame, fabric and print.",
@@ -83,10 +101,22 @@
     "builtBody": "Frame material, shaft, handle, panel count, trim and all-over custom printing can be specified for your market. Send vector artwork and Pantone references and we return a digital layout for approval before producing a printed strike-off.",
     "specTitle": "Specification & commercial terms",
     "table": [
-      ["MOQ", "Confirmed in writing with your quotation."],
-      ["Lead time", "Confirmed after artwork approval and specification sign-off."],
-      ["Trade terms", "EXW, FOB or CIF, as agreed."],
-      ["Specification sheet", "Available on request for this product."]
+      [
+        "MOQ",
+        "Confirmed in writing with your quotation."
+      ],
+      [
+        "Lead time",
+        "Confirmed after artwork approval and specification sign-off."
+      ],
+      [
+        "Trade terms",
+        "EXW, FOB or CIF, as agreed."
+      ],
+      [
+        "Specification sheet",
+        "Available on request for this product."
+      ]
     ],
     "disclaimer": "Product-level dimensions, MOQ and lead time are not published as fixed values — they are confirmed in writing with your quotation, so nothing here is a public commitment.",
     "seoSuffix": "Custom Umbrella OEM Supplier",
@@ -162,12 +192,50 @@
     "tagline": "Fantastic Umbrella · custom compact & folding umbrellas"
   },
   "seo": {
-    "our-story": { "title": "Our Story | From Canopy Printing to Custom Umbrellas", "description": "Began in April 2010 as a Guangzhou digital-printing workshop printing umbrella canopies. The present legal entity was registered on 31 July 2017." },
-    "home": { "title": "Custom Compact Umbrella Manufacturer | Fantastic Umbrella", "description": "Guangzhou OEM/ODM manufacturer of compact, folding and straight rain umbrellas. Artwork, sampling, production and inspection in one supply chain for B2B buyers." },
-    "contact": { "title": "Contact Us | Custom Rain Umbrella OEM Supplier", "description": "Send an enquiry for custom compact, folding or straight umbrellas. Share your specification and quantity for a written quotation." },
-    "services": { "title": "OEM & ODM Services | Custom Umbrella Manufacturer", "description": "Digital printing, sampling, private label and QC in one supply chain. See our OEM/ODM capabilities for custom handheld umbrellas." },
-    "faqs": { "title": "B2B FAQ | Custom Umbrella OEM Orders", "description": "Answers on MOQ, sampling, artwork, payment terms, lead times and certifications for custom rain umbrella orders." },
-    "shipping-delivery": { "title": "Shipping & Delivery | Custom Umbrella OEM Orders", "description": "Samples by express in 3-7 days, bulk orders by sea or air. FOB, EXW and CIF terms with packing data confirmed in writing." },
-    "quality-claims": { "title": "Quality & Claims | Custom Umbrella QC Process", "description": "AQL 2.5 inspection, third-party audits and a clear claims process. See how we manage quality against an approved sample." }
+    "our-story": {
+      "title": "Our Story | From Canopy Printing to Custom Umbrellas",
+      "description": "Began in April 2010 as a Guangzhou digital-printing workshop printing umbrella canopies. The present legal entity was registered on 31 July 2017."
+    },
+    "home": {
+      "title": "Custom Compact Umbrella Manufacturer | Fantastic Umbrella",
+      "description": "Guangzhou OEM/ODM manufacturer of compact, folding and straight rain umbrellas. Artwork, sampling, production and inspection in one supply chain for B2B buyers."
+    },
+    "contact": {
+      "title": "Contact Us | Custom Rain Umbrella OEM Supplier",
+      "description": "Send an enquiry for custom compact, folding or straight umbrellas. Share your specification and quantity for a written quotation."
+    },
+    "services": {
+      "title": "OEM & ODM Services | Custom Umbrella Manufacturer",
+      "description": "Digital printing, sampling, private label and QC in one supply chain. See our OEM/ODM capabilities for custom handheld umbrellas."
+    },
+    "faqs": {
+      "title": "B2B FAQ | Custom Umbrella OEM Orders",
+      "description": "Answers on MOQ, sampling, artwork, payment terms, lead times and certifications for custom rain umbrella orders."
+    },
+    "shipping-delivery": {
+      "title": "Shipping & Delivery | Custom Umbrella OEM Orders",
+      "description": "Samples by express in 3-7 days, bulk orders by sea or air. FOB, EXW and CIF terms with packing data confirmed in writing."
+    },
+    "quality-claims": {
+      "title": "Quality & Claims | Custom Umbrella QC Process",
+      "description": "AQL 2.5 inspection, third-party audits and a clear claims process. See how we manage quality against an approved sample."
+    }
+  },
+  "entityCard": {
+    "title": "Legal entity — registration details",
+    "intro": "Our registered Chinese name, the full Chinese name of our predecessor and our Unified Social Credit Code are listed here so the history above can be checked against public records.",
+    "labels": {
+      "trading": "Trading name (English)",
+      "legal": "Registered legal name (Chinese)",
+      "predecessor": "Predecessor (full Chinese name)",
+      "code": "Unified Social Credit Code"
+    },
+    "footnote": "The English trading name is used for international business; the Chinese name is the one shown on the business licence.",
+    "values": {
+      "trading": "Guangzhou Fantastic Umbrella Co., Ltd.",
+      "legal": "广州添奇雨伞有限公司",
+      "predecessor": "广州市海珠区添奇广告喷画厂",
+      "code": "91440101MA59R5PE9E"
+    }
   }
 }

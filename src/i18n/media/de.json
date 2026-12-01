@@ -1,10 +1,9 @@
 {
   "sectionTitle": "Werksarchiv: 2019–2020",
-  "sectionIntro": "Die folgenden Fotos und Videos stammen aus unseren eigenen Werksaufnahmen von 2019 und 2020. Sie zeigen den Schirmstoffdruck, die Näherei und die Prüfung, die auf dieser Seite beschrieben werden.",
+  "sectionIntro": "Die folgenden Fotos und der Rundgang stammen aus unseren eigenen Werksaufnahmen von 2020. Der vollständige Unternehmensfilm von 2019 wird als hochauflösendes Archiv-Master aufbewahrt und ist auf Anfrage erhältlich. Beide Materialien zeigen den Schirmstoffdruck, die Näherei und die Prüfung, die auf dieser Seite beschrieben werden.",
   "notice": "Aufgezeichnet 2019–2020. Diese Aufnahmen sind historisch und keine Aussage über aktuelle Anlagen, Personal oder Kapazität. Aktuelle Spezifikationen, MOQ, Lieferzeiten und Prüfstandards werden in einem schriftlichen Angebot bestätigt.",
-  "durationLabel": "Laufzeit",
   "downloadLabel": "Videodatei öffnen",
-  "webNote": "Die hier gezeigten Dateien sind komprimierte Web-Kopien unseres bereinigten Master-Materials; die Originale in voller Auflösung sind auf Anfrage erhältlich.",
+  "webNote": "Die hier gezeigten Dateien sind komprimierte Web-Kopien unseres bereinigten Master-Materials. Die Originale in voller Auflösung, einschließlich des vollständigen Films von 2019, sind auf Anfrage erhältlich.",
   "images": [
     {
       "alt": "Großformatiger Digitaldrucker bringt ein blau-weißes, passgenaues Muster auf Schirmstoff in unserer Werkstatt in Guangzhou auf, Archivbild von 2020.",
@@ -21,18 +20,12 @@
   ],
   "videos": [
     {
-      "name": "Vom Schirmstoffdruck zur Prüfung — Werksrundgang 2020 (1:27)",
+      "name": "Vom Schirmstoffdruck zur Prüfung — Werksrundgang",
       "description": "Ein 87-sekündiger Rundgang, aufgenommen 2020 an unserem Standort in Guangzhou: Vertriebsteam, großformatiger Digitaldruck auf Schirmstoff, bedruckte Bahnen, Nähplätze, Qualitätsprüfung und Produktionsfläche. Historische Aufnahmen von 2020; keine Aussage über aktuelle Anlagen oder Kapazität.",
       "transcriptLabel": "Was das Video zeigt",
       "transcript": "Die Sequenz beginnt im Vertriebsbüro und führt zu großformatigen Digitaldruckern, die Muster auf Schirmstoff aufbringen. Bedruckte Bahnen sind in Nahaufnahme zu sehen, danach folgen Zuschnitt und Nähplätze, an denen die Bespannung genäht und eingefasst wird. Ein Prüfer hebt eine bedruckte Bahn in voller Breite gegen das Licht, um Druck und Gewebe zu kontrollieren. Der Rundgang endet mit einem Blick über die Produktionsfläche. Das Material nennt keine Zahlen zu Kapazität oder Zertifizierung.",
       "fallback": "Ihr Browser kann dieses Video nicht wiedergeben. Die Sequenz wird im folgenden Text beschrieben, oder Sie öffnen die Datei direkt."
-    },
-    {
-      "name": "Unternehmens- und Werksrundgang — vollständige Fassung 2019 (2:56)",
-      "description": "Der vollständige Unternehmens- und Werksfilm von 2019: Titelbild des Unternehmens, Büro- und Musterbereiche, digitaler Schirmstoffdruck, Näherei und Montage, Qualitätskontrollen sowie eine Präsentation fertiger Sonderanfertigungen. Historische Aufnahmen von 2019; keine Aussage über aktuelle Anlagen oder Kapazität.",
-      "transcriptLabel": "Was das Video zeigt",
-      "transcript": "Der Film beginnt mit einem Titelbild des Unternehmens und den Büroräumen, zeigt dann die Bearbeitung von Artworks und Mustern sowie einen Bereich mit fertigen Schirmen. Es folgen der Digitaldruckbereich, Näh- und Montageplätze, die Prüfung bedruckter Schirmbahnen und die Montage des Gestells. Zum Abschluss sind fertige Schirme gemeinsam ausgestellt und die Werkhalle in einer Gesamtansicht zu sehen. Das Material nennt keine Zahlen zu Kapazität oder Zertifizierung.",
-      "fallback": "Ihr Browser kann dieses Video nicht wiedergeben. Die Sequenz wird im folgenden Text beschrieben, oder Sie öffnen die Datei direkt."
     }
-  ]
+  ],
+  "filmedLabel": "Aufgezeichnet"
 }

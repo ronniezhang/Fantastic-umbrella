@@ -52,16 +52,34 @@
     "supplyTitle": "Une chaîne d'approvisionnement unique, du visuel à l'expédition",
     "supplyBody": "Nous avons débuté dans l'impression numérique pour devenir un fabricant complet sur mesure. Cela signifie que l'impression, la confection et la finition sont gérées ensemble, sans passer d'un fournisseur à l'autre.",
     "capabilities": [
-      { "title": "Impression numérique", "text": "Impression personnalisée intégrale, correspondance Pantone et maquette numérique à valider avant tout tirage d'essai." },
-      { "title": "Échantillonnage et outillage", "text": "Tirage d'essai imprimé ou prototype complet, avec modifications confirmées par écrit avant le lancement de la production en série." },
-      { "title": "Contrôle qualité", "text": "Contrôles en cours de production et inspection avant expédition selon une fiche technique convenue, avec audits tiers sur demande." }
+      {
+        "title": "Impression numérique",
+        "text": "Impression personnalisée intégrale, correspondance Pantone et maquette numérique à valider avant tout tirage d'essai."
+      },
+      {
+        "title": "Échantillonnage et outillage",
+        "text": "Tirage d'essai imprimé ou prototype complet, avec modifications confirmées par écrit avant le lancement de la production en série."
+      },
+      {
+        "title": "Contrôle qualité",
+        "text": "Contrôles en cours de production et inspection avant expédition selon une fiche technique convenue, avec audits tiers sur demande."
+      }
     ],
     "programmesTitle": "Conçus pour des programmes, et non pour des commandes ponctuelles",
     "programmesBody": "Tous les points ci-dessous sont convenus par écrit avant la production, afin que les commandes récurrentes restent cohérentes.",
     "programmes": [
-      { "title": "OEM et ODM", "text": "Votre design et votre cahier des charges, ou les nôtres adaptés à votre marché." },
-      { "title": "Marque de distributeur", "text": "Étiquettes, emballages et présentation prêts pour la vente au détail personnalisés." },
-      { "title": "Prêt pour l'export", "text": "Conditions EXW, FOB et CIF, données de colisage et documents d'expédition." }
+      {
+        "title": "OEM et ODM",
+        "text": "Votre design et votre cahier des charges, ou les nôtres adaptés à votre marché."
+      },
+      {
+        "title": "Marque de distributeur",
+        "text": "Étiquettes, emballages et présentation prêts pour la vente au détail personnalisés."
+      },
+      {
+        "title": "Prêt pour l'export",
+        "text": "Conditions EXW, FOB et CIF, données de colisage et documents d'expédition."
+      }
     ],
     "rangeTitle": "Parapluies compacts et pliants",
     "rangeBody": "Notre gamme principale se compose de parapluies de pluie portables — modèles trois plis, cinq plis, droits, golf et enfants. Quelques parasols de plage sont disponibles pour les programmes hôteliers et promotionnels. Chaque article peut être adapté en taille, armature, tissu et impression.",
@@ -83,10 +101,22 @@
     "builtBody": "Le matériau de l'armature, la tige, le manche, le nombre de panneaux, les finitions et l'impression personnalisée intégrale peuvent être définis pour votre marché. Transmettez-nous vos fichiers vectoriels et vos références Pantone ; nous vous retournons une maquette numérique à valider avant de réaliser un tirage d'essai imprimé.",
     "specTitle": "Spécifications et conditions commerciales",
     "table": [
-      ["MOQ", "La quantité minimale est confirmée par écrit avec votre devis."],
-      ["Délai de production", "Le délai est confirmé après validation des visuels et du cahier des charges."],
-      ["Conditions commerciales", "EXW, FOB ou CIF, selon accord."],
-      ["Fiche technique", "Disponible sur demande pour ce produit."]
+      [
+        "MOQ",
+        "La quantité minimale est confirmée par écrit avec votre devis."
+      ],
+      [
+        "Délai de production",
+        "Le délai est confirmé après validation des visuels et du cahier des charges."
+      ],
+      [
+        "Conditions commerciales",
+        "EXW, FOB ou CIF, selon accord."
+      ],
+      [
+        "Fiche technique",
+        "Disponible sur demande pour ce produit."
+      ]
     ],
     "disclaimer": "Les dimensions, la quantité minimale de commande et le délai au niveau du produit ne sont pas publiés comme des valeurs fixes — ils sont confirmés par écrit avec votre devis ; aucun élément ici ne constitue donc un engagement public.",
     "seoSuffix": "Fournisseur OEM de parapluies sur mesure",
@@ -162,12 +192,50 @@
     "tagline": "Fantastic Umbrella · parapluies compacts et pliants sur mesure"
   },
   "seo": {
-    "our-story": { "title": "Notre histoire | De l'impression au parapluie sur mesure", "description": "Depuis avril 2010, atelier d'impression numérique à Guangzhou sur toiles de parapluie. L'entité actuelle a été immatriculée le 31 juillet 2017." },
-    "home": { "title": "Fabricant de parapluies compacts sur mesure | Fantastic Umbrella", "description": "Fabricant OEM/ODM à Guangzhou de parapluies compacts, pliants et droits. Visuels, échantillonnage, production et contrôle réunis en une chaîne d'approvisionnement pour acheteurs B2B." },
-    "contact": { "title": "Nous contacter | Fournisseur OEM de parapluies de pluie sur mesure", "description": "Envoyez une demande pour des parapluies compacts, pliants ou droits sur mesure. Communiquez votre cahier des charges et votre quantité pour recevoir un devis écrit." },
-    "services": { "title": "Services OEM et ODM | Fabricant de parapluies sur mesure", "description": "Impression numérique, échantillonnage, marque de distributeur et contrôle qualité en une chaîne unique. Découvrez notre savoir-faire OEM/ODM pour parapluies portables sur mesure." },
-    "faqs": { "title": "FAQ B2B | Commandes OEM de parapluies sur mesure", "description": "Réponses sur les MOQ, l'échantillonnage, les visuels, les conditions de paiement, les délais et les certifications pour vos commandes de parapluies sur mesure." },
-    "shipping-delivery": { "title": "Expédition et livraison | Commandes OEM de parapluies sur mesure", "description": "Échantillons par express en 3-7 jours, commandes en volume par mer ou par air. Conditions FOB, EXW et CIF avec données de colisage confirmées par écrit." },
-    "quality-claims": { "title": "Qualité et réclamations | Processus de contrôle qualité des parapluies", "description": "Inspection AQL 2.5, audits tiers et procédure de réclamation claire. Découvrez notre gestion de la qualité par rapport à un échantillon approuvé." }
+    "our-story": {
+      "title": "Notre histoire | De l'impression au parapluie sur mesure",
+      "description": "Depuis avril 2010, atelier d'impression numérique à Guangzhou sur toiles de parapluie. L'entité actuelle a été immatriculée le 31 juillet 2017."
+    },
+    "home": {
+      "title": "Fabricant de parapluies compacts sur mesure | Fantastic Umbrella",
+      "description": "Fabricant OEM/ODM à Guangzhou de parapluies compacts, pliants et droits. Visuels, échantillonnage, production et contrôle réunis en une chaîne d'approvisionnement pour acheteurs B2B."
+    },
+    "contact": {
+      "title": "Nous contacter | Fournisseur OEM de parapluies de pluie sur mesure",
+      "description": "Envoyez une demande pour des parapluies compacts, pliants ou droits sur mesure. Communiquez votre cahier des charges et votre quantité pour recevoir un devis écrit."
+    },
+    "services": {
+      "title": "Services OEM et ODM | Fabricant de parapluies sur mesure",
+      "description": "Impression numérique, échantillonnage, marque de distributeur et contrôle qualité en une chaîne unique. Découvrez notre savoir-faire OEM/ODM pour parapluies portables sur mesure."
+    },
+    "faqs": {
+      "title": "FAQ B2B | Commandes OEM de parapluies sur mesure",
+      "description": "Réponses sur les MOQ, l'échantillonnage, les visuels, les conditions de paiement, les délais et les certifications pour vos commandes de parapluies sur mesure."
+    },
+    "shipping-delivery": {
+      "title": "Expédition et livraison | Commandes OEM de parapluies sur mesure",
+      "description": "Échantillons par express en 3-7 jours, commandes en volume par mer ou par air. Conditions FOB, EXW et CIF avec données de colisage confirmées par écrit."
+    },
+    "quality-claims": {
+      "title": "Qualité et réclamations | Processus de contrôle qualité des parapluies",
+      "description": "Inspection AQL 2.5, audits tiers et procédure de réclamation claire. Découvrez notre gestion de la qualité par rapport à un échantillon approuvé."
+    }
+  },
+  "entityCard": {
+    "title": "Entité juridique — informations d'immatriculation",
+    "intro": "Notre dénomination chinoise enregistrée, le nom chinois complet de la structure initiale et notre code de crédit social unifié sont indiqués ici afin que l'historique ci-dessus puisse être vérifié auprès des registres publics.",
+    "labels": {
+      "trading": "Nom commercial (anglais)",
+      "legal": "Dénomination enregistrée (chinois)",
+      "predecessor": "Structure initiale (nom chinois complet)",
+      "code": "Code de crédit social unifié"
+    },
+    "footnote": "Le nom commercial anglais est utilisé pour l'activité internationale ; le nom chinois est celui qui figure sur la licence commerciale.",
+    "values": {
+      "trading": "Guangzhou Fantastic Umbrella Co., Ltd.",
+      "legal": "广州添奇雨伞有限公司",
+      "predecessor": "广州市海珠区添奇广告喷画厂",
+      "code": "91440101MA59R5PE9E"
+    }
   }
 }

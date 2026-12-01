@@ -106,6 +106,20 @@ for (const [locale, file] of Object.entries(mediaFiles)) {
   emptyStrings(file).forEach((key) => errors.push(`media/${locale}.json empty string at ${key}`));
 }
 
+// 5. Non-Chinese body copy must not contain CJK characters. The Chinese legal
+//    name and the predecessor's full Chinese name belong in the labelled
+//    entity card (lang="zh-CN"), in Organization JSON-LD and in /zh/ - never
+//    inside a running English/Spanish/French/German sentence.
+for (const locale of LOCALES.filter((l) => l !== 'zh')) {
+  for (const [slug, entry] of Object.entries(pageFiles[locale].pages)) {
+    entry.texts.forEach((text, i) => {
+      if (/[\u3400-\u9fff]/.test(text)) {
+        errors.push(`pages/${locale}.json ${slug}[${i}] has CJK text in non-Chinese body copy`);
+      }
+    });
+  }
+}
+
 console.log(`UI keys: ${uiKeys.length} · page slugs: ${slugs.length} · text nodes: ${slugs.reduce((n, s) => n + pageFiles[DEFAULT_LOCALE].pages[s].texts.length, 0)} · products: ${productSlugs.length}`);
 console.log(`Story media: ${mediaKeys.length} keys · ${mediaFiles[DEFAULT_LOCALE].images.length} images · ${mediaFiles[DEFAULT_LOCALE].videos.length} videos × ${LOCALES.length} locales`);
 for (const locale of NON_DEFAULT_LOCALES) {
@@ -118,4 +132,5 @@ if (errors.length) {
   errors.forEach((e) => console.error(`ERROR ${e}`));
   process.exit(1);
 }
+console.log('Body copy: no CJK characters outside the labelled entity card and /zh/');
 console.log('i18n integrity: OK');

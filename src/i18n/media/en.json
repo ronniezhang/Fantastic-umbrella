@@ -1,10 +1,9 @@
 {
   "sectionTitle": "Factory archive: 2019–2020",
-  "sectionIntro": "The photographs and videos below come from our own 2019 and 2020 factory footage. They show the canopy printing, sewing and inspection steps described on this page.",
+  "sectionIntro": "The photographs and the walkthrough below come from our own 2020 factory footage. Our 2019 full-length company film is kept as a high-resolution archive master and is available on request. Together they show the canopy printing, sewing and inspection steps described on this page.",
   "notice": "Recorded in 2019–2020. These are historical images, not a statement about current equipment, staffing or capacity. Current specifications, MOQ, lead times and inspection standards are confirmed in a written quotation.",
-  "durationLabel": "Runtime",
   "downloadLabel": "Open the video file",
-  "webNote": "The files shown here are compressed web copies of our de-branded master footage; full-resolution masters are available on request.",
+  "webNote": "The files shown here are compressed web copies of our de-branded master footage. Full-resolution masters, including the 2019 full-length film, are available on request.",
   "images": [
     {
       "alt": "Large-format digital printer applying a blue-and-white registered pattern to umbrella canopy fabric at our Guangzhou workshop, 2020 archive still.",
@@ -21,18 +20,12 @@
   ],
   "videos": [
     {
-      "name": "From canopy printing to inspection — 2020 factory walkthrough (1:27)",
+      "name": "From canopy printing to inspection — factory walkthrough",
       "description": "An 87-second walkthrough recorded in 2020 at our Guangzhou site: the business team, large-format digital printing onto umbrella canopy fabric, printed panels, sewing stations, quality inspection and the production floor. Historical 2020 footage; not a statement about current equipment or capacity.",
       "transcriptLabel": "What the video shows",
       "transcript": "The sequence opens in the sales office, then moves to large-format digital printers printing patterns onto umbrella canopy fabric. Printed panels are shown close up, followed by cutting and sewing stations where the canopy is stitched and bound. An inspector lifts a full-width printed panel toward the light to check the print and the fabric. The walkthrough closes with a view across the production floor. The footage makes no numerical claim about capacity or certification.",
       "fallback": "Your browser cannot play this video. The sequence is described in the text below, or you can open the video file directly."
-    },
-    {
-      "name": "Company and factory tour — 2019 full-length version (2:56)",
-      "description": "The 2019 full-length company and factory film: a company title card, office and sample areas, digital canopy printing, sewing and assembly, quality checks, and a display of finished custom umbrellas. Historical 2019 footage; not a statement about current equipment or capacity.",
-      "transcriptLabel": "What the video shows",
-      "transcript": "The film opens with a company title card and office areas, then shows artwork and sample handling and a sample area with finished umbrellas. It continues through the digital printing area, sewing and assembly benches, inspection of printed canopy panels and frame assembly, and ends with finished umbrellas displayed together and a wide view of the workshop. The footage makes no numerical claim about capacity or certification.",
-      "fallback": "Your browser cannot play this video. The sequence is described in the text below, or you can open the video file directly."
     }
-  ]
+  ],
+  "filmedLabel": "Filmed"
 }

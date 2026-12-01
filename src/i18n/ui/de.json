@@ -52,16 +52,34 @@
     "supplyTitle": "Eine Lieferkette – von der Druckvorlage bis zum Versand",
     "supplyBody": "Wir begannen im Digitaldruck und bieten heute die komplette Sonderfertigung aus einer Hand. Das heißt: Druck, Konstruktion und Endfertigung werden gemeinsam gesteuert, statt zwischen Lieferanten weitergereicht zu werden.",
     "capabilities": [
-      { "title": "Digitaldruck", "text": "Vollflächiger Individualdruck, Pantone-Abstimmung und ein digitales Layout zur Freigabe, bevor ein Andruck erstellt wird." },
-      { "title": "Musterfertigung und Werkzeugbau", "text": "Bedruckter Andruck oder vollständiger Prototyp, wobei Änderungen vor Beginn der Serienproduktion schriftlich bestätigt werden." },
-      { "title": "Qualitätskontrolle", "text": "Laufende Kontrollen und Endkontrolle vor dem Versand anhand eines abgestimmten Spezifikationsblatts; Audits durch Dritte auf Anfrage." }
+      {
+        "title": "Digitaldruck",
+        "text": "Vollflächiger Individualdruck, Pantone-Abstimmung und ein digitales Layout zur Freigabe, bevor ein Andruck erstellt wird."
+      },
+      {
+        "title": "Musterfertigung und Werkzeugbau",
+        "text": "Bedruckter Andruck oder vollständiger Prototyp, wobei Änderungen vor Beginn der Serienproduktion schriftlich bestätigt werden."
+      },
+      {
+        "title": "Qualitätskontrolle",
+        "text": "Laufende Kontrollen und Endkontrolle vor dem Versand anhand eines abgestimmten Spezifikationsblatts; Audits durch Dritte auf Anfrage."
+      }
     ],
     "programmesTitle": "Für Programme konzipiert, nicht für Einzelbestellungen",
     "programmesBody": "Alle folgenden Punkte werden vor Produktionsbeginn schriftlich vereinbart, damit Folgeaufträge konsistent bleiben.",
     "programmes": [
-      { "title": "OEM & ODM", "text": "Ihr Design und Ihre Spezifikation – oder unsere Entwürfe, angepasst an Ihren Markt." },
-      { "title": "Eigenmarke", "text": "Individuelle Etiketten, Verpackungen und eine verkaufsfertige Präsentation." },
-      { "title": "Exportfertig", "text": "EXW-, FOB- und CIF-Bedingungen, Packdaten und Versanddokumente." }
+      {
+        "title": "OEM & ODM",
+        "text": "Ihr Design und Ihre Spezifikation – oder unsere Entwürfe, angepasst an Ihren Markt."
+      },
+      {
+        "title": "Eigenmarke",
+        "text": "Individuelle Etiketten, Verpackungen und eine verkaufsfertige Präsentation."
+      },
+      {
+        "title": "Exportfertig",
+        "text": "EXW-, FOB- und CIF-Bedingungen, Packdaten und Versanddokumente."
+      }
     ],
     "rangeTitle": "Taschen- und Faltschirme",
     "rangeBody": "Unser Kernsortiment sind Handregenschirme – dreifach, fünffach, Stock-, Golf- und Kinderschirme. Für Resort- und Werbeprogramme sind einige Strandschirme erhältlich. Jeder Artikel lässt sich in Größe, Gestell, Stoff und Druck anpassen.",
@@ -83,10 +101,22 @@
     "builtBody": "Gestellmaterial, Schaft, Griff, Anzahl der Schirmbahnen, Besatz und vollflächiger Individualdruck können für Ihren Markt spezifiziert werden. Senden Sie uns Vektordateien und Pantone-Referenzen; wir liefern ein digitales Layout zur Freigabe, bevor wir einen bedruckten Andruck erstellen.",
     "specTitle": "Spezifikation und Handelsbedingungen",
     "table": [
-      ["MOQ", "Wird mit Ihrem Angebot schriftlich bestätigt."],
-      ["Lieferzeit", "Wird nach Freigabe der Druckvorlagen und Bestätigung der Spezifikation festgelegt."],
-      ["Handelsbedingungen", "EXW, FOB oder CIF nach Vereinbarung."],
-      ["Spezifikationsblatt", "Für dieses Produkt auf Anfrage erhältlich."]
+      [
+        "MOQ",
+        "Wird mit Ihrem Angebot schriftlich bestätigt."
+      ],
+      [
+        "Lieferzeit",
+        "Wird nach Freigabe der Druckvorlagen und Bestätigung der Spezifikation festgelegt."
+      ],
+      [
+        "Handelsbedingungen",
+        "EXW, FOB oder CIF nach Vereinbarung."
+      ],
+      [
+        "Spezifikationsblatt",
+        "Für dieses Produkt auf Anfrage erhältlich."
+      ]
     ],
     "disclaimer": "Produktbezogene Abmessungen, MOQ und Lieferzeit werden nicht als feste Werte veröffentlicht – sie werden mit Ihrem Angebot schriftlich bestätigt; daher stellt keine Angabe hier eine verbindliche öffentliche Zusage dar.",
     "seoSuffix": "OEM-Lieferant für maßgefertigte Schirme",
@@ -162,12 +192,50 @@
     "tagline": "Fantastic Umbrella · maßgefertigte Taschen- und Faltschirme"
   },
   "seo": {
-    "our-story": { "title": "Unsere Geschichte | Vom Schirmdruck zum Regenschirm nach Maß", "description": "Seit April 2010 Digitaldruck auf Schirmstoffe in Guangzhou. Die heutige Gesellschaft wurde am 31. Juli 2017 eingetragen." },
-    "home": { "title": "Hersteller maßgefertigter Taschenschirme | Fantastic Umbrella", "description": "OEM-/ODM-Hersteller aus Guangzhou für Taschen-, Falt- und Stockschirme. Druckvorlagen, Muster, Produktion und Prüfung aus einer Lieferkette für B2B-Kunden." },
-    "contact": { "title": "Kontakt | OEM-Lieferant für maßgefertigte Regenschirme", "description": "Senden Sie eine Anfrage für maßgefertigte Taschen-, Falt- oder Stockschirme. Teilen Sie Spezifikation und Menge für ein schriftliches Angebot mit." },
-    "services": { "title": "OEM & ODM-Leistungen | Hersteller maßgefertigter Schirme", "description": "Digitaldruck, Musterfertigung, Eigenmarken und Qualitätskontrolle aus einer Lieferkette. Entdecken Sie unsere OEM-/ODM-Kompetenzen für Handregenschirme." },
-    "faqs": { "title": "B2B-FAQ | OEM-Bestellungen maßgefertigter Schirme", "description": "Antworten zu MOQ, Mustern, Druckvorlagen, Zahlungsbedingungen, Lieferzeiten und Zertifizierungen für Schirm-Sonderanfertigungen." },
-    "shipping-delivery": { "title": "Versand und Lieferung | OEM-Bestellungen maßgefertigter Schirme", "description": "Muster per Express in 3–7 Tagen, Großaufträge per See- oder Luftfracht. FOB, EXW und CIF mit schriftlich bestätigten Packdaten." },
-    "quality-claims": { "title": "Qualität und Reklamationen | QC-Prozess für Schirme", "description": "Prüfung nach AQL 2.5, Audits durch Dritte und ein klarer Reklamationsprozess. Erfahren Sie, wie wir Qualität anhand eines freigegebenen Musters sichern." }
+    "our-story": {
+      "title": "Unsere Geschichte | Vom Schirmdruck zum Regenschirm nach Maß",
+      "description": "Seit April 2010 Digitaldruck auf Schirmstoffe in Guangzhou. Die heutige Gesellschaft wurde am 31. Juli 2017 eingetragen."
+    },
+    "home": {
+      "title": "Hersteller maßgefertigter Taschenschirme | Fantastic Umbrella",
+      "description": "OEM-/ODM-Hersteller aus Guangzhou für Taschen-, Falt- und Stockschirme. Druckvorlagen, Muster, Produktion und Prüfung aus einer Lieferkette für B2B-Kunden."
+    },
+    "contact": {
+      "title": "Kontakt | OEM-Lieferant für maßgefertigte Regenschirme",
+      "description": "Senden Sie eine Anfrage für maßgefertigte Taschen-, Falt- oder Stockschirme. Teilen Sie Spezifikation und Menge für ein schriftliches Angebot mit."
+    },
+    "services": {
+      "title": "OEM & ODM-Leistungen | Hersteller maßgefertigter Schirme",
+      "description": "Digitaldruck, Musterfertigung, Eigenmarken und Qualitätskontrolle aus einer Lieferkette. Entdecken Sie unsere OEM-/ODM-Kompetenzen für Handregenschirme."
+    },
+    "faqs": {
+      "title": "B2B-FAQ | OEM-Bestellungen maßgefertigter Schirme",
+      "description": "Antworten zu MOQ, Mustern, Druckvorlagen, Zahlungsbedingungen, Lieferzeiten und Zertifizierungen für Schirm-Sonderanfertigungen."
+    },
+    "shipping-delivery": {
+      "title": "Versand und Lieferung | OEM-Bestellungen maßgefertigter Schirme",
+      "description": "Muster per Express in 3–7 Tagen, Großaufträge per See- oder Luftfracht. FOB, EXW und CIF mit schriftlich bestätigten Packdaten."
+    },
+    "quality-claims": {
+      "title": "Qualität und Reklamationen | QC-Prozess für Schirme",
+      "description": "Prüfung nach AQL 2.5, Audits durch Dritte und ein klarer Reklamationsprozess. Erfahren Sie, wie wir Qualität anhand eines freigegebenen Musters sichern."
+    }
+  },
+  "entityCard": {
+    "title": "Rechtseinheit — Registerangaben",
+    "intro": "Unser eingetragener chinesischer Name, der vollständige chinesische Name des Vorgängerunternehmens und die einheitliche Sozialkreditnummer sind hier aufgeführt, damit die obige Unternehmensgeschichte mit öffentlichen Registern abgeglichen werden kann.",
+    "labels": {
+      "trading": "Handelsname (Englisch)",
+      "legal": "Eingetragener Name (Chinesisch)",
+      "predecessor": "Vorgängerunternehmen (vollständiger chinesischer Name)",
+      "code": "Einheitliche Sozialkreditnummer"
+    },
+    "footnote": "Der englische Handelsname wird im internationalen Geschäft verwendet; der chinesische Name steht in der Gewerbelizenz.",
+    "values": {
+      "trading": "Guangzhou Fantastic Umbrella Co., Ltd.",
+      "legal": "广州添奇雨伞有限公司",
+      "predecessor": "广州市海珠区添奇广告喷画厂",
+      "code": "91440101MA59R5PE9E"
+    }
   }
 }

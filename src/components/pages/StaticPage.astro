@@ -2,6 +2,7 @@
 import Base from '../../layouts/Base.astro';
 import EnquiryForm from '../EnquiryForm.astro';
 import StoryMedia from './StoryMedia.astro';
+import EntityCard from './EntityCard.astro';
 import pages from '../../data/pages.json';
 import media from '../../data/story-media.json';
 import { DEFAULT_LOCALE } from '../../i18n/config.mjs';
@@ -38,8 +39,8 @@ const aboutNode = page.slug === 'our-story'
   ? aboutPageSchema(locale, heading, translated[1] || heading)
   : null;
 
-// One VideoObject per archived film. Name/description come from the same
-// translated copy the visitor reads, so the schema cannot drift from the page.
+// One VideoObject per archived film actually embedded on the page. Name and
+// description come from the same translated copy the visitor reads.
 const mediaNodes = page.slug === 'our-story'
   ? media.videos.map((video, i) => videoSchema(locale, video, storyMedia(locale).videos[i]))
   : [];
@@ -50,6 +51,7 @@ const extraNodes = [faqNode, aboutNode, ...mediaNodes].filter(Boolean);
     {!hasH1 && <h1 set:html={heading} />}
     <div set:html={parts[0]} />
     {page.slug === 'our-story' && <StoryMedia locale={locale} />}
+    {page.slug === 'our-story' && <EntityCard locale={locale} />}
     {parts.length > 1 && (
       <>
         <EnquiryForm locale={locale} />

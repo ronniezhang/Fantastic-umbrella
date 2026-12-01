@@ -29,16 +29,6 @@
       "height": 540,
       "runtime": "1:27",
       "duration": "PT1M27S"
-    },
-    {
-      "id": "2019",
-      "recorded": "2019",
-      "src": "/media/factory-tour-2019-web.mp4",
-      "poster": "/images/factory/factory-tour-2019-poster.jpg",
-      "width": 960,
-      "height": 540,
-      "runtime": "2:56",
-      "duration": "PT2M56S"
     }
   ]
 }

@@ -135,6 +135,23 @@ img { max-width: 100%; height: auto; }
 .media-video p { font-size: 14.5px; color: var(--ink-soft); }
 .media-webnote { font-size: 13px; color: var(--ink-soft); margin-top: 28px; }
 
+/* Verified legal-entity details. Chinese registered names are labelled and
+   tagged lang="zh-CN" instead of being dropped into running foreign copy. */
+.entity-card { margin: 46px 0 0; border-top: 1px solid var(--line); }
+.entity-card h2 { font-size: 23px; margin: 34px 0 12px; }
+.entity-card > p { font-size: 14.5px; color: var(--ink-soft); }
+.entity-card-list { display: grid; grid-template-columns: minmax(200px, 270px) 1fr; margin: 18px 0 0; border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden; }
+.entity-card-list dt, .entity-card-list dd { margin: 0; padding: 11px 14px; font-size: 14px; border-bottom: 1px solid var(--line); }
+.entity-card-list dt { background: var(--wash); font-weight: 600; color: var(--navy); }
+.entity-card-list dd { font-variant-numeric: tabular-nums; }
+.entity-card-list dt:nth-last-of-type(1), .entity-card-list dd:nth-last-of-type(1) { border-bottom: 0; }
+.entity-card-note { font-size: 13px !important; margin-top: 14px; }
+@media (max-width: 560px) {
+  .entity-card-list { grid-template-columns: 1fr; }
+  .entity-card-list dt { border-bottom: 0; padding-bottom: 3px; }
+  .entity-card-list dd { padding-top: 3px; }
+}
+
 /* Enquiry form (Astro-native, replaces the WordPress plugin shortcode) */
 .form-shell { border: 1px solid var(--line); border-radius: var(--radius); background: var(--wash); padding: 26px; margin: 26px 0; max-width: 760px; }
 .form-shell h2 { margin: 0 0 6px; }
