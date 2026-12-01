@@ -1,0 +1,38 @@
+{
+  "sectionTitle": "Archivo de fábrica: 2019–2020",
+  "sectionIntro": "Las fotografías y los vídeos siguientes proceden de nuestras propias grabaciones de fábrica de 2019 y 2020. Muestran la impresión de telas para paraguas, la costura y la inspección descritas en esta página.",
+  "notice": "Grabado en 2019–2020. Son imágenes históricas, no una declaración sobre el equipo, la plantilla o la capacidad actuales. Las especificaciones, el MOQ, los plazos y los estándares de inspección vigentes se confirman en un presupuesto por escrito.",
+  "durationLabel": "Duración",
+  "downloadLabel": "Abrir el archivo de vídeo",
+  "webNote": "Los archivos mostrados aquí son copias web comprimidas de nuestro metraje maestro sin marcas de plataforma; los originales en alta resolución están disponibles bajo solicitud.",
+  "images": [
+    {
+      "alt": "Impresora digital de gran formato aplicando un estampado registrado en blanco y azul sobre tela para paraguas en nuestro taller de Guangzhou, fotograma de archivo de 2020.",
+      "caption": "1 / Impresión digital de telas — una impresora de gran formato aplica un estampado registrado sobre tela para paraguas (imágenes de 2020)."
+    },
+    {
+      "alt": "Paños estampados y puestos de costura en la planta de paraguas de Guangzhou, fotograma de archivo de 2020.",
+      "caption": "2 / Costura — los paños estampados pasan por corte, costura y remate (imágenes de 2020)."
+    },
+    {
+      "alt": "Operario sosteniendo a contraluz un paño de paraguas estampado en burdeos a lo ancho completo para su inspección, fotograma de archivo de 2020.",
+      "caption": "3 / Inspección — un paño estampado se revisa a contraluz antes del montaje (imágenes de 2020)."
+    }
+  ],
+  "videos": [
+    {
+      "name": "De la impresión de telas a la inspección — recorrido por la fábrica en 2020 (1:27)",
+      "description": "Recorrido de 87 segundos grabado en 2020 en nuestra planta de Guangzhou: equipo comercial, impresión digital de gran formato sobre tela para paraguas, paños estampados, puestos de costura, control de calidad y nave de producción. Metraje histórico de 2020; no declara el equipo ni la capacidad actuales.",
+      "transcriptLabel": "Qué muestra el vídeo",
+      "transcript": "La secuencia empieza en la oficina comercial y continúa con impresoras digitales de gran formato que estampan telas para paraguas. Se muestran primeros planos de los paños estampados y, después, los puestos de corte y costura donde se cose y remata la cubierta. Un inspector levanta un paño estampado a contraluz para revisar el estampado y el tejido. El recorrido termina con una vista general de la nave. El metraje no aporta cifras de capacidad ni de certificación.",
+      "fallback": "Su navegador no puede reproducir este vídeo. La secuencia se describe en el texto siguiente o puede abrir el archivo directamente."
+    },
+    {
+      "name": "Visita a la empresa y la fábrica — versión completa de 2019 (2:56)",
+      "description": "Película completa de 2019 de la empresa y la fábrica: cartela de la empresa, oficinas y zona de muestras, impresión digital de telas, costura y montaje, controles de calidad y una muestra de paraguas personalizados terminados. Metraje histórico de 2019; no declara el equipo ni la capacidad actuales.",
+      "transcriptLabel": "Qué muestra el vídeo",
+      "transcript": "La película empieza con una cartela de la empresa y las oficinas, y sigue con la gestión de artes y muestras y una zona con paraguas terminados. Continúa por la zona de impresión digital, los puestos de costura y montaje, la inspección de paños estampados y el montaje de la estructura, y termina con paraguas terminados expuestos en conjunto y una vista amplia del taller. El metraje no aporta cifras de capacidad ni de certificación.",
+      "fallback": "Su navegador no puede reproducir este vídeo. La secuencia se describe en el texto siguiente o puede abrir el archivo directamente."
+    }
+  ]
+}

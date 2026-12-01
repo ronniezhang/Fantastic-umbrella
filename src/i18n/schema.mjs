@@ -98,3 +98,27 @@ export function aboutPageSchema(locale, title, description) {
     about: { '@id': ORG_ID },
   };
 }
+
+/**
+ * VideoObject for one archived factory film on the Our Story page.
+ * uploadDate is the day the file was published on this site; the year the
+ * footage was recorded is stated in the translated description and on the
+ * page, so the two dates are never confused with each other.
+ */
+export function videoSchema(locale, video, copy) {
+  const pageUrl = `${SITE}${localePath(locale, '/our-story/')}`;
+  return {
+    '@type': 'VideoObject',
+    '@id': `${pageUrl}#video-${video.id}`,
+    name: cleanText(copy.name),
+    description: cleanText(copy.description),
+    thumbnailUrl: `${SITE}${video.poster}`,
+    uploadDate: '2026-12-01',
+    duration: video.duration,
+    contentUrl: `${SITE}${video.src}`,
+    embedUrl: `${pageUrl}#video-${video.id}`,
+    inLanguage: locale,
+    publisher: { '@id': ORG_ID },
+    isPartOf: { '@id': `${pageUrl}#webpage` },
+  };
+}

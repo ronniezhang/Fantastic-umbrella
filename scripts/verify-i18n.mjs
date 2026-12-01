@@ -80,7 +80,34 @@ for (const locale of NON_DEFAULT_LOCALES) {
   }
 }
 
+// 4. Story media captions: identical key structure, array lengths and no
+//    empty strings across locales, so no image/video ships with English text.
+const mediaFiles = Object.fromEntries(LOCALES.map((l) => [l, read(`src/i18n/media/${l}.json`)]));
+const mediaKeys = keyPaths(mediaFiles[DEFAULT_LOCALE]).sort();
+for (const locale of NON_DEFAULT_LOCALES) {
+  const keys = keyPaths(mediaFiles[locale]).sort();
+  for (const key of mediaKeys) if (!keys.includes(key)) errors.push(`media/${locale}.json missing key ${key}`);
+  for (const key of keys) if (!mediaKeys.includes(key)) errors.push(`media/${locale}.json extra key ${key}`);
+  for (const field of ['images', 'videos']) {
+    const expectedCount = mediaFiles[DEFAULT_LOCALE][field].length;
+    const actualCount = mediaFiles[locale][field].length;
+    if (actualCount !== expectedCount) errors.push(`media/${locale}.json ${field}: ${actualCount} entries, expected ${expectedCount}`);
+  }
+}
+
+function emptyStrings(value, prefix = '') {
+  if (Array.isArray(value)) return value.flatMap((item, i) => emptyStrings(item, `${prefix}[${i}]`));
+  if (value && typeof value === 'object') {
+    return Object.entries(value).flatMap(([key, item]) => emptyStrings(item, prefix ? `${prefix}.${key}` : key));
+  }
+  return typeof value === 'string' && !value.trim() ? [prefix] : [];
+}
+for (const [locale, file] of Object.entries(mediaFiles)) {
+  emptyStrings(file).forEach((key) => errors.push(`media/${locale}.json empty string at ${key}`));
+}
+
 console.log(`UI keys: ${uiKeys.length} · page slugs: ${slugs.length} · text nodes: ${slugs.reduce((n, s) => n + pageFiles[DEFAULT_LOCALE].pages[s].texts.length, 0)} · products: ${productSlugs.length}`);
+console.log(`Story media: ${mediaKeys.length} keys · ${mediaFiles[DEFAULT_LOCALE].images.length} images · ${mediaFiles[DEFAULT_LOCALE].videos.length} videos × ${LOCALES.length} locales`);
 for (const locale of NON_DEFAULT_LOCALES) {
   const total = slugs.reduce((n, s) => n + pageFiles[DEFAULT_LOCALE].pages[s].texts.length, 0);
   const filled = slugs.reduce((n, s) => n + pageFiles[locale].pages[s].texts.filter((t) => t && t.trim()).length, 0);

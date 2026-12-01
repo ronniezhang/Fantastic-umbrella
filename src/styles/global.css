@@ -116,6 +116,25 @@ img { max-width: 100%; height: auto; }
 .prose a.wp-block-button__link { display: inline-block; padding: 11px 22px; background: var(--accent); color: #fff; border-radius: var(--radius); font-weight: 600; text-decoration: none; }
 .prose blockquote { border-left: 3px solid var(--accent); margin: 20px 0; padding: 4px 18px; color: var(--ink-soft); background: var(--wash); }
 
+/* Our Story archive media. Answer engines index text rather than frames, so
+   every still has a visible caption and every film has a visible transcript. */
+.story-media { margin: 48px 0 0; border-top: 1px solid var(--line); }
+.story-media h2 { font-size: 23px; margin: 34px 0 12px; }
+.media-notice { font-size: 14px; color: var(--ink-soft); background: var(--wash); border-left: 3px solid var(--accent); padding: 12px 16px; margin: 18px 0 26px; }
+.media-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 18px; margin: 0 0 38px; }
+.media-figure { margin: 0; }
+.media-figure img { display: block; width: 100%; height: auto; border: 1px solid var(--line); border-radius: var(--radius); }
+.media-figure figcaption { font-size: 13px; line-height: 1.55; color: var(--ink-soft); margin-top: 8px; }
+.media-videos { display: grid; gap: 42px; }
+.media-video { margin: 0; scroll-margin-top: 90px; }
+.media-video video { display: block; width: 100%; height: auto; border: 1px solid var(--line); border-radius: var(--radius); background: #000; }
+.media-video figcaption { font-size: 14px; color: var(--ink-soft); margin-top: 10px; }
+.media-video figcaption strong { display: block; color: var(--navy); font-size: 16px; margin-bottom: 4px; }
+.media-meta { font-size: 12.5px; letter-spacing: .02em; }
+.media-video h3 { font-size: 16px; margin: 22px 0 6px; }
+.media-video p { font-size: 14.5px; color: var(--ink-soft); }
+.media-webnote { font-size: 13px; color: var(--ink-soft); margin-top: 28px; }
+
 /* Enquiry form (Astro-native, replaces the WordPress plugin shortcode) */
 .form-shell { border: 1px solid var(--line); border-radius: var(--radius); background: var(--wash); padding: 26px; margin: 26px 0; max-width: 760px; }
 .form-shell h2 { margin: 0 0 6px; }

@@ -1,0 +1,62 @@
+---
+/**
+ * Archived factory stills + videos for the five-locale Our Story page.
+ *
+ * Answer engines index text, not frames: every image carries a translated
+ * alt and a visible figcaption, and every video has a visible transcript,
+ * a labelled runtime and a plain <video> element (no JS-only player).
+ */
+import media from '../../data/story-media.json';
+import { storyMedia } from '../../i18n/dict.mjs';
+
+const { locale = 'en' } = Astro.props;
+const t = storyMedia(locale);
+---
+<section class="story-media" aria-labelledby="story-media-title">
+  <h2 id="story-media-title">{t.sectionTitle}</h2>
+  <p>{t.sectionIntro}</p>
+  <p class="media-notice">{t.notice}</p>
+
+  <div class="media-grid">
+    {media.images.map((image, i) => (
+      <figure class="media-figure">
+        <img
+          src={image.src}
+          alt={t.images[i].alt}
+          width={image.width}
+          height={image.height}
+          loading="lazy"
+          decoding="async"
+        />
+        <figcaption>{t.images[i].caption}</figcaption>
+      </figure>
+    ))}
+  </div>
+
+  <div class="media-videos">
+    {media.videos.map((video, i) => (
+      <figure class="media-video" id={`video-${video.id}`}>
+        <video
+          controls
+          preload="metadata"
+          playsinline
+          width={video.width}
+          height={video.height}
+          poster={video.poster}
+        >
+          <source src={video.src} type="video/mp4" />
+          {t.videos[i].fallback}
+        </video>
+        <figcaption>
+          <strong>{t.videos[i].name}</strong>
+          <span class="media-meta">{t.durationLabel}: {video.runtime} · {video.recorded}</span>
+        </figcaption>
+        <h3>{t.videos[i].transcriptLabel}</h3>
+        <p class="media-transcript">{t.videos[i].transcript}</p>
+        <p class="media-link"><a href={video.src}>{t.downloadLabel}</a></p>
+      </figure>
+    ))}
+  </div>
+
+  <p class="media-webnote">{t.webNote}</p>
+</section>

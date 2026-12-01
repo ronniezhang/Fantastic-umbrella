@@ -1,0 +1,38 @@
+{
+  "sectionTitle": "Archives d'usine : 2019–2020",
+  "sectionIntro": "Les photographies et vidéos ci-dessous proviennent de nos propres images d'usine de 2019 et 2020. Elles montrent l'impression des toiles, la couture et le contrôle décrits sur cette page.",
+  "notice": "Enregistré en 2019–2020. Ces images sont historiques et ne constituent pas une déclaration sur l'équipement, les effectifs ou la capacité actuels. Les spécifications, le MOQ, les délais et les normes de contrôle en vigueur sont confirmés dans un devis écrit.",
+  "durationLabel": "Durée",
+  "downloadLabel": "Ouvrir le fichier vidéo",
+  "webNote": "Les fichiers présentés ici sont des copies web compressées de notre métrage master sans marque de plateforme ; les originaux haute résolution sont disponibles sur demande.",
+  "images": [
+    {
+      "alt": "Imprimante numérique grand format appliquant un motif bleu et blanc repéré sur une toile de parapluie dans notre atelier de Guangzhou, image d'archive 2020.",
+      "caption": "1 / Impression numérique de la toile — une imprimante grand format applique un motif repéré sur la toile (images de 2020)."
+    },
+    {
+      "alt": "Pans imprimés et postes de couture dans l'atelier de parapluies de Guangzhou, image d'archive 2020.",
+      "caption": "2 / Couture — les pans imprimés passent par la coupe, la couture et la finition (images de 2020)."
+    },
+    {
+      "alt": "Opérateur tenant à contre-jour un pan de parapluie imprimé bordeaux toute largeur pour contrôle, image d'archive 2020.",
+      "caption": "3 / Contrôle — un pan imprimé vérifié à contre-jour avant assemblage (images de 2020)."
+    }
+  ],
+  "videos": [
+    {
+      "name": "De l'impression de la toile au contrôle — visite d'usine 2020 (1:27)",
+      "description": "Visite de 87 secondes enregistrée en 2020 sur notre site de Guangzhou : équipe commerciale, impression numérique grand format sur toile de parapluie, pans imprimés, postes de couture, contrôle qualité et atelier de production. Métrage historique de 2020 ; sans déclaration sur l'équipement ou la capacité actuels.",
+      "transcriptLabel": "Ce que montre la vidéo",
+      "transcript": "La séquence s'ouvre au bureau commercial, puis montre des imprimantes numériques grand format déposant des motifs sur la toile de parapluie. Les pans imprimés sont filmés en gros plan, suivis des postes de coupe et de couture où la toile est assemblée et bordée. Un contrôleur soulève un pan imprimé toute largeur à contre-jour pour vérifier l'impression et le tissu. La visite se termine par une vue d'ensemble de l'atelier. Le métrage n'avance aucun chiffre de capacité ou de certification.",
+      "fallback": "Votre navigateur ne peut pas lire cette vidéo. La séquence est décrite dans le texte ci-dessous, ou vous pouvez ouvrir le fichier directement."
+    },
+    {
+      "name": "Visite de l'entreprise et de l'usine — version intégrale 2019 (2:56)",
+      "description": "Film intégral de 2019 sur l'entreprise et l'usine : carton de l'entreprise, bureaux et espace d'échantillons, impression numérique de la toile, couture et assemblage, contrôles qualité et présentation de parapluies personnalisés finis. Métrage historique de 2019 ; sans déclaration sur l'équipement ou la capacité actuels.",
+      "transcriptLabel": "Ce que montre la vidéo",
+      "transcript": "Le film s'ouvre sur un carton de l'entreprise et les bureaux, puis montre la gestion des visuels et des échantillons ainsi qu'un espace de parapluies finis. Il se poursuit dans la zone d'impression numérique, les postes de couture et d'assemblage, le contrôle des pans imprimés et le montage de la structure, et s'achève sur des parapluies finis exposés ensemble et une vue large de l'atelier. Le métrage n'avance aucun chiffre de capacité ou de certification.",
+      "fallback": "Votre navigateur ne peut pas lire cette vidéo. La séquence est décrite dans le texte ci-dessous, ou vous pouvez ouvrir le fichier directement."
+    }
+  ]
+}

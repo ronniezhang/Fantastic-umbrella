@@ -1,0 +1,44 @@
+{
+  "images": [
+    {
+      "src": "/images/factory/factory-printing-line.jpg",
+      "width": 1280,
+      "height": 720,
+      "year": "2020"
+    },
+    {
+      "src": "/images/factory/factory-sewing-workshop.jpg",
+      "width": 1280,
+      "height": 720,
+      "year": "2020"
+    },
+    {
+      "src": "/images/factory/factory-qc-inspection.jpg",
+      "width": 1280,
+      "height": 720,
+      "year": "2020"
+    }
+  ],
+  "videos": [
+    {
+      "id": "2020",
+      "recorded": "2020",
+      "src": "/media/factory-tour-2020-web.mp4",
+      "poster": "/images/factory/factory-tour-2020-poster.jpg",
+      "width": 960,
+      "height": 540,
+      "runtime": "1:27",
+      "duration": "PT1M27S"
+    },
+    {
+      "id": "2019",
+      "recorded": "2019",
+      "src": "/media/factory-tour-2019-web.mp4",
+      "poster": "/images/factory/factory-tour-2019-poster.jpg",
+      "width": 960,
+      "height": 540,
+      "runtime": "2:56",
+      "duration": "PT2M56S"
+    }
+  ]
+}

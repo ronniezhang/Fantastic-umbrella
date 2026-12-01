@@ -1,11 +1,13 @@
 ---
 import Base from '../../layouts/Base.astro';
 import EnquiryForm from '../EnquiryForm.astro';
+import StoryMedia from './StoryMedia.astro';
 import pages from '../../data/pages.json';
+import media from '../../data/story-media.json';
 import { DEFAULT_LOCALE } from '../../i18n/config.mjs';
-import { pageTexts, pageTitle } from '../../i18n/dict.mjs';
+import { pageTexts, pageTitle, storyMedia } from '../../i18n/dict.mjs';
 import { localizeHtml, localizeLinks } from '../../i18n/html.mjs';
-import { faqSchema, aboutPageSchema } from '../../i18n/schema.mjs';
+import { faqSchema, aboutPageSchema, videoSchema } from '../../i18n/schema.mjs';
 import enPages from '../../i18n/pages/en.json';
 
 const { locale = DEFAULT_LOCALE, slug } = Astro.props;
@@ -35,12 +37,19 @@ const faqNode = page.slug === 'faqs'
 const aboutNode = page.slug === 'our-story'
   ? aboutPageSchema(locale, heading, translated[1] || heading)
   : null;
-const extraNodes = [faqNode, aboutNode].filter(Boolean);
+
+// One VideoObject per archived film. Name/description come from the same
+// translated copy the visitor reads, so the schema cannot drift from the page.
+const mediaNodes = page.slug === 'our-story'
+  ? media.videos.map((video, i) => videoSchema(locale, video, storyMedia(locale).videos[i]))
+  : [];
+const extraNodes = [faqNode, aboutNode, ...mediaNodes].filter(Boolean);
 ---
 <Base seoKey={page.slug} path={`/${page.slug}/`} locale={locale} structuredData={extraNodes}>
   <article class="wrap prose">
     {!hasH1 && <h1 set:html={heading} />}
     <div set:html={parts[0]} />
+    {page.slug === 'our-story' && <StoryMedia locale={locale} />}
     {parts.length > 1 && (
       <>
         <EnquiryForm locale={locale} />
