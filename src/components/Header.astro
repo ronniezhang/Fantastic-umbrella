@@ -19,7 +19,17 @@ const active = (href) => path === href || path.startsWith(href);
 ---
 <header class="site-header">
   <div class="wrap header-inner">
-    <a class="brand" href={L('/')}>Fantastic<span>Umbrella</span></a>
+    <a class="brand" href={L('/')}>
+      <img
+        class="brand-logo"
+        src="/images/brand/fantastic-logo-red.png"
+        width="2739"
+        height="1237"
+        alt=""
+        decoding="async"
+      />
+      <span class="sr-only">Fantastic Umbrella</span>
+    </a>
     <nav class="site-nav" aria-label={t.nav.mainNav}>
       {links.map((l) => (
         <a href={L(l.href)} aria-current={active(l.href) ? 'page' : undefined}>{l.label}</a>
