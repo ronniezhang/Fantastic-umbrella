@@ -120,6 +120,42 @@ for (const locale of LOCALES.filter((l) => l !== 'zh')) {
   }
 }
 
+// 6. Product specifications: identical dictionary structure, no CJK outside
+//    /zh/, the data file must cover exactly the product catalogue, and every
+//    enum value used must have a translation in all five locales.
+const specFiles = Object.fromEntries(LOCALES.map((l) => [l, read(`src/i18n/specs/${l}.json`)]));
+const specData = read('src/data/product-specs.json');
+const catalog = read('src/data/products.json');
+const specKeys = keyPaths(specFiles[DEFAULT_LOCALE]).sort();
+for (const locale of NON_DEFAULT_LOCALES) {
+  const keys = keyPaths(specFiles[locale]).sort();
+  for (const key of specKeys) if (!keys.includes(key)) errors.push(`specs/${locale}.json missing key ${key}`);
+  for (const key of keys) if (!specKeys.includes(key)) errors.push(`specs/${locale}.json extra key ${key}`);
+  if (locale !== 'zh' && /[\u3400-\u9fff]/.test(JSON.stringify(specFiles[locale]))) {
+    errors.push(`specs/${locale}.json has CJK text in non-Chinese spec copy`);
+  }
+}
+const catalogSlugs = catalog.map((p) => p.slug).sort();
+if (catalogSlugs.join('|') !== Object.keys(specData).sort().join('|')) {
+  errors.push('product-specs.json slug set differs from products.json');
+}
+const specLabels = specFiles[DEFAULT_LOCALE].labels;
+const specValues = specFiles[DEFAULT_LOCALE].values;
+for (const [slug, spec] of Object.entries(specData)) {
+  for (const [field, value] of Object.entries(spec)) {
+    if (!(field in specLabels)) errors.push(`product-specs.json ${slug}.${field} has no label`);
+    if (field === 'packing') {
+      if (!Number.isFinite(value.pcs) || !value.carton) errors.push(`product-specs.json ${slug}.packing incomplete`);
+    } else if (field === 'printing') {
+      value.forEach((v) => {
+        if (!(v in specValues)) errors.push(`product-specs.json ${slug}.printing uses unknown value ${v}`);
+      });
+    } else if (field !== 'sku' && !Number.isFinite(value) && !(value in specValues)) {
+      errors.push(`product-specs.json ${slug}.${field} uses unknown value ${value}`);
+    }
+  }
+}
+
 console.log(`UI keys: ${uiKeys.length} · page slugs: ${slugs.length} · text nodes: ${slugs.reduce((n, s) => n + pageFiles[DEFAULT_LOCALE].pages[s].texts.length, 0)} · products: ${productSlugs.length}`);
 console.log(`Story media: ${mediaKeys.length} keys · ${mediaFiles[DEFAULT_LOCALE].images.length} images · ${mediaFiles[DEFAULT_LOCALE].videos.length} videos × ${LOCALES.length} locales`);
 for (const locale of NON_DEFAULT_LOCALES) {

@@ -1,0 +1,235 @@
+{
+  "fan-spray-umbrella": {
+    "sku": "14073",
+    "type": "straight",
+    "opening": "manual",
+    "ribs": 8,
+    "ribMaterial": "fiberglass",
+    "shaft": "aluminium",
+    "fabric": "pongee_190t",
+    "fabricWeight": 100,
+    "diameter": 103,
+    "ribLength": 58.5,
+    "closedLength": 88.5,
+    "weight": 520,
+    "handle": "plastic_octagon",
+    "printing": [
+      "digital",
+      "screen"
+    ]
+  },
+  "ladies-umbrellas": {
+    "sku": "3745",
+    "type": "straight",
+    "opening": "manual",
+    "ribs": 8,
+    "ribMaterial": "fiberglass",
+    "shaft": "steel",
+    "fabric": "pongee_190t",
+    "fabricWeight": 100,
+    "diameter": 103,
+    "ribLength": 58.5,
+    "closedLength": 80,
+    "weight": 520,
+    "handle": "plastic_c",
+    "printing": [
+      "digital",
+      "screen"
+    ]
+  },
+  "childrens-umbrellas": {
+    "sku": "16933",
+    "type": "kids",
+    "opening": "manual",
+    "ribs": 6,
+    "ribMaterial": "fiberglass",
+    "shaft": "steel",
+    "fabric": "pongee_190t",
+    "fabricWeight": 100,
+    "diameter": 86,
+    "ribLength": 48.3,
+    "closedLength": 76,
+    "weight": 320,
+    "handle": "plastic_j",
+    "printing": [
+      "digital",
+      "screen"
+    ]
+  },
+  "straight-umbrellas": {
+    "sku": "8398",
+    "type": "straight",
+    "opening": "manual",
+    "ribs": 8,
+    "ribMaterial": "fiberglass",
+    "shaft": "acrylic",
+    "fabric": "pongee_190t",
+    "fabricWeight": 100,
+    "diameter": 103,
+    "ribLength": 58.5,
+    "closedLength": 80,
+    "weight": 460,
+    "handle": "plastic_round",
+    "printing": [
+      "digital",
+      "screen"
+    ]
+  },
+  "five-fold-umbrella": {
+    "sku": "13139",
+    "type": "five_fold",
+    "opening": "manual",
+    "ribs": 6,
+    "ribMaterial": "steel_fiberglass",
+    "shaft": "steel",
+    "fabric": "pongee_190t",
+    "fabricWeight": 100,
+    "diameter": 93,
+    "ribLength": 51,
+    "handle": "plastic_round",
+    "printing": [
+      "digital",
+      "screen"
+    ],
+    "packing": {
+      "pcs": 44,
+      "carton": "36 × 28 × 50 cm",
+      "grossKg": 12
+    }
+  },
+  "golf-umbrella": {
+    "type": "golf",
+    "opening": "auto_open_manual_close",
+    "ribs": 8,
+    "ribMaterial": "fiberglass",
+    "shaft": "fibre_alloy",
+    "fabric": "pongee_190t",
+    "fabricWeight": 100,
+    "diameter": 120,
+    "ribLength": 68,
+    "closedLength": 95,
+    "weight": 540,
+    "handle": "wood_metal",
+    "printing": [
+      "screen",
+      "digital"
+    ],
+    "packing": {
+      "pcs": 33,
+      "carton": "97 × 24 × 30 cm",
+      "grossKg": 22
+    }
+  },
+  "patio-umbrella": {
+    "type": "straight",
+    "opening": "semi_auto",
+    "ribs": 8,
+    "ribMaterial": "fiberglass",
+    "shaft": "aluminium_steel",
+    "fabric": "pongee_190t",
+    "fabricWeight": 100,
+    "diameter": 120,
+    "ribLength": 68,
+    "handle": "plastic_rubber",
+    "printing": [
+      "screen",
+      "heat_transfer"
+    ]
+  },
+  "mens-umbrellas": {
+    "type": "business",
+    "opening": "auto",
+    "ribs": 8,
+    "ribMaterial": "fiberglass",
+    "shaft": "steel_aluminium",
+    "fabric": "pongee_190t",
+    "fabricWeight": 100,
+    "ribLength": 98,
+    "handle": "rubber_eva",
+    "printing": [
+      "screen",
+      "digital"
+    ]
+  },
+  "beach-umbrella-with-fringe-vintage-scalloped-sunshade": {
+    "type": "beach_fringe",
+    "opening": "manual",
+    "ribs": 8,
+    "ribMaterial": "fiberglass_8mm",
+    "shaft": "wood_32mm",
+    "fabric": "polyester",
+    "diameter": 180,
+    "ribLength": 98,
+    "closedLength": 120,
+    "handle": "wood_zinc",
+    "printing": [
+      "screen",
+      "heat_transfer",
+      "digital"
+    ],
+    "packing": {
+      "pcs": 1,
+      "carton": "122.5 × 16.5 × 16.5 cm"
+    }
+  },
+  "boho-floral-beach-umbrella": {
+    "type": "beach_fringe_print",
+    "opening": "manual",
+    "ribs": 8,
+    "ribMaterial": "fiberglass_8mm",
+    "shaft": "wood_32mm",
+    "fabric": "polyester",
+    "diameter": 180,
+    "ribLength": 98,
+    "closedLength": 120,
+    "handle": "wood_zinc",
+    "printing": [
+      "digital",
+      "screen"
+    ],
+    "packing": {
+      "pcs": 1,
+      "carton": "122.5 × 16.5 × 16.5 cm"
+    }
+  },
+  "outdoor-beach-umbrella-stylish-shade": {
+    "type": "beach_patio",
+    "opening": "manual",
+    "ribs": 8,
+    "ribMaterial": "fiberglass_8mm",
+    "shaft": "wood_32mm",
+    "fabric": "polyester",
+    "diameter": 180,
+    "ribLength": 98,
+    "closedLength": 120,
+    "handle": "wood_zinc",
+    "printing": [
+      "screen",
+      "heat_transfer"
+    ],
+    "packing": {
+      "pcs": 1,
+      "carton": "122.5 × 16.5 × 16.5 cm"
+    }
+  },
+  "beach-umbrella-with-tassile": {
+    "type": "beach_fringe",
+    "opening": "manual",
+    "ribs": 8,
+    "ribMaterial": "fiberglass_8mm",
+    "shaft": "wood_32mm",
+    "fabric": "polyester",
+    "diameter": 180,
+    "ribLength": 98,
+    "closedLength": 120,
+    "handle": "wood_zinc",
+    "printing": [
+      "screen",
+      "digital"
+    ],
+    "packing": {
+      "pcs": 1,
+      "carton": "122.5 × 16.5 × 16.5 cm"
+    }
+  }
+}

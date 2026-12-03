@@ -23,11 +23,17 @@ import esMedia from './media/es.json';
 import frMedia from './media/fr.json';
 import deMedia from './media/de.json';
 import zhMedia from './media/zh.json';
+import enSpecs from './specs/en.json';
+import esSpecs from './specs/es.json';
+import frSpecs from './specs/fr.json';
+import deSpecs from './specs/de.json';
+import zhSpecs from './specs/zh.json';
 
 const UI = { en, es, fr, de, zh };
 const PAGES = { en: enPages, es: esPages, fr: frPages, de: dePages, zh: zhPages };
 const PRODUCTS = { en: enProducts, es: esProducts, fr: frProducts, de: deProducts, zh: zhProducts };
 const MEDIA = { en: enMedia, es: esMedia, fr: frMedia, de: deMedia, zh: zhMedia };
+const SPECS = { en: enSpecs, es: esSpecs, fr: frSpecs, de: deSpecs, zh: zhSpecs };
 
 export function ui(locale = DEFAULT_LOCALE) {
   return UI[locale] || UI[DEFAULT_LOCALE];
@@ -52,6 +58,11 @@ export function productCopy(locale, slug) {
 /** Captions, transcripts and notices for the archived Our Story media. */
 export function storyMedia(locale = DEFAULT_LOCALE) {
   return MEDIA[locale] || MEDIA[DEFAULT_LOCALE];
+}
+
+/** Labels and enum translations for the verified product specification table. */
+export function specCopy(locale = DEFAULT_LOCALE) {
+  return SPECS[locale] || SPECS[DEFAULT_LOCALE];
 }
 
 /** Replace {name}-style placeholders in a dictionary string. */

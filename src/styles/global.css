@@ -120,6 +120,11 @@ img { max-width: 100%; height: auto; }
 .prose a.wp-block-button__link { display: inline-block; padding: 11px 22px; background: var(--accent); color: #fff; border-radius: var(--radius); font-weight: 600; text-decoration: none; }
 .prose blockquote { border-left: 3px solid var(--accent); margin: 20px 0; padding: 4px 18px; color: var(--ink-soft); background: var(--wash); }
 
+/* Verified product specification table. Values are plain text so answer
+   engines can read them, and they match the Product additionalProperty list. */
+.product-specs { margin: 32px 0 8px; }
+.product-specs .spec-note { font-size: 13px; color: var(--ink-soft); }
+
 /* Our Story archive media. Answer engines index text rather than frames, so
    every still has a visible caption and every film has a visible transcript. */
 .story-media { margin: 48px 0 0; border-top: 1px solid var(--line); }

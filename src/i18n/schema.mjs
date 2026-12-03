@@ -63,9 +63,16 @@ export function faqSchema(locale, sourceTexts, translatedTexts) {
   };
 }
 
-/** Product node for a detail page. No offers/price: B2B quotes are per project. */
-export function productSchema(locale, product, name, description) {
+/** Product node for a detail page. No offers/price: B2B quotes are per project.
+ *  specRows are the very same label/value pairs rendered in the visible
+ *  specification table, so structured data can never drift from the page. */
+export function productSchema(locale, product, name, description, specRows = []) {
   const url = `${SITE}${localePath(locale, `/product/${product.slug}/`)}`;
+  const additionalProperty = specRows.map(([label, value]) => ({
+    '@type': 'PropertyValue',
+    name: cleanText(label),
+    value: cleanText(value),
+  }));
   return {
     '@type': 'Product',
     '@id': `${url}#product`,
@@ -77,6 +84,7 @@ export function productSchema(locale, product, name, description) {
     category: 'Umbrellas',
     brand: { '@type': 'Brand', name: 'Fantastic Umbrella' },
     manufacturer: { '@id': ORG_ID },
+    ...(additionalProperty.length ? { additionalProperty } : {}),
   };
 }
 

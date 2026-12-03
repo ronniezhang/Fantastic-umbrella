@@ -1,8 +1,9 @@
 ---
 import Base from '../../layouts/Base.astro';
 import products from '../../data/products.json';
+import specs from '../../data/product-specs.json';
 import { DEFAULT_LOCALE, localePath } from '../../i18n/config.mjs';
-import { ui, productCopy } from '../../i18n/dict.mjs';
+import { ui, productCopy, specCopy } from '../../i18n/dict.mjs';
 import { productSchema, cleanText } from '../../i18n/schema.mjs';
 
 const { locale = DEFAULT_LOCALE, slug } = Astro.props;
@@ -11,6 +12,7 @@ if (!product) throw new Error(`Unknown product slug: ${slug}`);
 
 const t = ui(locale);
 const d = t.product;
+const s = specCopy(locale);
 const L = (href) => localePath(locale, href);
 const copy = productCopy(locale, slug) || { name: product.name, short: product.short };
 const title = `${copy.name.replace(/&amp;/g, '&')} | ${d.seoSuffix}`.slice(0, 70);
@@ -19,7 +21,42 @@ const title = `${copy.name.replace(/&amp;/g, '&')} | ${d.seoSuffix}`.slice(0, 70
 // 60 product pages unique without inventing any new claims.
 const seoLead = String(d.seoDesc || '').split(/[.!?。！？]/)[0].trim();
 const description = `${cleanText(copy.name)} — ${seoLead}`.trim();
-const productNode = productSchema(locale, product, cleanText(copy.name), cleanText(copy.short));
+
+// Verified product-level values only. The data file deliberately omits every
+// range, "pending" value and inherited third-party figure, so the visible
+// table and the JSON-LD below can never publish an unconfirmed specification.
+const SPEC_FIELDS = [
+  'sku', 'type', 'opening', 'ribs', 'ribMaterial', 'shaft', 'fabric',
+  'fabricWeight', 'diameter', 'ribLength', 'closedLength', 'weight',
+  'handle', 'printing', 'packing',
+];
+const NUMERIC_UNITS = {
+  fabricWeight: 'g/m²', diameter: 'cm', ribLength: 'cm',
+  closedLength: 'cm', weight: 'g',
+};
+const spec = specs[product.slug] || {};
+const specRows = SPEC_FIELDS.flatMap((key) => {
+  if (!(key in spec)) return [];
+  const raw = spec[key];
+  let value;
+  if (key === 'packing') {
+    const pcsText = raw.pcs === 1 ? s.pcPerCarton : s.pcsPerCarton;
+    const bits = [`${raw.pcs} ${pcsText}`, `${s.cartonLabel} ${raw.carton}`];
+    if (raw.grossKg) bits.push(`${s.grossLabel} ${raw.grossKg} kg`);
+    value = bits.join(' · ');
+  } else if (key === 'printing') {
+    value = raw.map((v) => s.values[v] || v).join(s.joiner);
+  } else if (key === 'ribs') {
+    value = `${raw} ${s.ribUnit}`;
+  } else if (key in NUMERIC_UNITS) {
+    value = `${raw} ${NUMERIC_UNITS[key]}`;
+  } else {
+    value = s.values[raw] || raw;
+  }
+  return [[s.labels[key], value]];
+});
+
+const productNode = productSchema(locale, product, cleanText(copy.name), cleanText(copy.short), specRows);
 ---
 <Base path={`/product/${product.slug}/`} locale={locale} title={title} description={description} structuredData={[productNode]}>
   <article class="wrap prose">
@@ -29,6 +66,21 @@ const productNode = productSchema(locale, product, cleanText(copy.name), cleanTe
       <p><img src={product.image} alt={copy.name} style="max-width:520px;border-radius:10px;border:1px solid var(--line)" /></p>
     )}
     {copy.short && <p>{copy.short}</p>}
+
+    {specRows.length > 0 && (
+      <section class="product-specs" aria-labelledby="spec-heading">
+        <h2 id="spec-heading">{s.title}</h2>
+        <p>{s.intro}</p>
+        <table>
+          <tbody>
+            {specRows.map(([label, value]) => (
+              <tr><th scope="row">{label}</th><td>{value}</td></tr>
+            ))}
+          </tbody>
+        </table>
+        <p class="spec-note">{s.note}</p>
+      </section>
+    )}
 
     <h2>{d.builtTitle}</h2>
     <p>{d.builtBody}</p>
