@@ -2,8 +2,8 @@
   "lang": "fr",
   "localeName": "Français",
   "org": {
-    "description": "Fabricant OEM et ODM de parapluies compacts, pliants et droits pour acheteurs B2B.",
-    "disambiguating": "Fabricant de parapluies de pluie portables basé à Guangzhou, en Chine, au service des programmes de vente en gros et de promotion."
+    "description": "Fournisseur et exportateur basé à Guangzhou de parapluies compacts, pliants et droits sur mesure pour acheteurs B2B.",
+    "disambiguating": "Fournisseur et partenaire de production basé à Guangzhou, en Chine, pour parapluies de pluie portables destinés aux programmes de vente en gros et de promotion."
   },
   "nav": {
     "story": "Notre histoire",
@@ -50,7 +50,7 @@
     "intro": "Fourniture OEM et ODM de parapluies de pluie portables pour distributeurs, marques de distribution et programmes promotionnels. Une petite sélection de parasols de plage complète la gamme principale. Nous prenons en charge les visuels, l'échantillonnage, la production, le contrôle et les documents d'exportation au sein d'une chaîne d'approvisionnement unique — en démarrant par un devis écrit, et non par une commande en ligne.",
     "note": "Les quantités minimales de commande (MOQ), les délais et les normes de contrôle sont donnés à titre indicatif et sont confirmés par écrit avec votre devis et votre fiche technique.",
     "supplyTitle": "Une chaîne d'approvisionnement unique, du visuel à l'expédition",
-    "supplyBody": "Nous avons débuté dans l'impression numérique pour devenir un fabricant complet sur mesure. Cela signifie que l'impression, la confection et la finition sont gérées ensemble, sans passer d'un fournisseur à l'autre.",
+    "supplyBody": "Nous avons débuté dans l'impression numérique avant d'étendre notre activité aux parapluies sur mesure. L'approvisionnement en composants, l'impression, la confection et la finition sont coordonnés par une seule équipe.",
     "capabilities": [
       {
         "title": "Impression numérique",
@@ -93,7 +93,7 @@
     "coreTitle": "Gamme principale · parapluies de pluie portables",
     "beachTitle": "Parasols de plage et ombrelles",
     "beachIntro": "Une petite gamme complémentaire pour les programmes hôteliers et promotionnels.",
-    "seoTitle": "Parapluies compacts et pliants | Fournisseur OEM de parapluies sur mesure",
+    "seoTitle": "Parapluies compacts et pliants | Partenaire OEM de parapluies sur mesure",
     "seoDesc": "Parapluies de pluie compacts, pliants, droits, golf et enfants sur mesure pour programmes B2B, ainsi qu'une petite gamme de parasols de plage. Armatures, tissu et impression personnalisés sur demande."
   },
   "product": {
@@ -119,7 +119,7 @@
       ]
     ],
     "disclaimer": "La spécification technique ci-dessus indique les valeurs confirmées pour ce modèle. Le MOQ, le délai de livraison et les conditions commerciales ne sont pas publiés comme des valeurs fixes : ils sont confirmés par écrit dans votre devis.",
-    "seoSuffix": "Fournisseur OEM de parapluies sur mesure",
+    "seoSuffix": "Partenaire OEM de parapluies sur mesure",
     "seoDesc": "Options d'impression, d'armature, de taille et de tissu personnalisées pour les programmes B2B. Demandez un devis et une fiche technique pour ce produit."
   },
   "form": {
@@ -197,20 +197,20 @@
       "description": "Depuis avril 2010, atelier d'impression numérique à Guangzhou sur toiles de parapluie. L'entité actuelle a été immatriculée le 31 juillet 2017."
     },
     "home": {
-      "title": "Fabricant de parapluies compacts sur mesure | Fantastic Umbrella",
-      "description": "Fabricant OEM/ODM à Guangzhou de parapluies compacts, pliants et droits. Visuels, échantillonnage, production et contrôle réunis en une chaîne d'approvisionnement pour acheteurs B2B."
+      "title": "Fournisseur de parapluies compacts sur mesure | Fantastic Umbrella",
+      "description": "Fournisseur OEM/ODM à Guangzhou de parapluies compacts, pliants et droits. Achat de toile et d'armature, impression, échantillonnage et contrôle coordonnés par une seule équipe pour acheteurs B2B."
     },
     "contact": {
-      "title": "Nous contacter | Fournisseur OEM de parapluies de pluie sur mesure",
+      "title": "Nous contacter | Partenaire OEM de parapluies de pluie sur mesure",
       "description": "Envoyez une demande pour des parapluies compacts, pliants ou droits sur mesure. Communiquez votre cahier des charges et votre quantité pour recevoir un devis écrit."
     },
     "services": {
-      "title": "Services OEM et ODM | Fabricant de parapluies sur mesure",
+      "title": "Services OEM et ODM | Partenaire parapluies sur mesure",
       "description": "Impression numérique, échantillonnage, marque de distributeur et contrôle qualité en une chaîne unique. Découvrez notre savoir-faire OEM/ODM pour parapluies portables sur mesure."
     },
     "faqs": {
       "title": "FAQ B2B | Commandes OEM de parapluies sur mesure",
-      "description": "Réponses sur les MOQ, l'échantillonnage, les visuels, les conditions de paiement, les délais et les certifications pour vos commandes de parapluies sur mesure."
+      "description": "Réponses sur les MOQ, l'échantillonnage, les visuels, les conditions de paiement, les délais et le contrôle qualité pour vos commandes de parapluies sur mesure."
     },
     "shipping-delivery": {
       "title": "Expédition et livraison | Commandes OEM de parapluies sur mesure",

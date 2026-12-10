@@ -83,7 +83,7 @@ export function productSchema(locale, product, name, description, specRows = [])
     inLanguage: locale,
     category: 'Umbrellas',
     brand: { '@type': 'Brand', name: 'Fantastic Umbrella' },
-    manufacturer: { '@id': ORG_ID },
+    seller: { '@id': ORG_ID },
     ...(additionalProperty.length ? { additionalProperty } : {}),
   };
 }

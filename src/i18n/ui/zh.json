@@ -2,8 +2,8 @@
   "lang": "zh",
   "localeName": "简体中文",
   "org": {
-    "description": "面向 B2B 采购商的折叠伞、直杆伞 OEM 与 ODM 制造商。",
-    "disambiguating": "位于中国广州的手持雨伞制造商，为批发与促销项目供货。"
+    "description": "面向 B2B 采购商的广州折叠伞、直杆伞定制供应商与出口商。",
+    "disambiguating": "位于中国广州的手持雨伞供应商与生产组织者，为批发与促销项目供货。"
   },
   "nav": {
     "story": "品牌沿革",
@@ -93,7 +93,7 @@
     "coreTitle": "核心产品 · 手持雨伞",
     "beachTitle": "沙滩伞与遮阳伞",
     "beachIntro": "为度假村与促销项目配套的小规模产品系列。",
-    "seoTitle": "折叠伞与便携伞 | 定制雨伞 OEM 供应商",
+    "seoTitle": "折叠伞与便携伞 | 定制雨伞 OEM 合作伙伴",
     "seoDesc": "为 B2B 项目定制折叠伞、三折伞、五折伞、直杆伞、高尔夫伞与儿童雨伞，另有少量沙滩伞。伞架、面料与印刷均可按要求定制。"
   },
   "product": {
@@ -119,7 +119,7 @@
       ]
     ],
     "disclaimer": "上方技术规格列出本型号已核对的数值；MOQ、交期与贸易条款不作为固定值公开，以报价单书面确认为准。",
-    "seoSuffix": "定制雨伞 OEM 供应商",
+    "seoSuffix": "定制雨伞 OEM 合作伙伴",
     "seoDesc": "为 B2B 项目提供印刷、伞架、尺寸与面料的定制选项。欢迎索取报价与产品规格表。"
   },
   "form": {
@@ -197,20 +197,20 @@
       "description": "2010 年 4 月以广州数码印花作坊起步，长期承接伞面印花；现法定主体于 2017 年 7 月 31 日登记成立。"
     },
     "home": {
-      "title": "定制折叠伞制造商 | Fantastic Umbrella",
-      "description": "广州 OEM/ODM 折叠伞、三折伞与直杆雨伞制造商。图稿、打样、生产与验货由同一条供应链完成，服务 B2B 采购商。"
+      "title": "定制折叠伞供应商 | Fantastic Umbrella",
+      "description": "广州 OEM/ODM 折叠伞、三折伞与直杆雨伞供应商。面料与伞架采购、印刷、打样与验货由同一团队统筹，服务 B2B 采购商。"
     },
     "contact": {
-      "title": "联系我们 | 定制雨伞 OEM 供应商",
+      "title": "联系我们 | 定制雨伞 OEM 合作伙伴",
       "description": "提交定制折叠伞、三折伞或直杆伞询盘，提供规格与数量即可获得书面报价。"
     },
     "services": {
-      "title": "OEM 与 ODM 服务 | 定制雨伞制造商",
+      "title": "OEM 与 ODM 服务 | 定制雨伞合作伙伴",
       "description": "数码印刷、打样、自有品牌与质量控制由同一条供应链完成，了解手持雨伞定制能力。"
     },
     "faqs": {
       "title": "B2B 常见问题 | 定制雨伞 OEM 订单",
-      "description": "关于 MOQ、打样、图稿、付款方式、交期与认证的常见问题解答。"
+      "description": "关于 MOQ、打样、图稿、付款方式、交期与验货的常见问题解答。"
     },
     "shipping-delivery": {
       "title": "运输与交付 | 定制雨伞 OEM 订单",
