@@ -16,7 +16,12 @@
     "printing": [
       "digital",
       "screen"
-    ]
+    ],
+    "packing": {
+      "pcs": 30,
+      "carton": "98 × 30 × 25 cm",
+      "grossKg": 17.34
+    }
   },
   "ladies-umbrellas": {
     "sku": "3745",
@@ -35,7 +40,12 @@
     "printing": [
       "digital",
       "screen"
-    ]
+    ],
+    "packing": {
+      "pcs": 25,
+      "carton": "82 × 32 × 18 cm",
+      "grossKg": 15.0
+    }
   },
   "childrens-umbrellas": {
     "sku": "16933",
@@ -73,7 +83,12 @@
     "printing": [
       "digital",
       "screen"
-    ]
+    ],
+    "packing": {
+      "pcs": 50,
+      "carton": "86 × 29 × 30 cm",
+      "grossKg": 22.0
+    }
   },
   "five-fold-umbrella": {
     "sku": "13139",
@@ -95,7 +110,9 @@
       "pcs": 44,
       "carton": "36 × 28 × 50 cm",
       "grossKg": 12
-    }
+    },
+    "weight": 200.0,
+    "closedLength": 17.0
   },
   "golf-umbrella": {
     "type": "golf",
@@ -118,7 +135,8 @@
       "pcs": 33,
       "carton": "97 × 24 × 30 cm",
       "grossKg": 22
-    }
+    },
+    "sku": "7564"
   },
   "patio-umbrella": {
     "type": "straight",
@@ -134,7 +152,15 @@
     "printing": [
       "screen",
       "heat_transfer"
-    ]
+    ],
+    "weight": 570.0,
+    "packing": {
+      "pcs": 33,
+      "carton": "97 × 24 × 30 cm",
+      "grossKg": 22.0
+    },
+    "closedLength": 100.0,
+    "sku": "7565"
   },
   "mens-umbrellas": {
     "type": "business",
@@ -149,7 +175,16 @@
     "printing": [
       "screen",
       "digital"
-    ]
+    ],
+    "weight": 570.0,
+    "packing": {
+      "pcs": 50,
+      "carton": "35 × 28 × 50 cm",
+      "grossKg": 22.0
+    },
+    "closedLength": 33.0,
+    "diameter": 100.0,
+    "sku": "11768"
   },
   "beach-umbrella-with-fringe-vintage-scalloped-sunshade": {
     "type": "beach_fringe",
@@ -170,7 +205,10 @@
     "packing": {
       "pcs": 1,
       "carton": "122.5 × 16.5 × 16.5 cm"
-    }
+    },
+    "weight": 5400.0,
+    "fabricWeight": 340.0,
+    "sku": "10061"
   },
   "boho-floral-beach-umbrella": {
     "type": "beach_fringe_print",
@@ -190,7 +228,10 @@
     "packing": {
       "pcs": 1,
       "carton": "122.5 × 16.5 × 16.5 cm"
-    }
+    },
+    "weight": 5400.0,
+    "fabricWeight": 340.0,
+    "sku": "10063"
   },
   "outdoor-beach-umbrella-stylish-shade": {
     "type": "beach_patio",
@@ -210,7 +251,10 @@
     "packing": {
       "pcs": 1,
       "carton": "122.5 × 16.5 × 16.5 cm"
-    }
+    },
+    "weight": 4700.0,
+    "fabricWeight": 230.0,
+    "sku": "10999"
   },
   "beach-umbrella-with-tassile": {
     "type": "beach_fringe",
@@ -230,6 +274,9 @@
     "packing": {
       "pcs": 1,
       "carton": "122.5 × 16.5 × 16.5 cm"
-    }
+    },
+    "weight": 5400.0,
+    "fabricWeight": 340.0,
+    "sku": "10060"
   }
 }
