@@ -144,7 +144,7 @@
     "shaft": "steel_aluminium",
     "fabric": "pongee_190t",
     "fabricWeight": 100,
-    "ribLength": 98,
+    "ribLength": 53.3,
     "handle": "rubber_eva",
     "printing": [
       "screen",
