@@ -93,6 +93,50 @@ export function productSchema(locale, product, name, description, specRows = [])
  * taken from the page's own visible intro paragraph, so the structured data
  * can never drift away from the copy a human or an answer engine reads.
  */
+/**
+ * Industry category hub pages (folding / straight / golf / reverse / beach /
+ * sun-parasol / promotional / rain). Each hub gets its OWN FAQPage and a
+ * CollectionPage, so answer engines can attach the Q&A and the category
+ * relationship to the correct URL instead of a shared /faqs/ node.
+ * Questions are located from the English source texts (same node order across
+ * locales, guaranteed by verify:i18n) and answered from the translated texts.
+ */
+export function categoryHubSchema(locale, slug, title, description, sourceTexts, translatedTexts) {
+  const url = `${SITE}${localePath(locale, `/${slug}/`)}`;
+  const indices = [];
+  sourceTexts.forEach((text, i) => {
+    if (/^Q\d+\s*[.):]/i.test(cleanText(text))) indices.push(i);
+  });
+  const mainEntity = indices
+    .map((i) => {
+      const name = cleanText(translatedTexts[i]).replace(QUESTION_PREFIX, '');
+      const text = cleanText(translatedTexts[i + 1]);
+      return name && text
+        ? { '@type': 'Question', name, acceptedAnswer: { '@type': 'Answer', text } }
+        : null;
+    })
+    .filter(Boolean);
+  const collection = {
+    '@type': 'CollectionPage',
+    '@id': `${url}#webpage`,
+    url,
+    name: cleanText(title),
+    description: cleanText(description),
+    inLanguage: locale,
+    isPartOf: { '@id': WEBSITE_ID },
+    about: { '@id': ORG_ID },
+  };
+  const faq = mainEntity.length
+    ? {
+        '@type': 'FAQPage',
+        '@id': `${url}#faq`,
+        inLanguage: locale,
+        mainEntity,
+      }
+    : null;
+  return [collection, faq].filter(Boolean);
+}
+
 export function aboutPageSchema(locale, title, description) {
   const url = `${SITE}${localePath(locale, '/our-story/')}`;
   return {

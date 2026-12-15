@@ -8,7 +8,7 @@ import media from '../../data/story-media.json';
 import { DEFAULT_LOCALE } from '../../i18n/config.mjs';
 import { pageTexts, pageTitle, storyMedia } from '../../i18n/dict.mjs';
 import { localizeHtml, localizeLinks } from '../../i18n/html.mjs';
-import { faqSchema, aboutPageSchema, videoSchema } from '../../i18n/schema.mjs';
+import { faqSchema, aboutPageSchema, videoSchema, categoryHubSchema } from '../../i18n/schema.mjs';
 import enPages from '../../i18n/pages/en.json';
 
 const { locale = DEFAULT_LOCALE, slug } = Astro.props;
@@ -44,7 +44,26 @@ const aboutNode = page.slug === 'our-story'
 const mediaNodes = page.slug === 'our-story'
   ? media.videos.map((video, i) => videoSchema(locale, video, storyMedia(locale).videos[i]))
   : [];
-const extraNodes = [faqNode, aboutNode, ...mediaNodes].filter(Boolean);
+
+// Industry category hub pages: each gets its own FAQPage + CollectionPage.
+// Questions are read from the English source texts (identical node order in
+// every locale) and answered from the translated copy the visitor reads.
+const HUB_SLUGS = [
+  'folding-umbrellas', 'straight-umbrellas', 'golf-umbrellas', 'reverse-umbrellas',
+  'beach-umbrellas', 'sun-parasols', 'promotional-umbrellas', 'rain-umbrellas',
+];
+const hubNodes = HUB_SLUGS.includes(page.slug)
+  ? categoryHubSchema(
+      locale,
+      page.slug,
+      pageTitle(locale, page.slug) || page.title,
+      translated[1] || page.title,
+      enPages.pages[page.slug]?.texts || [],
+      translated,
+    )
+  : [];
+
+const extraNodes = [faqNode, aboutNode, ...mediaNodes, ...hubNodes].filter(Boolean);
 ---
 <Base seoKey={page.slug} path={`/${page.slug}/`} locale={locale} structuredData={extraNodes}>
   <article class="wrap prose">
