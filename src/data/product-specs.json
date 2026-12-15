@@ -64,7 +64,12 @@
     "printing": [
       "digital",
       "screen"
-    ]
+    ],
+    "packing": {
+      "pcs": 50,
+      "carton": "90 × 26 × 27 cm",
+      "grossKg": 22.5
+    }
   },
   "straight-umbrellas": {
     "sku": "8398",
