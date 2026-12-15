@@ -94,7 +94,8 @@
   "beachTitle": "Strandschirme und Sonnenschirme",
   "beachIntro": "Ein kleines Ergänzungssortiment für Resort- und Werbeprogramme.",
   "seoTitle": "Taschen- und Faltschirme | OEM-Partner für Sonderanfertigungen",
-  "seoDesc": "Maßgefertigte Taschen-, Falt-, Stock-, Golf- und Kinderschirme für B2B-Programme sowie ein kleines Sortiment an Strandschirmen. Individuelle Gestelle, Stoffe und Drucke auf Anfrage."
+  "seoDesc": "Maßgefertigte Taschen-, Falt-, Stock-, Golf- und Kinderschirme für B2B-Programme sowie ein kleines Sortiment an Strandschirmen. Individuelle Gestelle, Stoffe und Drucke auf Anfrage.",
+  "hubNavTitle": "Nach Kategorie stöbern"
  },
  "product": {
   "builtTitle": "Gefertigt nach Ihren Vorgaben",
@@ -269,5 +270,15 @@
    "predecessor": "广州市海珠区添奇广告喷画厂",
    "code": "91440101MA59R5PE9E"
   }
+ },
+ "hubs": {
+  "folding-umbrellas": "Klapp",
+  "straight-umbrellas": "Stock",
+  "golf-umbrellas": "Golf",
+  "reverse-umbrellas": "Umkehr",
+  "beach-umbrellas": "Strand",
+  "sun-parasols": "Sonne & Garten",
+  "promotional-umbrellas": "Werbung",
+  "rain-umbrellas": "Regen"
  }
 }

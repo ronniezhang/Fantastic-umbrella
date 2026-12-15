@@ -94,7 +94,8 @@
   "beachTitle": "Parasols de plage et ombrelles",
   "beachIntro": "Une petite gamme complémentaire pour les programmes hôteliers et promotionnels.",
   "seoTitle": "Parapluies compacts et pliants | Partenaire OEM de parapluies sur mesure",
-  "seoDesc": "Parapluies de pluie compacts, pliants, droits, golf et enfants sur mesure pour programmes B2B, ainsi qu'une petite gamme de parasols de plage. Armatures, tissu et impression personnalisés sur demande."
+  "seoDesc": "Parapluies de pluie compacts, pliants, droits, golf et enfants sur mesure pour programmes B2B, ainsi qu'une petite gamme de parasols de plage. Armatures, tissu et impression personnalisés sur demande.",
+  "hubNavTitle": "Parcourir par catégorie"
  },
  "product": {
   "builtTitle": "Fabriqué selon votre cahier des charges",
@@ -269,5 +270,15 @@
    "predecessor": "广州市海珠区添奇广告喷画厂",
    "code": "91440101MA59R5PE9E"
   }
+ },
+ "hubs": {
+  "folding-umbrellas": "Pliants",
+  "straight-umbrellas": "Droits",
+  "golf-umbrellas": "Golf",
+  "reverse-umbrellas": "Inversés",
+  "beach-umbrellas": "Plage",
+  "sun-parasols": "Soleil & jardin",
+  "promotional-umbrellas": "Promotionnels",
+  "rain-umbrellas": "Pluie"
  }
 }

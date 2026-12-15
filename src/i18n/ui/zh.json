@@ -94,7 +94,8 @@
   "beachTitle": "沙滩伞与遮阳伞",
   "beachIntro": "为度假村与促销项目配套的小规模产品系列。",
   "seoTitle": "折叠伞与便携伞 | 定制雨伞 OEM 合作伙伴",
-  "seoDesc": "为 B2B 项目定制折叠伞、三折伞、五折伞、直杆伞、高尔夫伞与儿童雨伞，另有少量沙滩伞。伞架、面料与印刷均可按要求定制。"
+  "seoDesc": "为 B2B 项目定制折叠伞、三折伞、五折伞、直杆伞、高尔夫伞与儿童雨伞，另有少量沙滩伞。伞架、面料与印刷均可按要求定制。",
+  "hubNavTitle": "按品类浏览"
  },
  "product": {
   "builtTitle": "按您的规格生产",
@@ -269,5 +270,15 @@
    "predecessor": "广州市海珠区添奇广告喷画厂",
    "code": "91440101MA59R5PE9E"
   }
+ },
+ "hubs": {
+  "folding-umbrellas": "折叠伞",
+  "straight-umbrellas": "直杆伞",
+  "golf-umbrellas": "高尔夫伞",
+  "reverse-umbrellas": "反向伞",
+  "beach-umbrellas": "沙滩伞",
+  "sun-parasols": "遮阳庭院伞",
+  "promotional-umbrellas": "广告促销伞",
+  "rain-umbrellas": "晴雨伞"
  }
 }

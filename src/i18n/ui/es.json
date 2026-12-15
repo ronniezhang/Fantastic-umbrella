@@ -94,7 +94,8 @@
   "beachTitle": "Sombrillas de playa y parasoles",
   "beachIntro": "Una pequeña gama complementaria para programas de complejos turísticos y promocionales.",
   "seoTitle": "Paraguas compactos y plegables | Socio OEM de paraguas a medida",
-  "seoDesc": "Paraguas de lluvia compactos, plegables, rectos, de golf e infantiles a medida para programas B2B, además de una pequeña gama de sombrillas de playa. Estructuras, tejidos e impresión personalizados bajo consulta."
+  "seoDesc": "Paraguas de lluvia compactos, plegables, rectos, de golf e infantiles a medida para programas B2B, además de una pequeña gama de sombrillas de playa. Estructuras, tejidos e impresión personalizados bajo consulta.",
+  "hubNavTitle": "Explorar por categoría"
  },
  "product": {
   "builtTitle": "Fabricado según sus especificaciones",
@@ -269,5 +270,15 @@
    "predecessor": "广州市海珠区添奇广告喷画厂",
    "code": "91440101MA59R5PE9E"
   }
+ },
+ "hubs": {
+  "folding-umbrellas": "Plegables",
+  "straight-umbrellas": "Rectos",
+  "golf-umbrellas": "Golf",
+  "reverse-umbrellas": "Invertidos",
+  "beach-umbrellas": "Playa",
+  "sun-parasols": "Sol y jardín",
+  "promotional-umbrellas": "Promocionales",
+  "rain-umbrellas": "Lluvia"
  }
 }

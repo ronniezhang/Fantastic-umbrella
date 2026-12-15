@@ -19,6 +19,14 @@ const nameOf = (item) => productCopy(locale, item.slug)?.name || item.name;
       <h1>{p.h1}</h1>
       <p>{fill(p.intro, { primary: primary.length, secondary: secondary.length })}</p>
       <a class="btn" href={L('/contact/#enquiry-form')}>{t.nav.quote}</a>
+      <div style="margin-top:28px">
+        <h2 style="font-size:17px;margin:0 0 10px">{p.hubNavTitle}</h2>
+        <div style="display:flex;flex-wrap:wrap;gap:8px">
+          {Object.entries(t.hubs).map(([slug, label]) => (
+            <a href={L(`/${slug}/`)} style="display:inline-block;padding:7px 13px;border:1px solid var(--line);border-radius:18px;font-size:13px;text-decoration:none">{label}</a>
+          ))}
+        </div>
+      </div>
     </div>
   </section>
   <section class="section">

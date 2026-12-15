@@ -94,7 +94,8 @@
   "beachTitle": "Beach umbrellas & parasols",
   "beachIntro": "A small supporting range for resort and promotional programmes.",
   "seoTitle": "Compact & Folding Umbrellas | Custom Umbrella OEM Partner",
-  "seoDesc": "Custom compact, folding, straight, golf and kids rain umbrellas for B2B programmes, plus a small beach umbrella range. Custom frames, fabric and printing on request."
+  "seoDesc": "Custom compact, folding, straight, golf and kids rain umbrellas for B2B programmes, plus a small beach umbrella range. Custom frames, fabric and printing on request.",
+  "hubNavTitle": "Browse by category"
  },
  "product": {
   "builtTitle": "Built to your specification",
@@ -269,5 +270,15 @@
    "predecessor": "广州市海珠区添奇广告喷画厂",
    "code": "91440101MA59R5PE9E"
   }
+ },
+ "hubs": {
+  "folding-umbrellas": "Folding",
+  "straight-umbrellas": "Straight",
+  "golf-umbrellas": "Golf",
+  "reverse-umbrellas": "Reverse",
+  "beach-umbrellas": "Beach",
+  "sun-parasols": "Sun & garden",
+  "promotional-umbrellas": "Promotional",
+  "rain-umbrellas": "Rain"
  }
 }
