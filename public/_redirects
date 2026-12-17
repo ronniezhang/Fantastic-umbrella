@@ -1,3 +1,8 @@
+# Google Search Console HTML verification: Cloudflare Pages strips the .html
+# extension with a 308; Google needs the exact URL to return 200 with content.
+# A self-rewrite to the extensionless path serves the file without a redirect.
+/googlec8d6f0abab1451bc.html  /googlec8d6f0abab1451bc  200
+
 # 301 map draft - verify every line before cutover (phase 0 exit condition)
 /track-order/  /contact/  301
 /payment/  /contact/  301
