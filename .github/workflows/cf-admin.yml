@@ -4,7 +4,7 @@ on:
   workflow_dispatch:
     inputs:
       action:
-        description: 'probe = read-only inventory, setup = prepare zone + custom domains, activate = retry validation after NS cutover, purge = clear stale CDN cache'
+        description: 'probe = read-only inventory, setup = prepare zone + custom domains, activate = retry validation after NS cutover, purge = clear stale CDN cache, analytics = enable/read Cloudflare Web Analytics beacon token'
         required: true
         default: 'probe'
         type: choice
@@ -13,6 +13,7 @@ on:
           - setup
           - activate
           - purge
+          - analytics
 
 permissions:
   contents: read

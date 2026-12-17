@@ -168,6 +168,43 @@ def main():
                 print("   %-52s (no authoritative value)" % name)
         print("PROBE COMPLETE - no changes made")
         return 0
+    if ACTION == "analytics":
+        """Enable/read Cloudflare Web Analytics for the site (no DNS change).
+
+        Web Analytics beacon tokens are public (they ship in the page HTML),
+        so printing the token here is not a secret disclosure.
+        """
+        code, data = api("GET", "/accounts/%s/web_analytics/sites" % ACCOUNT)
+        sites = data.get("result") or []
+        print("WA list: HTTP %s count=%d" % (code, len(sites)))
+        if not good(code, data):
+            print("   " + brief(data))
+        token_value = None
+        for s in sites:
+            url = str(s.get("url", ""))
+            if DOMAIN in url:
+                token_value = s.get("siteTag") or s.get("site_tag")
+                print("   FOUND siteId=%s url=%s token=%s" % (
+                    s.get("siteId") or s.get("id"), url, token_value))
+                break
+        if not token_value:
+            code, data = api("POST", "/accounts/%s/web_analytics/sites" % ACCOUNT,
+                             {"url": DOMAIN})
+            print("WA create: HTTP %s" % code)
+            if good(code, data):
+                s = data.get("result") or {}
+                token_value = s.get("siteTag") or s.get("site_tag")
+                print("   CREATED siteId=%s token=%s" % (
+                    s.get("siteId") or s.get("id"), token_value))
+            else:
+                print("   " + brief(data))
+        if token_value:
+            print("CF_BEACON_TOKEN: %s" % token_value)
+        else:
+            print("::warning::no Web Analytics token obtained - token may lack "
+                  "Web Analytics permission; enable in dashboard instead")
+        print("ANALYTICS COMPLETE - no DNS change")
+        return 0
     if ACTION == "activate":
         """Post-cutover: nudge Pages custom-domain validation into `active`.
 

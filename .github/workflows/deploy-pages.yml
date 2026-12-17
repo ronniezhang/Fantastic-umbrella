@@ -42,6 +42,10 @@ jobs:
 
       - name: Build static site
         if: steps.guard.outputs.ready == 'true'
+        env:
+          PUBLIC_CF_BEACON_TOKEN: ${{ secrets.PUBLIC_CF_BEACON_TOKEN }}
+          PUBLIC_GA4_ID: ${{ secrets.PUBLIC_GA4_ID }}
+          PUBLIC_GSC_VERIFICATION: ${{ secrets.PUBLIC_GSC_VERIFICATION }}
         run: npm run build
 
       # robots.txt is served by functions/robots.txt.ts (host-aware):
