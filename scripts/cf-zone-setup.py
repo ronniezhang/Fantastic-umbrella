@@ -201,8 +201,55 @@ def main():
         if token_value:
             print("CF_BEACON_TOKEN: %s" % token_value)
         else:
-            print("::warning::no Web Analytics token obtained - token may lack "
-                  "Web Analytics permission; enable in dashboard instead")
+            print("::notice::Cloudflare Web Analytics beacon API is retired "
+                  "(HTTP 404); enable Web Analytics in the dashboard if desired.")
+
+        # Real traffic trend via the Cloudflare GraphQL Analytics API. This does
+        # NOT need the Web Analytics beacon and answers "is anyone actually
+        # visiting". Free plans retain daily request counts for ~18 months.
+        if zone:
+            import datetime
+            since = (datetime.date.today() - datetime.timedelta(days=14)).isoformat()
+            zone_tag = zone["id"]
+            query = (
+                "query ZoneTraffic($zoneTag: String!, $since: String!) {"
+                "  viewer { zones(filter: {zoneTag: $zoneTag}) {"
+                "    days: httpRequests1dGroups("
+                "      limit: 20, filter: {date_geq: $since}, orderBy: [date_ASC]) {"
+                "      sum { requests }\n      dimensions { date }"
+                "    }"
+                "  } }"
+                "}"
+            )
+            gql_req = urllib.request.Request(
+                BASE + "/graphql",
+                data=json.dumps({"query": query, "variables": {
+                    "zoneTag": zone_tag, "since": since}}).encode("utf-8"),
+                method="POST",
+                headers={
+                    "Authorization": "Bearer " + TOKEN,
+                    "Content-Type": "application/json",
+                    "User-Agent": "workbuddy-cf-zone-setup",
+                },
+            )
+            try:
+                with urllib.request.urlopen(gql_req, timeout=30) as res:
+                    gdoc = json.loads(res.read().decode("utf-8", "replace"))
+                gerrors = gdoc.get("errors") or []
+                if gerrors:
+                    print("GQL traffic errors: " + brief({"_raw": json.dumps(gerrors)[:200]}))
+                else:
+                    zs = ((gdoc.get("data") or {}).get("viewer") or {}).get("zones") or []
+                    days = (zs[0].get("days") if zs else []) or []
+                    print("--- DAILY REQUESTS (last 14 days, all paths) ---")
+                    if not days:
+                        print("   (no data returned - token may lack Zone Analytics:Read)")
+                    for d in days:
+                        dim = d.get("dimensions") or {}
+                        reqs = (d.get("sum") or {}).get("requests", 0)
+                        print("   %s  %d requests" % (dim.get("date", "?"), reqs))
+            except Exception as err:
+                print("GQL traffic request failed: %s" % err)
         print("ANALYTICS COMPLETE - no DNS change")
         return 0
     if ACTION == "activate":
