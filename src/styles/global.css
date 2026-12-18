@@ -131,6 +131,14 @@ img { max-width: 100%; height: auto; }
 .market-tag { display: inline-block; margin: 3px 5px 3px 0; padding: 3px 10px;
   border: 1px solid var(--accent); border-radius: 999px; color: var(--accent); font-size: 13px; }
 
+/* Product image gallery: real <img> tags with translated alt text so image
+   search and answer engines can index every view of the product. */
+.product-gallery { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 12px; margin: 20px 0 8px; }
+.product-gallery figure { margin: 0; padding: 8px; border: 1px solid var(--line);
+  border-radius: 10px; background: #fff; display: flex; align-items: center; justify-content: center; }
+.product-gallery img { max-width: 100%; height: auto; max-height: 320px; object-fit: contain; }
+
 /* Our Story archive media. Answer engines index text rather than frames, so
    every still has a visible caption and every film has a visible transcript. */
 .story-media { margin: 48px 0 0; border-top: 1px solid var(--line); }

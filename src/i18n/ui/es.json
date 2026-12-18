@@ -293,5 +293,16 @@
    "japan_korea": "Preferido en Japón y Corea",
    "travel_commute": "Viajes y desplazamientos urbanos"
   }
+ },
+ "gallery": {
+  "alt": {
+   "openSide": "Paraguas plegable ultraligero, abierto, vista lateral",
+   "openTop": "Paraguas plegable ultraligero, abierto, vista superior de la copa",
+   "folded": "Paraguas plegable ultraligero, plegado para llevar",
+   "frameCenter": "Estructura de 6 varillas, detalle del mástil central",
+   "ribJoint": "Unión de varillas y tirantes, detalle",
+   "handle": "Mango del paraguas con correa de muñeca, detalle",
+   "specDrawing": "Dibujo de medidas: 165 g, copa de 100 cm, altura 54 cm, plegado 23 cm y 8 cm de diámetro, 6 varillas"
+  }
  }
 }

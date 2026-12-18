@@ -293,5 +293,16 @@
    "japan_korea": "Bevorzugt in Japan und Korea",
    "travel_commute": "Reisen und Stadtpendeln"
   }
+ },
+ "gallery": {
+  "alt": {
+   "openSide": "Ultraleichter Klappschirm, geöffnet, Seitenansicht",
+   "openTop": "Ultraleichter Klappschirm, geöffnet, Draufsicht auf das Schirmdach",
+   "folded": "Ultraleichter Klappschirm, zusammengeklappt zum Tragen",
+   "frameCenter": "6-Rippen-Gestell, Detail der Mittelstange",
+   "ribJoint": "Rippenverbindung und Streben, Detail",
+   "handle": "Schirmgriff mit Handschlaufe, Detail",
+   "specDrawing": "Maßzeichnung: 165 g, 100 cm Schirmdach, 54 cm Höhe, zusammengeklappt 23 cm und 8 cm Durchmesser, 6 Rippen"
+  }
  }
 }

@@ -1,0 +1,32 @@
+{
+ "ultralight-umbrella": [
+  {
+   "file": "/images/products/ultralight-umbrella.png",
+   "altKey": "openSide"
+  },
+  {
+   "file": "/images/products/ultralight-umbrella-2.png",
+   "altKey": "openTop"
+  },
+  {
+   "file": "/images/products/ultralight-umbrella-3.png",
+   "altKey": "folded"
+  },
+  {
+   "file": "/images/products/ultralight-umbrella-4.png",
+   "altKey": "frameCenter"
+  },
+  {
+   "file": "/images/products/ultralight-umbrella-5.png",
+   "altKey": "ribJoint"
+  },
+  {
+   "file": "/images/products/ultralight-umbrella-6.png",
+   "altKey": "handle"
+  },
+  {
+   "file": "/images/products/ultralight-umbrella-spec.png",
+   "altKey": "specDrawing"
+  }
+ ]
+}

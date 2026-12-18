@@ -4,6 +4,7 @@ import products from '../../data/products.json';
 import specs from '../../data/product-specs.json';
 import hubProducts from '../../data/hub-products.json';
 import marketTags from '../../data/product-market-tags.json';
+import productGallery from '../../data/product-gallery.json';
 import { DEFAULT_LOCALE, localePath } from '../../i18n/config.mjs';
 import { ui, productCopy, specCopy } from '../../i18n/dict.mjs';
 import { productSchema, cleanText } from '../../i18n/schema.mjs';
@@ -69,15 +70,29 @@ const marketTagLabels = marketTagIds
   .map((id) => t.marketTags?.values?.[id])
   .filter(Boolean);
 
-const productNode = productSchema(locale, product, cleanText(copy.name), cleanText(copy.short), specRows, hubs, marketTagLabels);
+// Optional multi-image gallery. Alt copy is looked up from the five-locale
+// ui.gallery.alt dictionary by key, so every image has translated alt text and
+// no CJK leaks into non-Chinese pages. Falls back to the single product.image.
+const galleryImages = (productGallery[product.slug] || []).map((img) => ({
+  file: img.file,
+  alt: cleanText(t.gallery?.alt?.[img.altKey] || copy.name),
+}));
+
+const productNode = productSchema(locale, product, cleanText(copy.name), cleanText(copy.short), specRows, hubs, marketTagLabels, galleryImages);
 ---
 <Base path={`/product/${product.slug}/`} locale={locale} title={title} description={description} structuredData={[productNode]}>
   <article class="wrap prose">
     <p class="eyebrow"><a href={L('/products/')}>{t.common.backToProducts}</a></p>
     <h1 set:html={copy.name} />
-    {product.image && (
+    {galleryImages.length > 0 ? (
+      <div class="product-gallery">
+        {galleryImages.map((img) => (
+          <figure><img src={img.file} alt={img.alt} loading="lazy" /></figure>
+        ))}
+      </div>
+    ) : (product.image && (
       <p><img src={product.image} alt={copy.name} style="max-width:520px;border-radius:10px;border:1px solid var(--line)" /></p>
-    )}
+    ))}
     {hubs.length > 0 && (
       <p class="product-categories">
         <span>{d.categoriesLabel}: </span>

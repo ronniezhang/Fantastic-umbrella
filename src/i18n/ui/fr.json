@@ -293,5 +293,16 @@
    "japan_korea": "Préféré au Japon et en Corée",
    "travel_commute": "Voyage et trajets urbains"
   }
+ },
+ "gallery": {
+  "alt": {
+   "openSide": "Parapluie pliant ultraléger, ouvert, vue de côté",
+   "openTop": "Parapluie pliant ultraléger, ouvert, vue de dessus de la verrière",
+   "folded": "Parapluie pliant ultraléger, replié pour le transport",
+   "frameCenter": "Structure à 6 baleines, gros plan du mât central",
+   "ribJoint": "Jonction des baleines et des haubans, détail",
+   "handle": "Poignée du parapluie avec dragonne, détail",
+   "specDrawing": "Schéma de dimensions : 165 g, verrière 100 cm, hauteur 54 cm, replié 23 cm et 8 cm de diamètre, 6 baleines"
+  }
  }
 }

@@ -293,5 +293,16 @@
    "japan_korea": "Japan & Korea preference",
    "travel_commute": "Travel & urban commute"
   }
+ },
+ "gallery": {
+  "alt": {
+   "openSide": "Ultralight folding umbrella, open, side view",
+   "openTop": "Ultralight folding umbrella, open, top view of canopy",
+   "folded": "Ultralight folding umbrella, folded for carrying",
+   "frameCenter": "Six-rib umbrella frame, centre shaft close-up",
+   "ribJoint": "Umbrella rib joint and stretchers, detail",
+   "handle": "Umbrella handle with wrist strap, detail",
+   "specDrawing": "Size drawing: 165 g, 100 cm canopy, 54 cm height, folds to 23 cm and 8 cm diameter, 6 ribs"
+  }
  }
 }

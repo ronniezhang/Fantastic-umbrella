@@ -66,8 +66,13 @@ export function faqSchema(locale, sourceTexts, translatedTexts) {
 /** Product node for a detail page. No offers/price: B2B quotes are per project.
  *  specRows are the very same label/value pairs rendered in the visible
  *  specification table, so structured data can never drift from the page. */
-export function productSchema(locale, product, name, description, specRows = [], hubSlugs = [], marketTagLabels = []) {
+export function productSchema(locale, product, name, description, specRows = [], hubSlugs = [], marketTagLabels = [], galleryImages = []) {
   const url = `${SITE}${localePath(locale, `/product/${product.slug}/`)}`;
+  // All gallery images become the Product.image array when present, so image
+  // search and answer engines see every view. Alt text is carried as caption.
+  const images = galleryImages.length
+    ? galleryImages.map((img) => ({ '@type': 'ImageObject', url: `${SITE}${img.file}`, caption: img.alt }))
+    : (product.image ? [`${SITE}${product.image}`] : []);
   const additionalProperty = specRows.map(([label, value]) => ({
     '@type': 'PropertyValue',
     name: cleanText(label),
@@ -93,7 +98,7 @@ export function productSchema(locale, product, name, description, specRows = [],
     '@id': `${url}#product`,
     name,
     description,
-    image: product.image ? `${SITE}${product.image}` : undefined,
+    ...(images.length ? { image: images } : {}),
     url,
     inLanguage: locale,
     category: 'Umbrellas',
