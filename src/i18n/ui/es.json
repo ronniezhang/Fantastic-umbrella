@@ -291,7 +291,10 @@
   "values": {
    "lightweight": "Ultraligero · 165 g",
    "japan_korea": "Preferido en Japón y Corea",
-   "travel_commute": "Viajes y desplazamientos urbanos"
+   "travel_commute": "Viajes y desplazamientos urbanos",
+   "large_canopy": "Copa grande · 124 cm",
+   "wind_resistant": "Estructura resistente al viento",
+   "eu_us_preference": "Preferido en UE y EE. UU."
   }
  },
  "gallery": {
@@ -302,7 +305,15 @@
    "frameCenter": "Estructura de 6 varillas, detalle del mástil central",
    "ribJoint": "Unión de varillas y tirantes, detalle",
    "handle": "Mango del paraguas con correa de muñeca, detalle",
-   "specDrawing": "Dibujo de medidas: 165 g, copa de 100 cm, altura 54 cm, plegado 23 cm y 8 cm de diámetro, 6 varillas"
+   "specDrawing": "Dibujo de medidas: 165 g, copa de 100 cm, altura 54 cm, plegado 23 cm y 8 cm de diámetro, 6 varillas",
+   "tfOpenSide": "Paraguas dos partes para caballero, abierto, vista frontal",
+   "tfOpenTop": "Paraguas dos partes para caballero, abierto, vista superior de la copa",
+   "tfHandle": "Mango curvo con botón, detalle",
+   "tfFolded": "Paraguas de dos partes, plegado para llevar",
+   "tfFrameCenter": "Estructura reforzada, detalle del mástil central",
+   "tfRibJoint": "Unión de varillas y tirantes, detalle",
+   "tfInUse": "Paraguas en uso bajo la lluvia, escena de resistencia al viento",
+   "tfSpecDrawing": "Dibujo de medidas: copa de 124 cm, altura abierta 78 cm, plegado 52 cm"
   },
   "prev": "Imagen anterior",
   "next": "Imagen siguiente",

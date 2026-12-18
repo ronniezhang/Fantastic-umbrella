@@ -291,7 +291,10 @@
   "values": {
    "lightweight": "Ultraleicht · 165 g",
    "japan_korea": "Bevorzugt in Japan und Korea",
-   "travel_commute": "Reisen und Stadtpendeln"
+   "travel_commute": "Reisen und Stadtpendeln",
+   "large_canopy": "Großes Schirmdach · 124 cm",
+   "wind_resistant": "Windbeständiges Gestell",
+   "eu_us_preference": "Bevorzugt in der EU und den USA"
   }
  },
  "gallery": {
@@ -302,7 +305,15 @@
    "frameCenter": "6-Rippen-Gestell, Detail der Mittelstange",
    "ribJoint": "Rippenverbindung und Streben, Detail",
    "handle": "Schirmgriff mit Handschlaufe, Detail",
-   "specDrawing": "Maßzeichnung: 165 g, 100 cm Schirmdach, 54 cm Höhe, zusammengeklappt 23 cm und 8 cm Durchmesser, 6 Rippen"
+   "specDrawing": "Maßzeichnung: 165 g, 100 cm Schirmdach, 54 cm Höhe, zusammengeklappt 23 cm und 8 cm Durchmesser, 6 Rippen",
+   "tfOpenSide": "Zweifach-Klappschirm für Herren, geöffnet, Frontansicht",
+   "tfOpenTop": "Zweifach-Klappschirm für Herren, geöffnet, Draufsicht auf das Schirmdach",
+   "tfHandle": "Schirmgriff, Detail",
+   "tfFolded": "Zweifach-Klappschirm, zusammengeklappt",
+   "tfFrameCenter": "Verstärktes Gestell, Detail der Mittelstange",
+   "tfRibJoint": "Rippenverbindung und Streben, Detail",
+   "tfInUse": "Schirm im Regeneinsatz, Detail",
+   "tfSpecDrawing": "Maßzeichnung: 124 cm Schirmdach, 78 cm Höhe offen, 52 cm zusammengeklappt"
   },
   "prev": "Vorheriges Bild",
   "next": "Nächstes Bild",

@@ -291,7 +291,10 @@
   "values": {
    "lightweight": "Ultraléger · 165 g",
    "japan_korea": "Préféré au Japon et en Corée",
-   "travel_commute": "Voyage et trajets urbains"
+   "travel_commute": "Voyage et trajets urbains",
+   "large_canopy": "Verrière large · 124 cm",
+   "wind_resistant": "Structure résistante au vent",
+   "eu_us_preference": "Préféré dans l'UE et aux États-Unis"
   }
  },
  "gallery": {
@@ -302,7 +305,15 @@
    "frameCenter": "Structure à 6 baleines, gros plan du mât central",
    "ribJoint": "Jonction des baleines et des haubans, détail",
    "handle": "Poignée du parapluie avec dragonne, détail",
-   "specDrawing": "Schéma de dimensions : 165 g, verrière 100 cm, hauteur 54 cm, replié 23 cm et 8 cm de diamètre, 6 baleines"
+   "specDrawing": "Schéma de dimensions : 165 g, verrière 100 cm, hauteur 54 cm, replié 23 cm et 8 cm de diamètre, 6 baleines",
+   "tfOpenSide": "Parapluie deux sections pour homme, ouvert, vue de face",
+   "tfOpenTop": "Parapluie pliant deux sections pour homme, ouvert, vue de dessus",
+   "tfHandle": "Poignée du parapluie, détail",
+   "tfFolded": "Parapluie deux sections, replié pour le transport",
+   "tfFrameCenter": "Structure renforcée, gros plan du mât central",
+   "tfRibJoint": "Jonction des baleines et des haubans, détail",
+   "tfInUse": "Parapluie utilisé sous la pluie, scène de résistance au vent",
+   "tfSpecDrawing": "Schéma de dimensions : verrière 124 cm, hauteur ouverte 78 cm, replié 52 cm"
   },
   "prev": "Image précédente",
   "next": "Image suivante",

@@ -291,7 +291,10 @@
   "values": {
    "lightweight": "Ultralight · 165 g",
    "japan_korea": "Japan & Korea preference",
-   "travel_commute": "Travel & urban commute"
+   "travel_commute": "Travel & urban commute",
+   "large_canopy": "Large canopy · 124 cm",
+   "wind_resistant": "Wind-resistant frame",
+   "eu_us_preference": "EU & US preference"
   }
  },
  "gallery": {
@@ -302,7 +305,15 @@
    "frameCenter": "Six-rib umbrella frame, centre shaft close-up",
    "ribJoint": "Umbrella rib joint and stretchers, detail",
    "handle": "Umbrella handle with wrist strap, detail",
-   "specDrawing": "Size drawing: 165 g, 100 cm canopy, 54 cm height, folds to 23 cm and 8 cm diameter, 6 ribs"
+   "specDrawing": "Size drawing: 165 g, 100 cm canopy, 54 cm height, folds to 23 cm and 8 cm diameter, 6 ribs",
+   "tfOpenSide": "Men's two-fold umbrella, open, front view",
+   "tfOpenTop": "Men's two-fold umbrella, open, top view of large canopy",
+   "tfHandle": "Curved wooden-effect handle with push button, detail",
+   "tfFolded": "Two-fold umbrella, folded for carrying",
+   "tfFrameCenter": "Reinforced umbrella frame, centre shaft close-up",
+   "tfRibJoint": "Umbrella rib joint and stretchers, detail",
+   "tfInUse": "Large umbrella used in heavy rain, wind-resistant canopy in use",
+   "tfSpecDrawing": "Size drawing: 124 cm open diameter, 78 cm open height, folds to 52 cm"
   },
   "prev": "Previous image",
   "next": "Next image",

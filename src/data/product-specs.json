@@ -292,5 +292,11 @@
   "closedLength": 23,
   "closedDiameter": 8,
   "weight": 165
+ },
+ "two-fold-umbrella": {
+  "type": "men_two_fold",
+  "diameter": 124,
+  "openHeight": 78,
+  "closedLength": 52
  }
 }

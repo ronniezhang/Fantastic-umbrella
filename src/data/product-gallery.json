@@ -28,5 +28,39 @@
    "file": "/images/products/ultralight-umbrella-spec.png",
    "altKey": "specDrawing"
   }
+ ],
+ "two-fold-umbrella": [
+  {
+   "file": "/images/products/two-fold-umbrella-3.png",
+   "altKey": "tfOpenSide"
+  },
+  {
+   "file": "/images/products/two-fold-umbrella-2.png",
+   "altKey": "tfOpenTop"
+  },
+  {
+   "file": "/images/products/two-fold-umbrella-1.png",
+   "altKey": "tfHandle"
+  },
+  {
+   "file": "/images/products/two-fold-umbrella-4.png",
+   "altKey": "tfFolded"
+  },
+  {
+   "file": "/images/products/two-fold-umbrella-5.png",
+   "altKey": "tfFrameCenter"
+  },
+  {
+   "file": "/images/products/two-fold-umbrella-6.png",
+   "altKey": "tfRibJoint"
+  },
+  {
+   "file": "/images/products/two-fold-umbrella-7.png",
+   "altKey": "tfInUse"
+  },
+  {
+   "file": "/images/products/two-fold-umbrella-spec.png",
+   "altKey": "tfSpecDrawing"
+  }
  ]
 }

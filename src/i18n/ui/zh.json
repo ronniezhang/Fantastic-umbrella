@@ -291,7 +291,10 @@
   "values": {
    "lightweight": "超轻 · 165 克",
    "japan_korea": "日本 / 韩国偏好轻便款",
-   "travel_commute": "旅行与城市通勤"
+   "travel_commute": "旅行与城市通勤",
+   "large_canopy": "大伞面 · 124 厘米",
+   "wind_resistant": "加固抗风伞架",
+   "eu_us_preference": "欧美市场偏好款"
   }
  },
  "gallery": {
@@ -302,7 +305,15 @@
    "frameCenter": "六骨伞架，中棒中心特写",
    "ribJoint": "伞骨关节与撑杆细节",
    "handle": "伞柄与手挽带细节",
-   "specDrawing": "尺寸图：165 克，伞面 100 厘米，高 54 厘米，收合 23 厘米、直径 8 厘米，6 骨"
+   "specDrawing": "尺寸图：165 克，伞面 100 厘米，高 54 厘米，收合 23 厘米、直径 8 厘米，6 骨",
+   "tfOpenSide": "男士两折伞，撑开正面图",
+   "tfOpenTop": "男士两折伞，撑开伞面俯视图",
+   "tfHandle": "伞柄细节",
+   "tfFolded": "两折伞收合状态",
+   "tfFrameCenter": "加固伞架中心特写",
+   "tfRibJoint": "伞骨关节细节",
+   "tfInUse": "雨天使用场景",
+   "tfSpecDrawing": "尺寸图：伞面 124 厘米，撑开高度 78 厘米，收合 52 厘米"
   },
   "prev": "上一张图片",
   "next": "下一张图片",

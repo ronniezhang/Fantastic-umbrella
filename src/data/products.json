@@ -102,5 +102,13 @@
   "image": "/images/products/ultralight-umbrella.png",
   "short": "165 g ultralight 6-rib folding umbrella: 100 cm canopy, folds to 23 cm / 8 cm. Built to your artwork and target market — request a quote for your specification.",
   "scope": "primary"
+ },
+ {
+  "id": 746,
+  "name": "Men's Two-Fold Umbrella",
+  "slug": "two-fold-umbrella",
+  "image": "/images/products/two-fold-umbrella-3.png",
+  "short": "Large 124 cm two-fold umbrella with a reinforced wind-resistant frame. Opens to 78 cm, folds to 52 cm. A quality men's format for EU and US markets — built to your artwork, request a quote.",
+  "scope": "primary"
  }
 ]
