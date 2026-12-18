@@ -131,13 +131,32 @@ img { max-width: 100%; height: auto; }
 .market-tag { display: inline-block; margin: 3px 5px 3px 0; padding: 3px 10px;
   border: 1px solid var(--accent); border-radius: 999px; color: var(--accent); font-size: 13px; }
 
-/* Product image gallery: real <img> tags with translated alt text so image
-   search and answer engines can index every view of the product. */
-.product-gallery { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
-  gap: 12px; margin: 20px 0 8px; }
-.product-gallery figure { margin: 0; padding: 8px; border: 1px solid var(--line);
-  border-radius: 10px; background: #fff; display: flex; align-items: center; justify-content: center; }
-.product-gallery img { max-width: 100%; height: auto; max-height: 320px; object-fit: contain; }
+/* Product image carousel. Every <img> stays in the DOM with translated alt text
+   so image search and answer engines can index every view; CSS scroll-snap shows
+   one at a time and the arrow/dot controls only move the scroll position. */
+.product-gallery { position: relative; margin: 20px 0 8px; }
+.gallery-viewport { display: flex; overflow-x: auto; scroll-snap-type: x mandatory;
+  scroll-behavior: smooth; scrollbar-width: none; border: 1px solid var(--line);
+  border-radius: 10px; }
+.gallery-viewport::-webkit-scrollbar { display: none; }
+.product-gallery .gallery-slide { flex: 0 0 100%; scroll-snap-align: start; margin: 0;
+  padding: 16px 44px; box-sizing: border-box; min-height: 340px;
+  display: flex; align-items: center; justify-content: center; background: #fff; }
+.product-gallery .gallery-slide img { max-width: 100%; height: auto; max-height: 320px;
+  object-fit: contain; }
+.gallery-arrow { position: absolute; top: 50%; transform: translateY(-50%); z-index: 2;
+  width: 38px; height: 38px; padding: 0; border: 1px solid var(--line); border-radius: 50%;
+  background: var(--wash); color: var(--ink, #222); font-size: 24px; line-height: 1;
+  cursor: pointer; display: flex; align-items: center; justify-content: center; }
+.gallery-arrow:hover:not(:disabled) { border-color: var(--accent); color: var(--accent); }
+.gallery-arrow:disabled { opacity: .35; cursor: default; }
+.gallery-prev { left: 8px; }
+.gallery-next { right: 8px; }
+.gallery-dots { display: flex; justify-content: center; gap: 8px; margin-top: 12px; }
+.gallery-dot { width: 9px; height: 9px; padding: 0; border: 1px solid var(--line);
+  border-radius: 50%; background: transparent; cursor: pointer; }
+.gallery-dot.is-active { background: var(--accent); border-color: var(--accent); }
+@media (prefers-reduced-motion: reduce) { .gallery-viewport { scroll-behavior: auto; } }
 
 /* Our Story archive media. Answer engines index text rather than frames, so
    every still has a visible caption and every film has a visible transcript. */

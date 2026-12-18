@@ -303,6 +303,9 @@
    "ribJoint": "Umbrella rib joint and stretchers, detail",
    "handle": "Umbrella handle with wrist strap, detail",
    "specDrawing": "Size drawing: 165 g, 100 cm canopy, 54 cm height, folds to 23 cm and 8 cm diameter, 6 ribs"
-  }
+  },
+  "prev": "Previous image",
+  "next": "Next image",
+  "label": "Choose image"
  }
 }

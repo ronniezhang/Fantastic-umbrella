@@ -85,10 +85,30 @@ const productNode = productSchema(locale, product, cleanText(copy.name), cleanTe
     <p class="eyebrow"><a href={L('/products/')}>{t.common.backToProducts}</a></p>
     <h1 set:html={copy.name} />
     {galleryImages.length > 0 ? (
-      <div class="product-gallery">
-        {galleryImages.map((img) => (
-          <figure><img src={img.file} alt={img.alt} loading="lazy" /></figure>
-        ))}
+      <div class="product-gallery" data-gallery>
+        <div class="gallery-viewport" data-gallery-track>
+          {galleryImages.map((img, i) => (
+            <figure class="gallery-slide">
+              <img src={img.file} alt={img.alt} loading={i === 0 ? 'eager' : 'lazy'} />
+            </figure>
+          ))}
+        </div>
+        {galleryImages.length > 1 && (
+          <>
+            <button type="button" class="gallery-arrow gallery-prev" data-gallery-prev aria-label={t.gallery?.prev || 'Previous image'}>
+              <span aria-hidden="true">&#8249;</span>
+            </button>
+            <button type="button" class="gallery-arrow gallery-next" data-gallery-next aria-label={t.gallery?.next || 'Next image'}>
+              <span aria-hidden="true">&#8250;</span>
+            </button>
+            <div class="gallery-dots" data-gallery-dots aria-label={t.gallery?.label || 'Choose image'}>
+              {galleryImages.map((img, i) => (
+                <button type="button" class="gallery-dot" data-gallery-dot data-index={i}
+                  aria-label={`${i + 1}`} aria-current={i === 0 ? 'true' : 'false'}></button>
+              ))}
+            </div>
+          </>
+        )}
       </div>
     ) : (product.image && (
       <p><img src={product.image} alt={copy.name} style="max-width:520px;border-radius:10px;border:1px solid var(--line)" /></p>
@@ -138,3 +158,51 @@ const productNode = productSchema(locale, product, cleanText(copy.name), cleanTe
     <blockquote>{d.disclaimer}</blockquote>
   </article>
 </Base>
+
+<script>
+  // Image carousel: every <img> stays in the HTML source for SEO / answer-engine
+  // indexing; CSS scroll-snap simply shows one at a time. Buttons and dots only
+  // drive scroll position, so disabling JS leaves a readable, swipeable gallery.
+  document.querySelectorAll<HTMLElement>('[data-gallery]').forEach((root) => {
+    const track = root.querySelector<HTMLElement>('[data-gallery-track]');
+    if (!track) return;
+    const slides = Array.from(track.querySelectorAll<HTMLElement>('.gallery-slide'));
+    if (slides.length < 2) return;
+    const dots = Array.from(root.querySelectorAll<HTMLElement>('[data-gallery-dot]'));
+    const prev = root.querySelector<HTMLButtonElement>('[data-gallery-prev]');
+    const next = root.querySelector<HTMLButtonElement>('[data-gallery-next]');
+
+    let index = 0;
+    const sync = () => {
+      dots.forEach((dot, i) => {
+        dot.classList.toggle('is-active', i === index);
+        dot.setAttribute('aria-current', i === index ? 'true' : 'false');
+      });
+      if (prev) prev.disabled = index === 0;
+      if (next) next.disabled = index === slides.length - 1;
+    };
+    const goTo = (i: number) => {
+      index = Math.max(0, Math.min(slides.length - 1, i));
+      track.scrollTo({ left: index * track.clientWidth, behavior: 'smooth' });
+      sync();
+    };
+
+    prev?.addEventListener('click', () => goTo(index - 1));
+    next?.addEventListener('click', () => goTo(index + 1));
+    dots.forEach((dot, i) => dot.addEventListener('click', () => goTo(i)));
+
+    // Keep controls in sync when the visitor swipes / scrolls natively.
+    let queued = false;
+    track.addEventListener('scroll', () => {
+      if (queued) return;
+      queued = true;
+      window.requestAnimationFrame(() => {
+        const i = Math.round(track.scrollLeft / track.clientWidth);
+        if (i >= 0 && i < slides.length && i !== index) { index = i; sync(); }
+        queued = false;
+      });
+    }, { passive: true });
+
+    sync();
+  });
+</script>

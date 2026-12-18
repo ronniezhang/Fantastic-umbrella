@@ -303,6 +303,9 @@
    "ribJoint": "Rippenverbindung und Streben, Detail",
    "handle": "Schirmgriff mit Handschlaufe, Detail",
    "specDrawing": "Maßzeichnung: 165 g, 100 cm Schirmdach, 54 cm Höhe, zusammengeklappt 23 cm und 8 cm Durchmesser, 6 Rippen"
-  }
+  },
+  "prev": "Vorheriges Bild",
+  "next": "Nächstes Bild",
+  "label": "Bild auswählen"
  }
 }

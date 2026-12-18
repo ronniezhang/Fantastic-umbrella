@@ -303,6 +303,9 @@
    "ribJoint": "Jonction des baleines et des haubans, détail",
    "handle": "Poignée du parapluie avec dragonne, détail",
    "specDrawing": "Schéma de dimensions : 165 g, verrière 100 cm, hauteur 54 cm, replié 23 cm et 8 cm de diamètre, 6 baleines"
-  }
+  },
+  "prev": "Image précédente",
+  "next": "Image suivante",
+  "label": "Choisir une image"
  }
 }

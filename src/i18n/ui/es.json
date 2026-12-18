@@ -303,6 +303,9 @@
    "ribJoint": "Unión de varillas y tirantes, detalle",
    "handle": "Mango del paraguas con correa de muñeca, detalle",
    "specDrawing": "Dibujo de medidas: 165 g, copa de 100 cm, altura 54 cm, plegado 23 cm y 8 cm de diámetro, 6 varillas"
-  }
+  },
+  "prev": "Imagen anterior",
+  "next": "Imagen siguiente",
+  "label": "Elegir imagen"
  }
 }
