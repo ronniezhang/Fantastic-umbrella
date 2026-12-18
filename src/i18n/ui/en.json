@@ -285,5 +285,13 @@
  "hubProducts": {
   "title": "Products in this category",
   "intro": "A few representative models from this category. Every model is built to your artwork and target market — request a quote for your specification."
+ },
+ "marketTags": {
+  "label": "Designed for",
+  "values": {
+   "lightweight": "Ultralight · 165 g",
+   "japan_korea": "Japan & Korea preference",
+   "travel_commute": "Travel & urban commute"
+  }
  }
 }

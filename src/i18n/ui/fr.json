@@ -285,5 +285,13 @@
  "hubProducts": {
   "title": "Produits de cette catégorie",
   "intro": "Quelques modèles représentatifs de cette catégorie. Chaque modèle est fabriqué selon votre visuel et votre marché cible — demandez un devis pour votre spécification."
+ },
+ "marketTags": {
+  "label": "Conçu pour",
+  "values": {
+   "lightweight": "Ultraléger · 165 g",
+   "japan_korea": "Préféré au Japon et en Corée",
+   "travel_commute": "Voyage et trajets urbains"
+  }
  }
 }

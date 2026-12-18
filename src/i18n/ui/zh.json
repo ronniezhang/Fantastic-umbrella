@@ -285,5 +285,13 @@
  "hubProducts": {
   "title": "本品类产品",
   "intro": "本品类下的代表性款式。每款均按您的图稿与目标市场定制——欢迎按您的规格询价。"
+ },
+ "marketTags": {
+  "label": "偏好市场",
+  "values": {
+   "lightweight": "超轻 · 165 克",
+   "japan_korea": "日本 / 韩国偏好轻便款",
+   "travel_commute": "旅行与城市通勤"
+  }
  }
 }

@@ -66,12 +66,20 @@ export function faqSchema(locale, sourceTexts, translatedTexts) {
 /** Product node for a detail page. No offers/price: B2B quotes are per project.
  *  specRows are the very same label/value pairs rendered in the visible
  *  specification table, so structured data can never drift from the page. */
-export function productSchema(locale, product, name, description, specRows = [], hubSlugs = []) {
+export function productSchema(locale, product, name, description, specRows = [], hubSlugs = [], marketTagLabels = []) {
   const url = `${SITE}${localePath(locale, `/product/${product.slug}/`)}`;
   const additionalProperty = specRows.map(([label, value]) => ({
     '@type': 'PropertyValue',
     name: cleanText(label),
     value: cleanText(value),
+  }));
+  // Market-preference signals let answer engines match this SKU to buyers in
+  // specific regions (e.g. Japan/Korea lightweight preference). Each visible
+  // tag chip also becomes a structured Audience, so schema never drifts from
+  // what the human reader sees on the page.
+  const audience = marketTagLabels.map((label) => ({
+    '@type': 'Audience',
+    audienceType: cleanText(label),
   }));
   // Attach each SKU to its industry category hub(s), so answer engines can
   // resolve the product → category relationship structurally, not just via
@@ -93,6 +101,7 @@ export function productSchema(locale, product, name, description, specRows = [],
     seller: { '@id': ORG_ID },
     ...(additionalProperty.length ? { additionalProperty } : {}),
     ...(isPartOf.length ? { isPartOf } : {}),
+    ...(audience.length ? { audience } : {}),
   };
 }
 

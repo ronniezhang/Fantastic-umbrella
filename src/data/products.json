@@ -1,98 +1,106 @@
 [
-  {
-    "id": 191,
-    "name": "Fan-Spray Umbrella: Your Summer Essential for Comfort",
-    "slug": "fan-spray-umbrella",
-    "image": "/images/products/fan-spray-umbrella.jpg",
-    "short": "Features Integrates a fan and a spray function for enhanced cooling. Bright color makes it easily noticeable outdoors. Sturdy build ensures long &#8211; lasting use in various weather. Ergonomic handle for comfortable grip during use. Specification Product Siz",
-    "scope": "primary"
-  },
-  {
-    "id": 37,
-    "name": "Ladies Umbrellas",
-    "slug": "ladies-umbrellas",
-    "image": "/images/products/ladies-umbrellas.png",
-    "short": "Ladies Umbrellas",
-    "scope": "primary"
-  },
-  {
-    "id": 36,
-    "name": "Childrens Umbrellas",
-    "slug": "childrens-umbrellas",
-    "image": "/images/products/childrens-umbrellas.jpg",
-    "short": "Digital printing Childrens Umbrellas",
-    "scope": "primary"
-  },
-  {
-    "id": 35,
-    "name": "LED Straight Umbrellas",
-    "slug": "straight-umbrellas",
-    "image": "/images/products/straight-umbrellas.jpg",
-    "short": "Custom umbrella — frame, fabric, handle and printing specified for your market. MOQ and lead time are confirmed in writing with your quotation.",
-    "scope": "primary"
-  },
-  {
-    "id": 34,
-    "name": "Five Fold Umbrella",
-    "slug": "five-fold-umbrella",
-    "image": "/images/products/five-fold-umbrella.png",
-    "short": "Custom umbrella — frame, fabric, handle and printing specified for your market. MOQ and lead time are confirmed in writing with your quotation.",
-    "scope": "primary"
-  },
-  {
-    "id": 33,
-    "name": "Wood Handle Golf Umbrella",
-    "slug": "golf-umbrella",
-    "image": "/images/products/golf-umbrella.png",
-    "short": "Custom umbrella — frame, fabric, handle and printing specified for your market. MOQ and lead time are confirmed in writing with your quotation.",
-    "scope": "primary"
-  },
-  {
-    "id": 32,
-    "name": "Straight Umbrella",
-    "slug": "patio-umbrella",
-    "image": "/images/products/patio-umbrella.png",
-    "short": "Custom straight umbrella — frame, shaft, fabric and printing specified for your market.",
-    "scope": "primary"
-  },
-  {
-    "id": 30,
-    "name": "Mens Umbrellas",
-    "slug": "mens-umbrellas",
-    "image": "/images/products/mens-umbrellas.jpg",
-    "short": "Custom umbrella — frame, fabric, handle and printing specified for your market. MOQ and lead time are confirmed in writing with your quotation.",
-    "scope": "primary"
-  },
-  {
-    "id": 745,
-    "name": "Beach Umbrella With Fringe:  Boho Chic Tassel Umbrella with Solid Wood Pole",
-    "slug": "beach-umbrella-with-fringe-vintage-scalloped-sunshade",
-    "image": "/images/products/beach-umbrella-with-fringe-vintage-scalloped-sunshade.jpg",
-    "short": "Features This beach umbrella with fringe features a scalloped edge and soft cotton tassels, adding a vintage bohemian touch to any outdoor space. It is built with a solid beech wood pole and zinc alloy tilt hinge, allowing you to adjust the angle for optimal s",
-    "scope": "secondary"
-  },
-  {
-    "id": 650,
-    "name": "Boho Floral Beach Umbrella with Tassels &#8211; Summer Essential",
-    "slug": "boho-floral-beach-umbrella",
-    "image": "/images/products/boho-floral-beach-umbrella.jpg",
-    "short": "Features Boasting an exquisite boho floral pattern, this beach umbrella adds a touch of artistic charm to your seaside escape. Adorned with elegant tassels, it brings a whimsical and romantic vibe to any beach setting. Crafted from high-quality, UV-resistant f",
-    "scope": "secondary"
-  },
-  {
-    "id": 162,
-    "name": "Outdoor Beach Umbrella: Perfect for Sunny Escapes",
-    "slug": "outdoor-beach-umbrella-stylish-shade",
-    "image": "/images/products/outdoor-beach-umbrella-stylish-shade.jpg",
-    "short": "Features Boasts a large, curved canopy for extensive sun protection. Sturdy wooden pole ensures stable support on various surfaces. Available in charming pastel colors to match your style. Easy &#8211; to &#8211; set &#8211; up design for quick shade anywhere ",
-    "scope": "secondary"
-  },
-  {
-    "id": 31,
-    "name": "Beach Umbrella With Tassile",
-    "slug": "beach-umbrella-with-tassile",
-    "image": "/images/products/beach-umbrella-with-tassile.jpg",
-    "short": "Beach Umbrella With Tassile",
-    "scope": "secondary"
-  }
+ {
+  "id": 191,
+  "name": "Fan-Spray Umbrella: Your Summer Essential for Comfort",
+  "slug": "fan-spray-umbrella",
+  "image": "/images/products/fan-spray-umbrella.jpg",
+  "short": "Features Integrates a fan and a spray function for enhanced cooling. Bright color makes it easily noticeable outdoors. Sturdy build ensures long &#8211; lasting use in various weather. Ergonomic handle for comfortable grip during use. Specification Product Siz",
+  "scope": "primary"
+ },
+ {
+  "id": 37,
+  "name": "Ladies Umbrellas",
+  "slug": "ladies-umbrellas",
+  "image": "/images/products/ladies-umbrellas.png",
+  "short": "Ladies Umbrellas",
+  "scope": "primary"
+ },
+ {
+  "id": 36,
+  "name": "Childrens Umbrellas",
+  "slug": "childrens-umbrellas",
+  "image": "/images/products/childrens-umbrellas.jpg",
+  "short": "Digital printing Childrens Umbrellas",
+  "scope": "primary"
+ },
+ {
+  "id": 35,
+  "name": "LED Straight Umbrellas",
+  "slug": "straight-umbrellas",
+  "image": "/images/products/straight-umbrellas.jpg",
+  "short": "Custom umbrella — frame, fabric, handle and printing specified for your market. MOQ and lead time are confirmed in writing with your quotation.",
+  "scope": "primary"
+ },
+ {
+  "id": 34,
+  "name": "Five Fold Umbrella",
+  "slug": "five-fold-umbrella",
+  "image": "/images/products/five-fold-umbrella.png",
+  "short": "Custom umbrella — frame, fabric, handle and printing specified for your market. MOQ and lead time are confirmed in writing with your quotation.",
+  "scope": "primary"
+ },
+ {
+  "id": 33,
+  "name": "Wood Handle Golf Umbrella",
+  "slug": "golf-umbrella",
+  "image": "/images/products/golf-umbrella.png",
+  "short": "Custom umbrella — frame, fabric, handle and printing specified for your market. MOQ and lead time are confirmed in writing with your quotation.",
+  "scope": "primary"
+ },
+ {
+  "id": 32,
+  "name": "Straight Umbrella",
+  "slug": "patio-umbrella",
+  "image": "/images/products/patio-umbrella.png",
+  "short": "Custom straight umbrella — frame, shaft, fabric and printing specified for your market.",
+  "scope": "primary"
+ },
+ {
+  "id": 30,
+  "name": "Mens Umbrellas",
+  "slug": "mens-umbrellas",
+  "image": "/images/products/mens-umbrellas.jpg",
+  "short": "Custom umbrella — frame, fabric, handle and printing specified for your market. MOQ and lead time are confirmed in writing with your quotation.",
+  "scope": "primary"
+ },
+ {
+  "id": 745,
+  "name": "Beach Umbrella With Fringe:  Boho Chic Tassel Umbrella with Solid Wood Pole",
+  "slug": "beach-umbrella-with-fringe-vintage-scalloped-sunshade",
+  "image": "/images/products/beach-umbrella-with-fringe-vintage-scalloped-sunshade.jpg",
+  "short": "Features This beach umbrella with fringe features a scalloped edge and soft cotton tassels, adding a vintage bohemian touch to any outdoor space. It is built with a solid beech wood pole and zinc alloy tilt hinge, allowing you to adjust the angle for optimal s",
+  "scope": "secondary"
+ },
+ {
+  "id": 650,
+  "name": "Boho Floral Beach Umbrella with Tassels &#8211; Summer Essential",
+  "slug": "boho-floral-beach-umbrella",
+  "image": "/images/products/boho-floral-beach-umbrella.jpg",
+  "short": "Features Boasting an exquisite boho floral pattern, this beach umbrella adds a touch of artistic charm to your seaside escape. Adorned with elegant tassels, it brings a whimsical and romantic vibe to any beach setting. Crafted from high-quality, UV-resistant f",
+  "scope": "secondary"
+ },
+ {
+  "id": 162,
+  "name": "Outdoor Beach Umbrella: Perfect for Sunny Escapes",
+  "slug": "outdoor-beach-umbrella-stylish-shade",
+  "image": "/images/products/outdoor-beach-umbrella-stylish-shade.jpg",
+  "short": "Features Boasts a large, curved canopy for extensive sun protection. Sturdy wooden pole ensures stable support on various surfaces. Available in charming pastel colors to match your style. Easy &#8211; to &#8211; set &#8211; up design for quick shade anywhere ",
+  "scope": "secondary"
+ },
+ {
+  "id": 31,
+  "name": "Beach Umbrella With Tassile",
+  "slug": "beach-umbrella-with-tassile",
+  "image": "/images/products/beach-umbrella-with-tassile.jpg",
+  "short": "Beach Umbrella With Tassile",
+  "scope": "secondary"
+ },
+ {
+  "id": 195,
+  "name": "Ultralight Folding Umbrella",
+  "slug": "ultralight-umbrella",
+  "image": "/images/products/ultralight-umbrella.png",
+  "short": "165 g ultralight 6-rib folding umbrella: 100 cm canopy, folds to 23 cm / 8 cm. Built to your artwork and target market — request a quote for your specification.",
+  "scope": "primary"
+ }
 ]

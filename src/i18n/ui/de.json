@@ -285,5 +285,13 @@
  "hubProducts": {
   "title": "Produkte in dieser Kategorie",
   "intro": "Einige repräsentative Modelle dieser Kategorie. Jedes Modell wird nach Ihrer Grafik und Ihrem Zielmarkt gefertigt — fordern Sie ein Angebot für Ihre Spezifikation an."
+ },
+ "marketTags": {
+  "label": "Entwickelt für",
+  "values": {
+   "lightweight": "Ultraleicht · 165 g",
+   "japan_korea": "Bevorzugt in Japan und Korea",
+   "travel_commute": "Reisen und Stadtpendeln"
+  }
  }
 }

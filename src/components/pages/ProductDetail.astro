@@ -3,6 +3,7 @@ import Base from '../../layouts/Base.astro';
 import products from '../../data/products.json';
 import specs from '../../data/product-specs.json';
 import hubProducts from '../../data/hub-products.json';
+import marketTags from '../../data/product-market-tags.json';
 import { DEFAULT_LOCALE, localePath } from '../../i18n/config.mjs';
 import { ui, productCopy, specCopy } from '../../i18n/dict.mjs';
 import { productSchema, cleanText } from '../../i18n/schema.mjs';
@@ -32,12 +33,12 @@ const description = `${cleanText(copy.name)} — ${seoLead}`.trim();
 // table and the JSON-LD below can never publish an unconfirmed specification.
 const SPEC_FIELDS = [
   'sku', 'type', 'opening', 'ribs', 'ribMaterial', 'shaft', 'fabric',
-  'fabricWeight', 'diameter', 'ribLength', 'closedLength', 'weight',
-  'handle', 'printing', 'packing',
+  'fabricWeight', 'diameter', 'openHeight', 'ribLength', 'closedLength',
+  'closedDiameter', 'weight', 'handle', 'printing', 'packing',
 ];
 const NUMERIC_UNITS = {
-  fabricWeight: 'g/m²', diameter: 'cm', ribLength: 'cm',
-  closedLength: 'cm', weight: 'g',
+  fabricWeight: 'g/m²', diameter: 'cm', openHeight: 'cm', ribLength: 'cm',
+  closedLength: 'cm', closedDiameter: 'cm', weight: 'g',
 };
 const spec = specs[product.slug] || {};
 const specRows = SPEC_FIELDS.flatMap((key) => {
@@ -61,7 +62,14 @@ const specRows = SPEC_FIELDS.flatMap((key) => {
   return [[s.labels[key], value]];
 });
 
-const productNode = productSchema(locale, product, cleanText(copy.name), cleanText(copy.short), specRows, hubs);
+// Market-preference tags: optional per product. Copy is translated via the
+// five-locale ui.marketTags dictionary; no CJK leaks into non-Chinese pages.
+const marketTagIds = marketTags[product.slug] || [];
+const marketTagLabels = marketTagIds
+  .map((id) => t.marketTags?.values?.[id])
+  .filter(Boolean);
+
+const productNode = productSchema(locale, product, cleanText(copy.name), cleanText(copy.short), specRows, hubs, marketTagLabels);
 ---
 <Base path={`/product/${product.slug}/`} locale={locale} title={title} description={description} structuredData={[productNode]}>
   <article class="wrap prose">
@@ -76,6 +84,12 @@ const productNode = productSchema(locale, product, cleanText(copy.name), cleanTe
         {hubs.map((hub, i) => (
           <><a href={L(`/${hub}/`)}>{t.hubs[hub]}</a>{i < hubs.length - 1 ? ' · ' : ''}</>
         ))}
+      </p>
+    )}
+    {marketTagLabels.length > 0 && (
+      <p class="product-market-tags">
+        <span>{t.marketTags.label}: </span>
+        {marketTagLabels.map((label) => <span class="market-tag">{label}</span>)}
       </p>
     )}
     {copy.short && <p>{copy.short}</p>}

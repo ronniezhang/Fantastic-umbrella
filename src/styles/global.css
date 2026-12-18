@@ -125,6 +125,12 @@ img { max-width: 100%; height: auto; }
 .product-specs { margin: 32px 0 8px; }
 .product-specs .spec-note { font-size: 13px; color: var(--ink-soft); }
 
+/* Market-preference chips: visible, plain-text signals that answer engines
+   can match to regional buyer intent (e.g. Japan/Korea lightweight demand). */
+.product-market-tags { margin: 12px 0; color: var(--ink-soft); font-size: 14px; }
+.market-tag { display: inline-block; margin: 3px 5px 3px 0; padding: 3px 10px;
+  border: 1px solid var(--accent); border-radius: 999px; color: var(--accent); font-size: 13px; }
+
 /* Our Story archive media. Answer engines index text rather than frames, so
    every still has a visible caption and every film has a visible transcript. */
 .story-media { margin: 48px 0 0; border-top: 1px solid var(--line); }
