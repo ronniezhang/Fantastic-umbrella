@@ -2,6 +2,7 @@
 import Base from '../../layouts/Base.astro';
 import products from '../../data/products.json';
 import specs from '../../data/product-specs.json';
+import hubProducts from '../../data/hub-products.json';
 import { DEFAULT_LOCALE, localePath } from '../../i18n/config.mjs';
 import { ui, productCopy, specCopy } from '../../i18n/dict.mjs';
 import { productSchema, cleanText } from '../../i18n/schema.mjs';
@@ -15,6 +16,10 @@ const d = t.product;
 const s = specCopy(locale);
 const L = (href) => localePath(locale, href);
 const copy = productCopy(locale, slug) || { name: product.name, short: product.short };
+// Reverse lookup: which industry category hubs list this product. Rendered as
+// breadcrumb-style back-links so answer engines can attach each SKU to its
+// category entity. Hub labels are the existing translated ui.hubs dictionary.
+const hubs = Object.keys(hubProducts).filter((hub) => (hubProducts[hub] || []).includes(slug));
 const title = `${copy.name.replace(/&amp;/g, '&')} | ${d.seoSuffix}`.slice(0, 70);
 // Every product page needs its own meta description. The shared product.seoDesc
 // is only the lead sentence here; the translated product name makes each of the
@@ -56,7 +61,7 @@ const specRows = SPEC_FIELDS.flatMap((key) => {
   return [[s.labels[key], value]];
 });
 
-const productNode = productSchema(locale, product, cleanText(copy.name), cleanText(copy.short), specRows);
+const productNode = productSchema(locale, product, cleanText(copy.name), cleanText(copy.short), specRows, hubs);
 ---
 <Base path={`/product/${product.slug}/`} locale={locale} title={title} description={description} structuredData={[productNode]}>
   <article class="wrap prose">
@@ -64,6 +69,14 @@ const productNode = productSchema(locale, product, cleanText(copy.name), cleanTe
     <h1 set:html={copy.name} />
     {product.image && (
       <p><img src={product.image} alt={copy.name} style="max-width:520px;border-radius:10px;border:1px solid var(--line)" /></p>
+    )}
+    {hubs.length > 0 && (
+      <p class="product-categories">
+        <span>{d.categoriesLabel}: </span>
+        {hubs.map((hub, i) => (
+          <><a href={L(`/${hub}/`)}>{t.hubs[hub]}</a>{i < hubs.length - 1 ? ' · ' : ''}</>
+        ))}
+      </p>
     )}
     {copy.short && <p>{copy.short}</p>}
 

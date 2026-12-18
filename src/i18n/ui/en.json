@@ -121,7 +121,8 @@
   ],
   "disclaimer": "The technical specification above lists the confirmed values for this model. MOQ, lead time and trade terms are not published as fixed values — they are confirmed in writing with your quotation.",
   "seoSuffix": "Custom Umbrella OEM Partner",
-  "seoDesc": "Custom printing, frame, size and fabric options for B2B programmes. Request a quotation and specification sheet for this product."
+  "seoDesc": "Custom printing, frame, size and fabric options for B2B programmes. Request a quotation and specification sheet for this product.",
+  "categoriesLabel": "Category"
  },
  "form": {
   "title": "Send us your enquiry",
@@ -280,5 +281,9 @@
   "sun-parasols": "Sun & garden",
   "promotional-umbrellas": "Promotional",
   "rain-umbrellas": "Rain"
+ },
+ "hubProducts": {
+  "title": "Products in this category",
+  "intro": "A few representative models from this category. Every model is built to your artwork and target market — request a quote for your specification."
  }
 }

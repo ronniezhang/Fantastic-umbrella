@@ -3,8 +3,10 @@ import Base from '../../layouts/Base.astro';
 import EnquiryForm from '../EnquiryForm.astro';
 import StoryMedia from './StoryMedia.astro';
 import EntityCard from './EntityCard.astro';
+import HubProducts from './HubProducts.astro';
 import pages from '../../data/pages.json';
 import media from '../../data/story-media.json';
+import hubProducts from '../../data/hub-products.json';
 import { DEFAULT_LOCALE } from '../../i18n/config.mjs';
 import { pageTexts, pageTitle, storyMedia } from '../../i18n/dict.mjs';
 import { localizeHtml, localizeLinks } from '../../i18n/html.mjs';
@@ -60,6 +62,7 @@ const hubNodes = HUB_SLUGS.includes(page.slug)
       translated[1] || page.title,
       enPages.pages[page.slug]?.texts || [],
       translated,
+      hubProducts[page.slug] || [],
     )
   : [];
 
@@ -69,6 +72,7 @@ const extraNodes = [faqNode, aboutNode, ...mediaNodes, ...hubNodes].filter(Boole
   <article class="wrap prose">
     {!hasH1 && <h1 set:html={heading} />}
     <div set:html={parts[0]} />
+    {HUB_SLUGS.includes(page.slug) && <HubProducts locale={locale} hubSlug={page.slug} />}
     {page.slug === 'our-story' && <StoryMedia locale={locale} />}
     {page.slug === 'our-story' && <EntityCard locale={locale} />}
     {parts.length > 1 && (

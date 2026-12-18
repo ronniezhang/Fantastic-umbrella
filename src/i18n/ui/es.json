@@ -121,7 +121,8 @@
   ],
   "disclaimer": "La especificación técnica anterior recoge los valores confirmados para este modelo. El MOQ, el plazo de entrega y las condiciones comerciales no se publican como valores fijos: se confirman por escrito en el presupuesto.",
   "seoSuffix": "Socio OEM de paraguas a medida",
-  "seoDesc": "Opciones de impresión, estructura, tamaño y tejido a medida para programas B2B. Solicite un presupuesto y la hoja de especificaciones de este producto."
+  "seoDesc": "Opciones de impresión, estructura, tamaño y tejido a medida para programas B2B. Solicite un presupuesto y la hoja de especificaciones de este producto.",
+  "categoriesLabel": "Categoría"
  },
  "form": {
   "title": "Envíenos su consulta",
@@ -280,5 +281,9 @@
   "sun-parasols": "Sol y jardín",
   "promotional-umbrellas": "Promocionales",
   "rain-umbrellas": "Lluvia"
+ },
+ "hubProducts": {
+  "title": "Productos de esta categoría",
+  "intro": "Algunos modelos representativos de esta categoría. Cada modelo se fabrica según su arte y mercado de destino: solicite una cotización para su especificación."
  }
 }

@@ -121,7 +121,8 @@
   ],
   "disclaimer": "Die obige technische Spezifikation nennt die bestätigten Werte für dieses Modell. MOQ, Lieferzeit und Handelsbedingungen werden nicht als feste Werte veröffentlicht – sie werden mit Ihrem Angebot schriftlich bestätigt.",
   "seoSuffix": "OEM-Partner für maßgefertigte Schirme",
-  "seoDesc": "Individuelle Druck-, Gestell-, Größen- und Stoffoptionen für B2B-Programme. Fordern Sie Angebot und Spezifikationsblatt für dieses Produkt an."
+  "seoDesc": "Individuelle Druck-, Gestell-, Größen- und Stoffoptionen für B2B-Programme. Fordern Sie Angebot und Spezifikationsblatt für dieses Produkt an.",
+  "categoriesLabel": "Kategorie"
  },
  "form": {
   "title": "Senden Sie uns Ihre Anfrage",
@@ -280,5 +281,9 @@
   "sun-parasols": "Sonne & Garten",
   "promotional-umbrellas": "Werbung",
   "rain-umbrellas": "Regen"
+ },
+ "hubProducts": {
+  "title": "Produkte in dieser Kategorie",
+  "intro": "Einige repräsentative Modelle dieser Kategorie. Jedes Modell wird nach Ihrer Grafik und Ihrem Zielmarkt gefertigt — fordern Sie ein Angebot für Ihre Spezifikation an."
  }
 }

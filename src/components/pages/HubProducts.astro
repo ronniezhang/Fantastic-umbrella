@@ -1,0 +1,41 @@
+---
+import products from '../../data/products.json';
+import hubProducts from '../../data/hub-products.json';
+import { DEFAULT_LOCALE, localePath } from '../../i18n/config.mjs';
+import { ui, productCopy } from '../../i18n/dict.mjs';
+
+const { locale = DEFAULT_LOCALE, hubSlug } = Astro.props;
+const slugs = hubProducts[hubSlug] || [];
+const t = ui(locale);
+const L = (href) => localePath(locale, href);
+
+// Category hubs cross-link to the concrete products that actually belong to
+// them. Slugs and names come from the verified catalogue and its five-locale
+// product copy, so no claim or translation is invented here. Hubs with no
+// dedicated product (reverse / parasols / promotional / rain) render nothing.
+const items = slugs
+  .map((slug) => products.find((p) => p.slug === slug))
+  .filter(Boolean)
+  .map((p) => ({ ...p, displayName: productCopy(locale, p.slug)?.name || p.name }));
+---
+{items.length > 0 && (
+  <section class="hub-products" aria-labelledby="hub-products-heading">
+    <h2 id="hub-products-heading">{t.hubProducts.title}</h2>
+    <p>{t.hubProducts.intro}</p>
+    <div class="product-grid">
+      {items.map((item) => (
+        <a class="product-card" href={L(`/product/${item.slug}/`)}>
+          <div class="thumb">
+            {item.image
+              ? <img src={item.image} alt={item.displayName} loading="lazy" />
+              : <span style="color:#8b9aa8;font-size:13px">{t.common.imagePending}</span>}
+          </div>
+          <div class="body">
+            <h3 set:html={item.displayName} />
+            <span class="link">{t.common.viewEnquire}</span>
+          </div>
+        </a>
+      ))}
+    </div>
+  </section>
+)}

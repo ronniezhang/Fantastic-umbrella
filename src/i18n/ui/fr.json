@@ -121,7 +121,8 @@
   ],
   "disclaimer": "La spécification technique ci-dessus indique les valeurs confirmées pour ce modèle. Le MOQ, le délai de livraison et les conditions commerciales ne sont pas publiés comme des valeurs fixes : ils sont confirmés par écrit dans votre devis.",
   "seoSuffix": "Partenaire OEM de parapluies sur mesure",
-  "seoDesc": "Options d'impression, d'armature, de taille et de tissu personnalisées pour les programmes B2B. Demandez un devis et une fiche technique pour ce produit."
+  "seoDesc": "Options d'impression, d'armature, de taille et de tissu personnalisées pour les programmes B2B. Demandez un devis et une fiche technique pour ce produit.",
+  "categoriesLabel": "Catégorie"
  },
  "form": {
   "title": "Envoyez-nous votre demande",
@@ -280,5 +281,9 @@
   "sun-parasols": "Soleil & jardin",
   "promotional-umbrellas": "Promotionnels",
   "rain-umbrellas": "Pluie"
+ },
+ "hubProducts": {
+  "title": "Produits de cette catégorie",
+  "intro": "Quelques modèles représentatifs de cette catégorie. Chaque modèle est fabriqué selon votre visuel et votre marché cible — demandez un devis pour votre spécification."
  }
 }

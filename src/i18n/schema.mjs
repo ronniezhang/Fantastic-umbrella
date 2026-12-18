@@ -66,12 +66,19 @@ export function faqSchema(locale, sourceTexts, translatedTexts) {
 /** Product node for a detail page. No offers/price: B2B quotes are per project.
  *  specRows are the very same label/value pairs rendered in the visible
  *  specification table, so structured data can never drift from the page. */
-export function productSchema(locale, product, name, description, specRows = []) {
+export function productSchema(locale, product, name, description, specRows = [], hubSlugs = []) {
   const url = `${SITE}${localePath(locale, `/product/${product.slug}/`)}`;
   const additionalProperty = specRows.map(([label, value]) => ({
     '@type': 'PropertyValue',
     name: cleanText(label),
     value: cleanText(value),
+  }));
+  // Attach each SKU to its industry category hub(s), so answer engines can
+  // resolve the product → category relationship structurally, not just via
+  // the visible back-links.
+  const isPartOf = hubSlugs.map((hub) => ({
+    '@type': 'CollectionPage',
+    '@id': `${SITE}${localePath(locale, `/${hub}/`)}#webpage`,
   }));
   return {
     '@type': 'Product',
@@ -85,6 +92,7 @@ export function productSchema(locale, product, name, description, specRows = [])
     brand: { '@type': 'Brand', name: 'Fantastic Umbrella' },
     seller: { '@id': ORG_ID },
     ...(additionalProperty.length ? { additionalProperty } : {}),
+    ...(isPartOf.length ? { isPartOf } : {}),
   };
 }
 
@@ -101,7 +109,7 @@ export function productSchema(locale, product, name, description, specRows = [])
  * Questions are located from the English source texts (same node order across
  * locales, guaranteed by verify:i18n) and answered from the translated texts.
  */
-export function categoryHubSchema(locale, slug, title, description, sourceTexts, translatedTexts) {
+export function categoryHubSchema(locale, slug, title, description, sourceTexts, translatedTexts, productSlugs = []) {
   const url = `${SITE}${localePath(locale, `/${slug}/`)}`;
   const indices = [];
   sourceTexts.forEach((text, i) => {
@@ -116,6 +124,10 @@ export function categoryHubSchema(locale, slug, title, description, sourceTexts,
         : null;
     })
     .filter(Boolean);
+  const hasPart = productSlugs.map((pslug) => ({
+    '@type': 'Product',
+    '@id': `${SITE}${localePath(locale, `/product/${pslug}/`)}#product`,
+  }));
   const collection = {
     '@type': 'CollectionPage',
     '@id': `${url}#webpage`,
@@ -125,6 +137,7 @@ export function categoryHubSchema(locale, slug, title, description, sourceTexts,
     inLanguage: locale,
     isPartOf: { '@id': WEBSITE_ID },
     about: { '@id': ORG_ID },
+    ...(hasPart.length ? { hasPart } : {}),
   };
   const faq = mainEntity.length
     ? {
