@@ -297,6 +297,10 @@
   "type": "men_two_fold",
   "diameter": 124,
   "openHeight": 78,
-  "closedLength": 52
+  "closedLength": 52,
+  "ribs": 8,
+  "ribMaterial": "fiberglass",
+  "shaft": "steel",
+  "fabric": "pongee_280t"
  }
 }
