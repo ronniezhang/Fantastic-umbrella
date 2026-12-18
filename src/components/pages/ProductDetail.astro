@@ -86,28 +86,42 @@ const productNode = productSchema(locale, product, cleanText(copy.name), cleanTe
     <h1 set:html={copy.name} />
     {galleryImages.length > 0 ? (
       <div class="product-gallery" data-gallery>
-        <div class="gallery-viewport" data-gallery-track>
-          {galleryImages.map((img, i) => (
-            <figure class="gallery-slide">
-              <img src={img.file} alt={img.alt} loading={i === 0 ? 'eager' : 'lazy'} />
-            </figure>
-          ))}
+        <div class="gallery-stage">
+          <div class="gallery-viewport" data-gallery-track>
+            {galleryImages.map((img, i) => (
+              <figure class="gallery-slide">
+                <img src={img.file} alt={img.alt} loading={i === 0 ? 'eager' : 'lazy'} />
+              </figure>
+            ))}
+          </div>
+          {galleryImages.length > 1 && (
+            <>
+              <button type="button" class="gallery-arrow gallery-prev" data-gallery-prev aria-label={t.gallery?.prev || 'Previous image'}>
+                <span aria-hidden="true">&#8249;</span>
+              </button>
+              <button type="button" class="gallery-arrow gallery-next" data-gallery-next aria-label={t.gallery?.next || 'Next image'}>
+                <span aria-hidden="true">&#8250;</span>
+              </button>
+            </>
+          )}
         </div>
         {galleryImages.length > 1 && (
-          <>
-            <button type="button" class="gallery-arrow gallery-prev" data-gallery-prev aria-label={t.gallery?.prev || 'Previous image'}>
-              <span aria-hidden="true">&#8249;</span>
-            </button>
-            <button type="button" class="gallery-arrow gallery-next" data-gallery-next aria-label={t.gallery?.next || 'Next image'}>
-              <span aria-hidden="true">&#8250;</span>
-            </button>
-            <div class="gallery-dots" data-gallery-dots aria-label={t.gallery?.label || 'Choose image'}>
-              {galleryImages.map((img, i) => (
-                <button type="button" class="gallery-dot" data-gallery-dot data-index={i}
-                  aria-label={`${i + 1}`} aria-current={i === 0 ? 'true' : 'false'}></button>
-              ))}
-            </div>
-          </>
+          <div class="gallery-thumbs" data-gallery-thumbs aria-label={t.gallery?.label || 'Choose image'}>
+            {galleryImages.map((img, i) => (
+              <button type="button" class="gallery-thumb" data-gallery-thumb data-index={i}
+                style={`background-image:url('${img.file}')`}
+                aria-label={`${t.gallery?.label || 'Image'} ${i + 1}`}
+                aria-current={i === 0 ? 'true' : 'false'}></button>
+            ))}
+          </div>
+        )}
+        {galleryImages.length > 1 && (
+          <div class="gallery-dots" data-gallery-dots aria-label={t.gallery?.label || 'Choose image'}>
+            {galleryImages.map((img, i) => (
+              <button type="button" class="gallery-dot" data-gallery-dot data-index={i}
+                aria-label={`${i + 1}`} aria-current={i === 0 ? 'true' : 'false'}></button>
+            ))}
+          </div>
         )}
       </div>
     ) : (product.image && (
@@ -169,6 +183,7 @@ const productNode = productSchema(locale, product, cleanText(copy.name), cleanTe
     const slides = Array.from(track.querySelectorAll<HTMLElement>('.gallery-slide'));
     if (slides.length < 2) return;
     const dots = Array.from(root.querySelectorAll<HTMLElement>('[data-gallery-dot]'));
+    const thumbs = Array.from(root.querySelectorAll<HTMLElement>('[data-gallery-thumb]'));
     const prev = root.querySelector<HTMLButtonElement>('[data-gallery-prev]');
     const next = root.querySelector<HTMLButtonElement>('[data-gallery-next]');
 
@@ -177,6 +192,10 @@ const productNode = productSchema(locale, product, cleanText(copy.name), cleanTe
       dots.forEach((dot, i) => {
         dot.classList.toggle('is-active', i === index);
         dot.setAttribute('aria-current', i === index ? 'true' : 'false');
+      });
+      thumbs.forEach((thumb, i) => {
+        thumb.classList.toggle('is-active', i === index);
+        thumb.setAttribute('aria-current', i === index ? 'true' : 'false');
       });
       if (prev) prev.disabled = index === 0;
       if (next) next.disabled = index === slides.length - 1;
@@ -190,6 +209,7 @@ const productNode = productSchema(locale, product, cleanText(copy.name), cleanTe
     prev?.addEventListener('click', () => goTo(index - 1));
     next?.addEventListener('click', () => goTo(index + 1));
     dots.forEach((dot, i) => dot.addEventListener('click', () => goTo(i)));
+    thumbs.forEach((thumb, i) => thumb.addEventListener('click', () => goTo(i)));
 
     // Keep controls in sync when the visitor swipes / scrolls natively.
     let queued = false;
