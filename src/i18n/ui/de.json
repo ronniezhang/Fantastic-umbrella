@@ -296,7 +296,11 @@
    "wind_resistant": "Windbeständiges Gestell",
    "eu_us_preference": "Bevorzugt in der EU und den USA",
    "heavy_duty_280t": "Robustes 280T-Schirmdach",
-   "business_quality": "Qualität im Business-Format"
+   "business_quality": "Qualität im Business-Format",
+   "golf_course": "Golfplatz",
+   "business_travel": "Geschäftsreisen",
+   "hotel_reception": "Hotel-Empfang",
+   "premium_lightweight": "Hochwertig & leicht"
   }
  },
  "gallery": {
@@ -315,7 +319,15 @@
    "tfFrameCenter": "Verstärktes Gestell, Detail der Mittelstange",
    "tfRibJoint": "Rippenverbindung und Streben, Detail",
    "tfInUse": "Schirm im Regeneinsatz, Detail",
-   "tfSpecDrawing": "Maßzeichnung: 124 cm Schirmdach, 78 cm Höhe offen, 52 cm zusammengeklappt"
+   "tfSpecDrawing": "Maßzeichnung: 124 cm Schirmdach, 78 cm Höhe offen, 52 cm zusammengeklappt",
+   "cfOpenSide": "Carbonfaser-Golfschirm, geöffnet, Frontansicht",
+   "cfOutdoor": "Carbonfaser-Golfschirm im Außeneinsatz, Draufsicht",
+   "cfOpenAngle": "Carbonfaser-Golfschirm, geöffnet, Schrägansicht",
+   "cfHandle": "Carbonfaser-Griff mit Metallring, Detail",
+   "cfShaft": "Carbonfaser-Gewebe am Schaft, Detail",
+   "cfFrame": "Rippen und Mittelstange des Golfschirms, Nahaufnahme",
+   "cfColour": "Zweifarbige Wunschfarbe des Schirmdachs, geöffneter Schirm",
+   "cfSpecDrawing": "Maßzeichnung: 123 cm Schirmdach, 93 cm zusammengeklappt"
   },
   "prev": "Vorheriges Bild",
   "next": "Nächstes Bild",

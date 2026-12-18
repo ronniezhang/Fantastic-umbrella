@@ -296,7 +296,11 @@
    "wind_resistant": "加固抗风伞架",
    "eu_us_preference": "欧美市场偏好款",
    "heavy_duty_280t": "280T 加厚伞布",
-   "business_quality": "商务高品质"
+   "business_quality": "商务高品质",
+   "golf_course": "高尔夫球场",
+   "business_travel": "商务出行",
+   "hotel_reception": "酒店接待",
+   "premium_lightweight": "高档轻量"
   }
  },
  "gallery": {
@@ -315,7 +319,15 @@
    "tfFrameCenter": "加固伞架中心特写",
    "tfRibJoint": "伞骨关节细节",
    "tfInUse": "雨天使用场景",
-   "tfSpecDrawing": "尺寸图：伞面 124 厘米，撑开高度 78 厘米，收合 52 厘米"
+   "tfSpecDrawing": "尺寸图：伞面 124 厘米，撑开高度 78 厘米，收合 52 厘米",
+   "cfOpenSide": "碳纤维高尔夫伞，撑开正面图",
+   "cfOutdoor": "碳纤维高尔夫伞户外使用场景，俯视图",
+   "cfOpenAngle": "碳纤维高尔夫伞，撑开斜视图",
+   "cfHandle": "碳纤维手柄配金属环细节",
+   "cfShaft": "中棒碳纤维编织纹理细节",
+   "cfFrame": "高尔夫伞伞骨与中棒特写",
+   "cfColour": "双拼色定制伞面选项，撑开状态",
+   "cfSpecDrawing": "尺寸图：伞面直径 123 厘米，收合长度 93 厘米"
   },
   "prev": "上一张图片",
   "next": "下一张图片",

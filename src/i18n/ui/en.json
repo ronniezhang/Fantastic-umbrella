@@ -296,7 +296,11 @@
    "wind_resistant": "Wind-resistant frame",
    "eu_us_preference": "EU & US preference",
    "heavy_duty_280t": "Heavy-duty 280T canopy",
-   "business_quality": "Business-grade quality"
+   "business_quality": "Business-grade quality",
+   "golf_course": "Golf course",
+   "business_travel": "Business travel",
+   "hotel_reception": "Hotel reception",
+   "premium_lightweight": "Premium & lightweight"
   }
  },
  "gallery": {
@@ -315,7 +319,15 @@
    "tfFrameCenter": "Reinforced umbrella frame, centre shaft close-up",
    "tfRibJoint": "Umbrella rib joint and stretchers, detail",
    "tfInUse": "Large umbrella used in heavy rain, wind-resistant canopy in use",
-   "tfSpecDrawing": "Size drawing: 124 cm open diameter, 78 cm open height, folds to 52 cm"
+   "tfSpecDrawing": "Size drawing: 124 cm open diameter, 78 cm open height, folds to 52 cm",
+   "cfOpenSide": "Carbon-fibre golf umbrella, open, front view",
+   "cfOutdoor": "Carbon-fibre golf umbrella in outdoor use, top view",
+   "cfOpenAngle": "Carbon-fibre golf umbrella, open, angled view",
+   "cfHandle": "Carbon-fibre umbrella handle with metal collar, detail",
+   "cfShaft": "Carbon-fibre weave on umbrella shaft, detail",
+   "cfFrame": "Golf umbrella ribs and centre shaft, close-up",
+   "cfColour": "Two-tone custom canopy colour option, open umbrella",
+   "cfSpecDrawing": "Size drawing: 123 cm open diameter, 93 cm closed length"
   },
   "prev": "Previous image",
   "next": "Next image",

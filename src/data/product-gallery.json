@@ -62,5 +62,39 @@
    "file": "/images/products/two-fold-umbrella-spec.png",
    "altKey": "tfSpecDrawing"
   }
+ ],
+ "carbon-fibre-golf-umbrella": [
+  {
+   "file": "/images/products/carbon-fibre-golf-umbrella-1.png",
+   "altKey": "cfOpenSide"
+  },
+  {
+   "file": "/images/products/carbon-fibre-golf-umbrella-2.jpg",
+   "altKey": "cfOutdoor"
+  },
+  {
+   "file": "/images/products/carbon-fibre-golf-umbrella-3.png",
+   "altKey": "cfOpenAngle"
+  },
+  {
+   "file": "/images/products/carbon-fibre-golf-umbrella-4.png",
+   "altKey": "cfHandle"
+  },
+  {
+   "file": "/images/products/carbon-fibre-golf-umbrella-5.png",
+   "altKey": "cfShaft"
+  },
+  {
+   "file": "/images/products/carbon-fibre-golf-umbrella-6.jpg",
+   "altKey": "cfFrame"
+  },
+  {
+   "file": "/images/products/carbon-fibre-golf-umbrella-7.png",
+   "altKey": "cfColour"
+  },
+  {
+   "file": "/images/products/carbon-fibre-golf-umbrella-spec.png",
+   "altKey": "cfSpecDrawing"
+  }
  ]
 }

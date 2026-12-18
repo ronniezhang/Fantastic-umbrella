@@ -296,7 +296,11 @@
    "wind_resistant": "Estructura resistente al viento",
    "eu_us_preference": "Preferido en UE y EE. UU.",
    "heavy_duty_280t": "Copa resistente 280T",
-   "business_quality": "Calidad profesional"
+   "business_quality": "Calidad profesional",
+   "golf_course": "Campo de golf",
+   "business_travel": "Viajes de negocios",
+   "hotel_reception": "Recepciones de hotel",
+   "premium_lightweight": "Premium y ligero"
   }
  },
  "gallery": {
@@ -315,7 +319,15 @@
    "tfFrameCenter": "Estructura reforzada, detalle del mástil central",
    "tfRibJoint": "Unión de varillas y tirantes, detalle",
    "tfInUse": "Paraguas en uso bajo la lluvia, escena de resistencia al viento",
-   "tfSpecDrawing": "Dibujo de medidas: copa de 124 cm, altura abierta 78 cm, plegado 52 cm"
+   "tfSpecDrawing": "Dibujo de medidas: copa de 124 cm, altura abierta 78 cm, plegado 52 cm",
+   "cfOpenSide": "Paraguas de golf de fibra de carbono, abierto, vista frontal",
+   "cfOutdoor": "Paraguas de golf de fibra de carbono en uso exterior, vista superior",
+   "cfOpenAngle": "Paraguas de golf de fibra de carbono, abierto, vista angular",
+   "cfHandle": "Mango de fibra de carbono con anilla metálica, detalle",
+   "cfShaft": "Tejido de fibra de carbono en el mástil, detalle",
+   "cfFrame": "Varillas y mástil central del paraguas de golf, primer plano",
+   "cfColour": "Opción de color de copa bicolor personalizada, paraguas abierto",
+   "cfSpecDrawing": "Dibujo de medidas: copa de 123 cm, longitud plegada de 93 cm"
   },
   "prev": "Imagen anterior",
   "next": "Imagen siguiente",

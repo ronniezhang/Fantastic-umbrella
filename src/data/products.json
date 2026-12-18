@@ -110,5 +110,13 @@
   "image": "/images/products/two-fold-umbrella-3.png",
   "short": "Heavy-duty 124 cm men's two-fold umbrella in dense 280T pongee (ordinary umbrellas use 190T), with a fibreglass 8-rib frame and steel shaft. Opens to 78 cm, folds to 52 cm. A substantial, business-grade quality format preferred in EU and US markets — built to your artwork. Request a quote.",
   "scope": "primary"
+ },
+ {
+  "id": 747,
+  "name": "Carbon Fibre Golf Umbrella",
+  "slug": "carbon-fibre-golf-umbrella",
+  "image": "/images/products/carbon-fibre-golf-umbrella-1.png",
+  "short": "Lightweight, premium 123 cm straight golf umbrella with a carbon-fibre shaft and handle. Built for golf courses, business travel and hotel reception — made to your artwork. Request a quote.",
+  "scope": "primary"
  }
 ]

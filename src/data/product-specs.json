@@ -302,5 +302,12 @@
   "ribMaterial": "fiberglass",
   "shaft": "steel",
   "fabric": "pongee_280t"
+ },
+ "carbon-fibre-golf-umbrella": {
+  "type": "golf",
+  "diameter": 123,
+  "closedLength": 93,
+  "shaft": "carbon_fibre",
+  "handle": "carbon_fibre"
  }
 }

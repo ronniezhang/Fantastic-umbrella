@@ -296,7 +296,11 @@
    "wind_resistant": "Structure résistante au vent",
    "eu_us_preference": "Préféré dans l'UE et aux États-Unis",
    "heavy_duty_280t": "Verrière robuste 280T",
-   "business_quality": "Qualité professionnelle"
+   "business_quality": "Qualité professionnelle",
+   "golf_course": "Terrain de golf",
+   "business_travel": "Déplacements d'affaires",
+   "hotel_reception": "Réceptions d'hôtel",
+   "premium_lightweight": "Haut de gamme et léger"
   }
  },
  "gallery": {
@@ -315,7 +319,15 @@
    "tfFrameCenter": "Structure renforcée, gros plan du mât central",
    "tfRibJoint": "Jonction des baleines et des haubans, détail",
    "tfInUse": "Parapluie utilisé sous la pluie, scène de résistance au vent",
-   "tfSpecDrawing": "Schéma de dimensions : verrière 124 cm, hauteur ouverte 78 cm, replié 52 cm"
+   "tfSpecDrawing": "Schéma de dimensions : verrière 124 cm, hauteur ouverte 78 cm, replié 52 cm",
+   "cfOpenSide": "Parapluie de golf en fibre de carbone, ouvert, vue de face",
+   "cfOutdoor": "Parapluie de golf en fibre de carbone en usage extérieur, vue de dessus",
+   "cfOpenAngle": "Parapluie de golf en fibre de carbone, ouvert, vue en biais",
+   "cfHandle": "Poignée en fibre de carbone avec bague métallique, détail",
+   "cfShaft": "Tissage en fibre de carbone sur le mât, détail",
+   "cfFrame": "Baleines et mât central du parapluie de golf, gros plan",
+   "cfColour": "Option de verrière bicolore personnalisée, parapluie ouvert",
+   "cfSpecDrawing": "Schéma de dimensions : verrière 123 cm, longueur repliée 93 cm"
   },
   "prev": "Image précédente",
   "next": "Image suivante",
