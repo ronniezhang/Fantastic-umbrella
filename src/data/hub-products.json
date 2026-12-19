@@ -16,7 +16,9 @@
   "golf-umbrella",
   "carbon-fibre-golf-umbrella"
  ],
- "reverse-umbrellas": [],
+ "reverse-umbrellas": [
+  "ladies-umbrellas"
+ ],
  "beach-umbrellas": [
   "beach-umbrella-with-fringe-vintage-scalloped-sunshade",
   "boho-floral-beach-umbrella",
