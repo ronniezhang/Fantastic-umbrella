@@ -253,23 +253,61 @@ def main():
 
             # Read-only traffic breakdowns: separate human visits from bots and
             # verify whether visitors reach /contact/ and POST /api/enquiry.
-            breakdowns = [
-                ("TOP PATHS + METHOD (14d)",
-                 "httpRequestsAdaptiveGroups(limit: 40, filter: {date_geq: $since}, orderBy: [count_DESC])",
-                 "edgePath method"),
-                ("ENQUIRY / CONTACT PATHS (14d)",
-                 "httpRequestsAdaptiveGroups(limit: 20, filter: {date_geq: $since, edgePath: {in: [\"/api/enquiry\", \"/contact/\", \"/contact\"]}}, orderBy: [count_DESC])",
-                 "edgePath method"),
-                ("TOP COUNTRIES (14d)",
-                 "httpRequestsAdaptiveGroups(limit: 15, filter: {date_geq: $since}, orderBy: [count_DESC])",
-                 "country"),
-                ("TOP HTTP STATUS (14d)",
-                 "httpRequestsAdaptiveGroups(limit: 10, filter: {date_geq: $since}, orderBy: [count_DESC])",
-                 "responseStatus"),
-                ("TOP USER AGENTS (14d)",
-                 "httpRequestsAdaptiveGroups(limit: 20, filter: {date_geq: $since}, orderBy: [count_DESC])",
-                 "userAgent"),
-            ]
+            # Dimension names vary by zone/plan, so discover them first.
+            def gql_raw(query, variables=None):
+                req = urllib.request.Request(
+                    BASE + "/graphql",
+                    data=json.dumps({"query": query,
+                                     "variables": variables or {}}).encode("utf-8"),
+                    method="POST",
+                    headers={
+                        "Authorization": "Bearer " + TOKEN,
+                        "Content-Type": "application/json",
+                        "User-Agent": "workbuddy-cf-zone-setup",
+                    },
+                )
+                with urllib.request.urlopen(req, timeout=30) as res:
+                    return json.loads(res.read().decode("utf-8", "replace"))
+
+            dim_fields = set()
+            for tname in ("HttpRequestsAdaptiveGroupsDimensions",
+                          "HttpRequests1dGroupsDimensions"):
+                try:
+                    doc = gql_raw('query { __type(name: "%s") { fields { name } } }' % tname)
+                    f = (((doc.get("data") or {}).get("__type") or {}).get("fields") or [])
+                    dim_fields |= set(x.get("name") for x in f if x.get("name"))
+                except Exception:
+                    pass
+            print("ADAPTIVE DIMENSIONS: " + ", ".join(sorted(dim_fields)))
+
+            def pick(*cands):
+                for c in cands:
+                    if c in dim_fields:
+                        return c
+                return None
+
+            path_dim = pick("edgePath", "requestPath", "path", "url")
+            country_dim = pick("country", "clientCountry", "clientCountryName", "clientCountryCode")
+            status_dim = pick("responseStatus", "httpResponseStatus", "status")
+            method_dim = pick("method", "clientRequestMethod")
+            ua_dim = pick("userAgent", "clientRequestUserAgent")
+            base_clause = "httpRequestsAdaptiveGroups(limit: %d, filter: {date_geq: $since}, orderBy: [count_DESC])"
+
+            breakdowns = []
+            if path_dim:
+                dims = " ".join(x for x in (path_dim, method_dim) if x)
+                breakdowns.append(("TOP PATHS + METHOD (14d)", base_clause % 40, dims))
+                breakdowns.append((
+                    "ENQUIRY / CONTACT PATHS (14d)",
+                    'httpRequestsAdaptiveGroups(limit: 30, filter: {date_geq: $since, %s: {in: ["/api/enquiry", "/contact/", "/contact"]}}, orderBy: [count_DESC])' % path_dim,
+                    dims))
+            if country_dim:
+                breakdowns.append(("TOP COUNTRIES (14d)", base_clause % 15, country_dim))
+            if status_dim:
+                breakdowns.append(("TOP HTTP STATUS (14d)", base_clause % 10, status_dim))
+            if ua_dim:
+                breakdowns.append(("TOP USER AGENTS (14d)", base_clause % 20, ua_dim))
+
             for label, group_clause, dims in breakdowns:
                 q = (
                     "query ZoneBreakdown($zoneTag: String!, $since: String!) {"
@@ -279,19 +317,7 @@ def main():
                     "}" % (group_clause, dims)
                 )
                 try:
-                    req = urllib.request.Request(
-                        BASE + "/graphql",
-                        data=json.dumps({"query": q, "variables": {
-                            "zoneTag": zone_tag, "since": since}}).encode("utf-8"),
-                        method="POST",
-                        headers={
-                            "Authorization": "Bearer " + TOKEN,
-                            "Content-Type": "application/json",
-                            "User-Agent": "workbuddy-cf-zone-setup",
-                        },
-                    )
-                    with urllib.request.urlopen(req, timeout=30) as res:
-                        doc = json.loads(res.read().decode("utf-8", "replace"))
+                    doc = gql_raw(q, {"zoneTag": zone_tag, "since": since})
                     errs = doc.get("errors") or []
                     if errs:
                         print("--- %s: GQL error %s" % (
