@@ -250,6 +250,63 @@ def main():
                         print("   %s  %d requests" % (dim.get("date", "?"), reqs))
             except Exception as err:
                 print("GQL traffic request failed: %s" % err)
+
+            # Read-only traffic breakdowns: separate human visits from bots and
+            # verify whether visitors reach /contact/ and POST /api/enquiry.
+            breakdowns = [
+                ("TOP PATHS + METHOD (14d)",
+                 "httpRequestsAdaptiveGroups(limit: 40, filter: {date_geq: $since}, orderBy: [count_DESC])",
+                 "edgePath method"),
+                ("ENQUIRY / CONTACT PATHS (14d)",
+                 "httpRequestsAdaptiveGroups(limit: 20, filter: {date_geq: $since, edgePath: {in: [\"/api/enquiry\", \"/contact/\", \"/contact\"]}}, orderBy: [count_DESC])",
+                 "edgePath method"),
+                ("TOP COUNTRIES (14d)",
+                 "httpRequestsAdaptiveGroups(limit: 15, filter: {date_geq: $since}, orderBy: [count_DESC])",
+                 "country"),
+                ("TOP HTTP STATUS (14d)",
+                 "httpRequestsAdaptiveGroups(limit: 10, filter: {date_geq: $since}, orderBy: [count_DESC])",
+                 "responseStatus"),
+                ("TOP USER AGENTS (14d)",
+                 "httpRequestsAdaptiveGroups(limit: 20, filter: {date_geq: $since}, orderBy: [count_DESC])",
+                 "userAgent"),
+            ]
+            for label, group_clause, dims in breakdowns:
+                q = (
+                    "query ZoneBreakdown($zoneTag: String!, $since: String!) {"
+                    "  viewer { zones(filter: {zoneTag: $zoneTag}) {"
+                    "    %s { count dimensions { %s } }"
+                    "  } }"
+                    "}" % (group_clause, dims)
+                )
+                try:
+                    req = urllib.request.Request(
+                        BASE + "/graphql",
+                        data=json.dumps({"query": q, "variables": {
+                            "zoneTag": zone_tag, "since": since}}).encode("utf-8"),
+                        method="POST",
+                        headers={
+                            "Authorization": "Bearer " + TOKEN,
+                            "Content-Type": "application/json",
+                            "User-Agent": "workbuddy-cf-zone-setup",
+                        },
+                    )
+                    with urllib.request.urlopen(req, timeout=30) as res:
+                        doc = json.loads(res.read().decode("utf-8", "replace"))
+                    errs = doc.get("errors") or []
+                    if errs:
+                        print("--- %s: GQL error %s" % (
+                            label, brief({"_raw": json.dumps(errs)[:220]})))
+                        continue
+                    zs = ((doc.get("data") or {}).get("viewer") or {}).get("zones") or []
+                    rows = (zs[0].get("httpRequestsAdaptiveGroups") if zs else []) or []
+                    print("--- %s ---" % label)
+                    for r in rows:
+                        d = r.get("dimensions") or {}
+                        vals = " | ".join("%s=%s" % (k, str(v)[:110])
+                                          for k, v in sorted(d.items()) if v is not None)
+                        print("   %-6d %s" % (r.get("count", 0), vals))
+                except Exception as err:
+                    print("--- %s: failed %s" % (label, err))
         print("ANALYTICS COMPLETE - no DNS change")
         return 0
     if ACTION == "activate":
