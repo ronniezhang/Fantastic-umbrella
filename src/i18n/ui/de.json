@@ -16,7 +16,8 @@
   "quote": "Angebot anfordern",
   "mainNav": "Hauptnavigation",
   "language": "Sprache",
-  "languagePicker": "Sprache auswählen"
+  "languagePicker": "Sprache auswählen",
+  "guides": "Kaufberatung"
  },
  "footer": {
   "brandDesc": "Maßgefertigte Taschen- und Faltschirme für B2B-Programme. Guangzhou, Guangdong, China.",
@@ -253,6 +254,22 @@
   "rain-umbrellas": {
    "title": "Lieferant und Exporteur von Regenschirmen",
    "description": "Wir koordinieren Alltags-Regenschirme für Importeure, Supermärkte und Handelsketten – Klapp- und Stockmodelle, einfarbig, bedruckt oder automatisch."
+  },
+  "manufacturer-vs-supplier": {
+   "title": "Hersteller vs. Lieferant | Chinesischen Schirmpartner prüfen",
+   "description": "Werk oder Handel? Unterschiede zwischen Hersteller und Lieferant für Regenschirme in Guangzhou, Prüfunterlagen und OEM/ODM-Fertigung."
+  },
+  "umbrella-fabric-guide": {
+   "title": "Pongee 190T vs. 280T | Leitfaden für Schirmbespannung",
+   "description": "Pongee 190T und 280T für Kompakt-, Geschäfts- und Golfschirme vergleichen: Dichte, Gewicht, Griff, Druck und Spezifikation."
+  },
+  "moq-sampling-inspection": {
+   "title": "MOQ, Muster und Prüfung | Regenschirm-Bestellungen",
+   "description": "Schritt-für-Schritt: MOQ 300 Stück, Muster in 7-15 Tagen, Serie in 25-35 Tagen, AQL-2.5-Prüfung und Zahlungsbedingungen."
+  },
+  "golf-umbrella-buying-guide": {
+   "title": "Golfschirm-Kaufberatung | Großhandel & Firmen",
+   "description": "Bespannungsgröße, Glasfaser- oder Carbon-Gestell, Stoff, Griff und Druck für Golfschirme im Großhandel und Firmenprogrammen richtig wählen."
   }
  },
  "entityCard": {
@@ -332,5 +349,11 @@
   "prev": "Vorheriges Bild",
   "next": "Nächstes Bild",
   "label": "Bild auswählen"
+ },
+ "guides": {
+  "manufacturer": "Hersteller vs. Lieferant",
+  "fabric": "Stoff 190T vs. 280T",
+  "moq": "MOQ, Muster und Prüfung",
+  "golf": "Golfschirm-Auswahl"
  }
 }

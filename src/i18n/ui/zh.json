@@ -16,7 +16,8 @@
   "quote": "获取报价",
   "mainNav": "主导航",
   "language": "语言",
-  "languagePicker": "选择语言"
+  "languagePicker": "选择语言",
+  "guides": "采购指南"
  },
  "footer": {
   "brandDesc": "为 B2B 项目定制折叠伞与便携伞。中国广东广州。",
@@ -253,6 +254,22 @@
   "rain-umbrellas": {
    "title": "晴雨伞供应商与出口商",
    "description": "我们为进口商、超市和连锁零售组织日常雨伞——折叠和直杆款，纯色、印花和自动版本，按您市场的气候和价位配置。"
+  },
+  "manufacturer-vs-supplier": {
+   "title": "雨伞制造商 vs 供应商：如何核验中国雨伞合作方",
+   "description": "工厂还是贸易商？解析广州雨伞制造商与供应商的区别、核验所需文件，以及 OEM/ODM 定制生产如何组织。"
+  },
+  "umbrella-fabric-guide": {
+   "title": "190T vs 280T 碰击布：雨伞伞面面料选型指南",
+   "description": "对比 190T 与 280T 碰击布在便携伞、商务伞与高尔夫伞上的差异，了解密度对重量、手感、印花与规格的影响。"
+  },
+  "moq-sampling-inspection": {
+   "title": "MOQ、打样与验货：定制雨伞下单全流程",
+   "description": "定制雨伞采购全流程：300 支起订、7–15 天打样、25–35 天大货、AQL 2.5 验货、付款方式与贸易术语。"
+  },
+  "golf-umbrella-buying-guide": {
+   "title": "高尔夫伞选型指南：批发与企业定制",
+   "description": "从伞面尺寸、玻纤或碳纤维伞架、面料、手柄到印花工艺，为批发、企业礼品与酒店接待选对高尔夫伞。"
   }
  },
  "entityCard": {
@@ -332,5 +349,11 @@
   "prev": "上一张图片",
   "next": "下一张图片",
   "label": "选择图片"
+ },
+ "guides": {
+  "manufacturer": "制造商 vs 供应商",
+  "fabric": "190T vs 280T 面料",
+  "moq": "MOQ、打样与验货",
+  "golf": "高尔夫伞选型"
  }
 }

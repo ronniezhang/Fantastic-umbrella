@@ -33,7 +33,7 @@ export function jsonLd(value) {
     .replace(/\u2029/g, '\\u2029');
 }
 
-const QUESTION_PREFIX = /^(?:Q|P)\s*\d+\s*[.):：]\s*|^问题\s*\d+\s*[：:]\s*/i;
+const QUESTION_PREFIX = /^(?:Q|P|F)\s*\d+\s*[.):：]\s*|^问题\s*\d+\s*[：:]\s*/i;
 
 /**
  * Build FAQPage from the same text nodes that render the visible FAQ page.
@@ -162,6 +162,51 @@ export function categoryHubSchema(locale, slug, title, description, sourceTexts,
       }
     : null;
   return [collection, faq].filter(Boolean);
+}
+
+/**
+ * GEO Step 2 buying guides: an Article node plus its own FAQPage node.
+ * Questions are located from the English source texts (same node order in
+ * every locale, guaranteed by verify:i18n) and answered from the translated
+ * copy the visitor actually reads. No prices, capacity or certification
+ * claims are added here - everything comes from the visible page.
+ */
+export function buyingGuideSchema(locale, slug, title, description, sourceTexts, translatedTexts) {
+  const url = `${SITE}${localePath(locale, `/${slug}/`)}`;
+  const indices = [];
+  sourceTexts.forEach((text, i) => {
+    if (/^Q\d+\s*[.):]/i.test(cleanText(text))) indices.push(i);
+  });
+  const mainEntity = indices
+    .map((i) => {
+      const name = cleanText(translatedTexts[i]).replace(QUESTION_PREFIX, '');
+      const text = cleanText(translatedTexts[i + 1]);
+      return name && text
+        ? { '@type': 'Question', name, acceptedAnswer: { '@type': 'Answer', text } }
+        : null;
+    })
+    .filter(Boolean);
+  const article = {
+    '@type': 'Article',
+    '@id': `${url}#article`,
+    headline: cleanText(title),
+    description: cleanText(description),
+    url,
+    inLanguage: locale,
+    isPartOf: { '@id': WEBSITE_ID },
+    about: { '@id': ORG_ID },
+    publisher: { '@id': ORG_ID },
+    mainEntityOfPage: url,
+  };
+  const faq = mainEntity.length
+    ? {
+        '@type': 'FAQPage',
+        '@id': `${url}#faq`,
+        inLanguage: locale,
+        mainEntity,
+      }
+    : null;
+  return [article, faq].filter(Boolean);
 }
 
 export function aboutPageSchema(locale, title, description) {

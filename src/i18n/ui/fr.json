@@ -16,7 +16,8 @@
   "quote": "Demander un devis",
   "mainNav": "Navigation principale",
   "language": "Langue",
-  "languagePicker": "Choisir la langue"
+  "languagePicker": "Choisir la langue",
+  "guides": "Guides d'achat"
  },
  "footer": {
   "brandDesc": "Parapluies compacts et pliants sur mesure pour programmes B2B. Guangzhou, Guangdong, Chine.",
@@ -253,6 +254,22 @@
   "rain-umbrellas": {
    "title": "Fournisseur et exportateur de parapluies de pluie",
    "description": "Nous organisons des parapluies de pluie quotidiens pour importateurs, supermarchés et chaînes : modèles pliants et droits, unis, imprimés ou automatiques."
+  },
+  "manufacturer-vs-supplier": {
+   "title": "Fabricant ou fournisseur | Vérifier un partenaire chinois",
+   "description": "Usine ou société commerciale ? Différences entre fabricant et fournisseur de parapluies à Guangzhou, documents à demander et production OEM/ODM."
+  },
+  "umbrella-fabric-guide": {
+   "title": "Pongee 190T vs 280T | Guide de la toile de parapluie",
+   "description": "Comparez le pongee 190T et 280T pour parapluies compacts, d'affaires et de golf : densité, poids, toucher, impression et spécification."
+  },
+  "moq-sampling-inspection": {
+   "title": "MOQ, échantillons et inspection | Commandes de parapluies",
+   "description": "Guide étape par étape : MOQ 300 pièces, échantillon en 7-15 jours, série en 25-35 jours, inspection AQL 2.5 et conditions de paiement."
+  },
+  "golf-umbrella-buying-guide": {
+   "title": "Guide d'achat parapluie de golf | Gros et entreprises",
+   "description": "Choisissez diamètre de toile, structure fibre de verre ou carbone, tissu, poignée et impression pour vos programmes de parapluies de golf."
   }
  },
  "entityCard": {
@@ -332,5 +349,11 @@
   "prev": "Image précédente",
   "next": "Image suivante",
   "label": "Choisir une image"
+ },
+ "guides": {
+  "manufacturer": "Fabricant ou fournisseur",
+  "fabric": "Toile 190T vs 280T",
+  "moq": "MOQ, échantillons et inspection",
+  "golf": "Choisir un parapluie de golf"
  }
 }

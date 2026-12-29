@@ -16,7 +16,8 @@
   "quote": "Request a Quote",
   "mainNav": "Main navigation",
   "language": "Language",
-  "languagePicker": "Select language"
+  "languagePicker": "Select language",
+  "guides": "Buying Guides"
  },
  "footer": {
   "brandDesc": "Custom compact and folding umbrellas for B2B programmes. Guangzhou, Guangdong, China.",
@@ -253,6 +254,22 @@
   "rain-umbrellas": {
    "title": "Rain Umbrella Supplier & Exporter",
    "description": "We coordinate everyday rain umbrellas for importers, supermarkets and retail chains — folding and straight styles in solid, printed and automatic…"
+  },
+  "manufacturer-vs-supplier": {
+   "title": "Manufacturer vs Supplier | Verify a China Umbrella Partner",
+   "description": "Factory or trading company? How to verify a Guangzhou umbrella manufacturer vs supplier, what documents to request, and how OEM/ODM umbrella production works."
+  },
+  "umbrella-fabric-guide": {
+   "title": "190T vs 280T Pongee | Umbrella Canopy Fabric Guide",
+   "description": "Compare 190T and 280T pongee for compact, business and golf umbrellas. Learn how fabric density affects weight, hand-feel, printing and specification."
+  },
+  "moq-sampling-inspection": {
+   "title": "MOQ, Sampling & Inspection | Custom Umbrella Orders",
+   "description": "Step-by-step custom umbrella order guide: 300 pcs MOQ, 7-15 day sampling, 25-35 day bulk production, AQL 2.5 inspection, T/T terms and Incoterms."
+  },
+  "golf-umbrella-buying-guide": {
+   "title": "Golf Umbrella Buying Guide | Wholesale & Corporate",
+   "description": "Choose the right golf umbrella canopy size, fibreglass or carbon-fibre frame, fabric, handle and print method for wholesale, corporate and hotel programmes."
   }
  },
  "entityCard": {
@@ -332,5 +349,11 @@
   "prev": "Previous image",
   "next": "Next image",
   "label": "Choose image"
+ },
+ "guides": {
+  "manufacturer": "Manufacturer vs Supplier",
+  "fabric": "190T vs 280T Fabric",
+  "moq": "MOQ, Sampling & Inspection",
+  "golf": "Golf Umbrella Selection"
  }
 }

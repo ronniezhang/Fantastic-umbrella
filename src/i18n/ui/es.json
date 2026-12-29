@@ -16,7 +16,8 @@
   "quote": "Solicitar presupuesto",
   "mainNav": "Navegación principal",
   "language": "Idioma",
-  "languagePicker": "Seleccionar idioma"
+  "languagePicker": "Seleccionar idioma",
+  "guides": "Guías de compra"
  },
  "footer": {
   "brandDesc": "Paraguas compactos y plegables a medida para programas B2B. Guangzhou, Guangdong, China.",
@@ -253,6 +254,22 @@
   "rain-umbrellas": {
    "title": "Proveedor y exportador de paraguas de lluvia",
    "description": "Gestionamos paraguas de lluvia de uso diario para importadores, supermercados y cadenas de retail: estilos plegables y rectos en versiones lisas,…"
+  },
+  "manufacturer-vs-supplier": {
+   "title": "Fabricante vs Proveedor | Verificar un socio chino de paraguas",
+   "description": "¿Fábrica o empresa comercial? Diferencias entre fabricante y proveedor de paraguas en Guangzhou, documentos de verificación y producción OEM/ODM."
+  },
+  "umbrella-fabric-guide": {
+   "title": "Pongee 190T vs 280T | Guía de tela para paraguas",
+   "description": "Compare pongee 190T y 280T para paraguas compactos, de negocios y de golf: densidad, peso, tacto, impresión y especificación."
+  },
+  "moq-sampling-inspection": {
+   "title": "MOQ, muestras e inspección | Pedidos de paraguas",
+   "description": "Guía paso a paso: MOQ de 300 unidades, muestras en 7-15 días, producción en 25-35 días, inspección AQL 2.5 y condiciones de pago."
+  },
+  "golf-umbrella-buying-guide": {
+   "title": "Guía de compra de paraguas de golf | Mayorista y empresas",
+   "description": "Elija tamaño de copa, estructura de fibra de vidrio o carbono, tela, mango e impresión para paraguas de golf al por mayor y corporativos."
   }
  },
  "entityCard": {
@@ -332,5 +349,11 @@
   "prev": "Imagen anterior",
   "next": "Imagen siguiente",
   "label": "Elegir imagen"
+ },
+ "guides": {
+  "manufacturer": "Fabricante vs Proveedor",
+  "fabric": "Tela 190T vs 280T",
+  "moq": "MOQ, muestras e inspección",
+  "golf": "Selección de paraguas de golf"
  }
 }

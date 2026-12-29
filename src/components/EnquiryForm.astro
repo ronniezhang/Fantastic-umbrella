@@ -40,7 +40,7 @@ const clientI18n = {
 <section class="form-shell" id="enquiry-form">
   <h2>{t.form.title}</h2>
   <p style="margin:0;color:var(--ink-soft);font-size:14px">{t.form.intro}</p>
-  <form id="b2b-enquiry" data-endpoint={endpoint} data-fallback={fallbackEmail} data-i18n={JSON.stringify(clientI18n)}>
+  <form id="b2b-enquiry" data-endpoint={endpoint} data-fallback={fallbackEmail} data-locale={locale} data-i18n={JSON.stringify(clientI18n)}>
     <div class="form-grid">
       <div class="field">
         <label for="full_name">{t.form.fields.full_name} <span class="req">*</span></label>
@@ -173,6 +173,26 @@ const clientI18n = {
       const result = await response.json().catch(() => ({}));
       if (!response.ok || !result.ok) {
         throw new Error(result.message || i18n.couldNotSend || 'We could not send your enquiry. Please try again.');
+      }
+      // GA4 conversion tracking: fire only after /api/enquiry confirms the
+      // email was accepted. generate_lead is the GA4 recommended conversion
+      // event; mark it as a Key Event in GA4 Admin > Events. No PII (name,
+      // email, message) is passed to analytics.
+      try {
+        if (typeof window.gtag === 'function') {
+          window.gtag('event', 'generate_lead', {
+            form_id: 'b2b-enquiry',
+            form_name: 'B2B Umbrella Enquiry',
+            locale: form.dataset.locale || document.documentElement.lang || 'en',
+            page_location: window.location.href,
+            product_interest: payload.product_interest || '',
+            estimated_quantity: payload.estimated_quantity || '',
+            target_market: payload.target_market || '',
+            preferred_incoterm: payload.preferred_incoterm || '',
+          });
+        }
+      } catch (_analyticsError) {
+        // Analytics must never block the enquiry confirmation shown to buyer.
       }
       show('ok', result.message || i18n.received || 'Thank you. Your enquiry has been received.');
       form.reset();

@@ -10,7 +10,7 @@ import hubProducts from '../../data/hub-products.json';
 import { DEFAULT_LOCALE } from '../../i18n/config.mjs';
 import { pageTexts, pageTitle, storyMedia } from '../../i18n/dict.mjs';
 import { localizeHtml, localizeLinks } from '../../i18n/html.mjs';
-import { faqSchema, aboutPageSchema, videoSchema, categoryHubSchema } from '../../i18n/schema.mjs';
+import { faqSchema, aboutPageSchema, videoSchema, categoryHubSchema, buyingGuideSchema } from '../../i18n/schema.mjs';
 import enPages from '../../i18n/pages/en.json';
 
 const { locale = DEFAULT_LOCALE, slug } = Astro.props;
@@ -66,7 +66,23 @@ const hubNodes = HUB_SLUGS.includes(page.slug)
     )
   : [];
 
-const extraNodes = [faqNode, aboutNode, ...mediaNodes, ...hubNodes].filter(Boolean);
+// GEO Step 2 buying guides: each guide gets its own Article + FAQPage nodes.
+const GUIDE_SLUGS = [
+  'manufacturer-vs-supplier', 'umbrella-fabric-guide',
+  'moq-sampling-inspection', 'golf-umbrella-buying-guide',
+];
+const guideNodes = GUIDE_SLUGS.includes(page.slug)
+  ? buyingGuideSchema(
+      locale,
+      page.slug,
+      heading,
+      translated[1] || heading,
+      enPages.pages[page.slug]?.texts || [],
+      translated,
+    )
+  : [];
+
+const extraNodes = [faqNode, aboutNode, ...mediaNodes, ...hubNodes, ...guideNodes].filter(Boolean);
 ---
 <Base seoKey={page.slug} path={`/${page.slug}/`} locale={locale} structuredData={extraNodes}>
   <article class="wrap prose">
