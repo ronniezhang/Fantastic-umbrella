@@ -161,9 +161,15 @@ jobs:
             test "$ok" -eq 1 || { echo "::error::/$l/ never returned the localized page"; exit 1; }
             echo "  /$l/ OK"
           done
-          sitemap=$(curl -s -H 'Cache-Control: no-cache' --max-time 20 \
-            https://fantasticumbrella.com/sitemap.xml)
-          count=$(printf '%s' "$sitemap" | grep -c '<loc>' || true)
           expected=$(python3 -c "import json;print((2+len(json.load(open('src/data/pages.json')))+len(json.load(open('src/data/products.json'))))*5)")
+          count=0
+          for attempt in $(seq 1 12); do
+            sitemap=$(curl -s -H 'Cache-Control: no-cache' --max-time 20 \
+              "https://fantasticumbrella.com/sitemap.xml?cb=$GITHUB_RUN_ID") || sitemap=''
+            count=$(printf '%s' "$sitemap" | grep -c '<loc>' || true)
+            if test "$count" -eq "$expected"; then break; fi
+            echo "Attempt $attempt: live sitemap has $count URLs, expected $expected"
+            sleep 5
+          done
           test "$count" -eq "$expected" || { echo "::error::live sitemap has $count URLs, expected $expected"; exit 1; }
           echo "Live multilingual sitemap OK: $count URLs"
