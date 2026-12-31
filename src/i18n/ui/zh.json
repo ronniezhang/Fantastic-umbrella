@@ -352,7 +352,15 @@
    "fanUndersideYellow": "风扇喷雾伞黄色款，撑开内里伞架视图",
    "fanControlButton": "风扇喷雾伞手柄橙色开关，手指按压细节",
    "fanBottleDetail": "风扇喷雾伞手柄与透明水瓶连接细节",
-   "fanFoldedHandle": "风扇喷雾伞收合状态，手柄正反面与手挽带"
+   "fanFoldedHandle": "风扇喷雾伞收合状态，手柄正反面与手挽带",
+   "reverseMain": "女士反向伞，C 形手柄与反向收合伞面，绿色枫叶印花",
+   "reverseOpenTopBlue": "蓝橙印花反向伞，撑开伞面俯视图",
+   "reverseOpenSidePink": "粉彩印花反向伞，撑开侧视图",
+   "reverseClosedSidePink": "粉彩印花反向伞，反向收合侧视图",
+   "reverseClosedTopPink": "粉彩印花反向伞，反向收合俯视图",
+   "reverseClosedTwo": "深蓝色与粉彩印花反向伞，反向收合并排",
+   "reverseLiningGrey": "灰色反向伞，深色内里与外侧伞面对比",
+   "reverseClosedGrey": "灰色反向伞，反向收合侧视图，可见深色内里"
   },
   "prev": "上一张图片",
   "next": "下一张图片",

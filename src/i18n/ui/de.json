@@ -352,7 +352,15 @@
    "fanUndersideYellow": "Ventilator- und Sprüh-Schirm in Gelb, geöffnet, Unteransicht des Gestells",
    "fanControlButton": "Griff des Ventilator-Schirms, orangefarbener Schalter mit Fingerbetätigung, Detail",
    "fanBottleDetail": "Griff des Ventilator-Schirms mit angeschlossener transparenter Flasche, Detail",
-   "fanFoldedHandle": "Ventilator-Schirm zusammengeklappt, Griff Vorder- und Rückseite mit Handschlaufe"
+   "fanFoldedHandle": "Ventilator-Schirm zusammengeklappt, Griff Vorder- und Rückseite mit Handschlaufe",
+   "reverseMain": "Damen-Rückwärts-Klappschirm, C-Griff und nach außen gefaltetes Schirmdach, grünes Blattmuster",
+   "reverseOpenTopBlue": "Rückwärts-Klappschirm mit blau-orangefarbenem Muster, geöffnet, Draufsicht",
+   "reverseOpenSidePink": "Rückwärts-Klappschirm mit mehrfarbigem rosa Muster, geöffnet, Seitenansicht",
+   "reverseClosedSidePink": "Rückwärts-Klappschirm mit mehrfarbigem rosa Muster, nach außen gefaltet, Seitenansicht",
+   "reverseClosedTopPink": "Rückwärts-Klappschirm mit mehrfarbigem rosa Muster, nach außen gefaltet, Draufsicht",
+   "reverseClosedTwo": "Rückwärts-Klappschirme in Marineblau und mehrfarbigem rosa Muster, nach außen gefaltet, nebeneinander",
+   "reverseLiningGrey": "Rückwärts-Klappschirm in Grau, Vergleich von dunkler Innenbeschichtung und äußerem Schirmdach",
+   "reverseClosedGrey": "Rückwärts-Klappschirm in Grau, nach außen gefaltet, Seitenansicht der dunklen Innenseite"
   },
   "prev": "Vorheriges Bild",
   "next": "Nächstes Bild",

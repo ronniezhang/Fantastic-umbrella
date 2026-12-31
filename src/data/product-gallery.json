@@ -130,5 +130,39 @@
    "file": "/images/products/fan-spray-umbrella-8.jpg",
    "altKey": "fanFoldedHandle"
   }
+ ],
+ "ladies-umbrellas": [
+  {
+   "file": "/images/products/ladies-umbrellas-1.jpg",
+   "altKey": "reverseMain"
+  },
+  {
+   "file": "/images/products/ladies-umbrellas-2.jpg",
+   "altKey": "reverseOpenTopBlue"
+  },
+  {
+   "file": "/images/products/ladies-umbrellas-3.jpg",
+   "altKey": "reverseOpenSidePink"
+  },
+  {
+   "file": "/images/products/ladies-umbrellas-4.jpg",
+   "altKey": "reverseClosedSidePink"
+  },
+  {
+   "file": "/images/products/ladies-umbrellas-5.jpg",
+   "altKey": "reverseClosedTopPink"
+  },
+  {
+   "file": "/images/products/ladies-umbrellas-6.jpg",
+   "altKey": "reverseClosedTwo"
+  },
+  {
+   "file": "/images/products/ladies-umbrellas-7.jpg",
+   "altKey": "reverseLiningGrey"
+  },
+  {
+   "file": "/images/products/ladies-umbrellas-8.jpg",
+   "altKey": "reverseClosedGrey"
+  }
  ]
 }

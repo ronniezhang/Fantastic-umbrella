@@ -352,7 +352,15 @@
    "fanUndersideYellow": "Parapluie ventilateur avec brumisation jaune, ouvert, vue de dessous de la structure",
    "fanControlButton": "Poignée du parapluie ventilateur, interrupteur orange actionné au doigt, détail",
    "fanBottleDetail": "Poignée du parapluie ventilateur avec flacon transparent fixé, détail",
-   "fanFoldedHandle": "Parapluie ventilateur replié, poignée recto-verso et dragonne"
+   "fanFoldedHandle": "Parapluie ventilateur replié, poignée recto-verso et dragonne",
+   "reverseMain": "Parapluie pliant inversé pour dame, poignée en C et verrière repliée vers l’extérieur, imprimé feuilles vertes",
+   "reverseOpenTopBlue": "Parapluie pliant inversé à imprimé bleu et orange, ouvert, vue de dessus",
+   "reverseOpenSidePink": "Parapluie pliant inversé à imprimé multicolore rose, ouvert, vue de côté",
+   "reverseClosedSidePink": "Parapluie pliant inversé à imprimé multicolore rose, replié vers l’extérieur, vue de côté",
+   "reverseClosedTopPink": "Parapluie pliant inversé à imprimé multicolore rose, replié vers l’extérieur, vue de dessus",
+   "reverseClosedTwo": "Parapluies pliants inversés bleu marine et imprimé multicolore rose, repliés vers l’extérieur, côte à côte",
+   "reverseLiningGrey": "Parapluie pliant inversé gris, comparaison de la doublure intérieure sombre et de la verrière extérieure",
+   "reverseClosedGrey": "Parapluie pliant inversé gris, replié vers l’extérieur, vue de côté de la doublure intérieure sombre"
   },
   "prev": "Image précédente",
   "next": "Image suivante",

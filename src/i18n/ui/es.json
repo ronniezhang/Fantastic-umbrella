@@ -352,7 +352,15 @@
    "fanUndersideYellow": "Paraguas ventilador con pulverizador amarillo, abierto, vista inferior de la estructura",
    "fanControlButton": "Mango del paraguas ventilador, interruptor naranja pulsado con el dedo, detalle",
    "fanBottleDetail": "Mango del paraguas ventilador con botella transparente acoplada, detalle",
-   "fanFoldedHandle": "Paraguas ventilador plegado, mango por ambas caras y correa de muñeca"
+   "fanFoldedHandle": "Paraguas ventilador plegado, mango por ambas caras y correa de muñeca",
+   "reverseMain": "Paraguas plegable invertido de señora, mango en C y copa cerrada hacia fuera, estampado de hojas verdes",
+   "reverseOpenTopBlue": "Paraguas plegable invertido con estampado azul y naranja, abierto, vista superior",
+   "reverseOpenSidePink": "Paraguas plegable invertido con estampado multicolor rosa, abierto, vista lateral",
+   "reverseClosedSidePink": "Paraguas plegable invertido con estampado multicolor rosa, cerrado hacia fuera, vista lateral",
+   "reverseClosedTopPink": "Paraguas plegable invertido con estampado multicolor rosa, cerrado hacia fuera, vista superior",
+   "reverseClosedTwo": "Paraguas plegables invertidos en azul marino y estampado multicolor rosa, cerrados hacia fuera, en fila",
+   "reverseLiningGrey": "Paraguas plegable invertido gris, comparación del forro interior oscuro y la copa exterior",
+   "reverseClosedGrey": "Paraguas plegable invertido gris, cerrado hacia fuera, vista lateral del forro interior oscuro"
   },
   "prev": "Imagen anterior",
   "next": "Imagen siguiente",

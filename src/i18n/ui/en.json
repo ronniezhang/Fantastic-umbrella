@@ -352,7 +352,15 @@
    "fanUndersideYellow": "Fan-spray umbrella in yellow, open, underside and frame view",
    "fanControlButton": "Fan-spray umbrella handle, orange control switch, finger pressing detail",
    "fanBottleDetail": "Fan-spray umbrella handle with transparent bottle attachment, detail",
-   "fanFoldedHandle": "Fan-spray umbrella folded, handle front and back with wrist strap"
+   "fanFoldedHandle": "Fan-spray umbrella folded, handle front and back with wrist strap",
+   "reverseMain": "Ladies' reverse-folding umbrella, C-shaped handle and closed inside-out canopy, green leaf print",
+   "reverseOpenTopBlue": "Reverse-folding umbrella with blue and orange print, open, top view",
+   "reverseOpenSidePink": "Reverse-folding umbrella with multicolour pink print, open, side view",
+   "reverseClosedSidePink": "Reverse-folding umbrella with multicolour pink print, closed inside-out, side view",
+   "reverseClosedTopPink": "Reverse-folding umbrella with multicolour pink print, closed inside-out, top view",
+   "reverseClosedTwo": "Reverse-folding umbrellas in navy and multicolour pink print, closed inside-out, side by side",
+   "reverseLiningGrey": "Reverse-folding umbrella in grey, dark inner lining and outer canopy comparison",
+   "reverseClosedGrey": "Reverse-folding umbrella in grey, closed inside-out, side view showing dark inner lining"
   },
   "prev": "Previous image",
   "next": "Next image",
