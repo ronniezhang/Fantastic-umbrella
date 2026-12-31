@@ -344,7 +344,15 @@
    "cfShaft": "Carbon-fibre weave on umbrella shaft, detail",
    "cfFrame": "Golf umbrella ribs and centre shaft, close-up",
    "cfColour": "Two-tone custom canopy colour option, open umbrella",
-   "cfSpecDrawing": "Size drawing: 123 cm open diameter, 93 cm closed length"
+   "cfSpecDrawing": "Size drawing: 123 cm open diameter, 93 cm closed length",
+   "fanFourColors": "Fan-spray umbrella in four colours, folded, side by side",
+   "fanOpenSideYellow": "Fan-spray umbrella in yellow, open, side view",
+   "fanOpenSideBlue": "Fan-spray umbrella in blue, open, side view",
+   "fanOpenTopGrey": "Fan-spray umbrella in grey, open, top view of canopy",
+   "fanUndersideYellow": "Fan-spray umbrella in yellow, open, underside and frame view",
+   "fanControlButton": "Fan-spray umbrella handle, orange control switch, finger pressing detail",
+   "fanBottleDetail": "Fan-spray umbrella handle with transparent bottle attachment, detail",
+   "fanFoldedHandle": "Fan-spray umbrella folded, handle front and back with wrist strap"
   },
   "prev": "Previous image",
   "next": "Next image",

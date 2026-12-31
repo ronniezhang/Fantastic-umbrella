@@ -344,7 +344,15 @@
    "cfShaft": "Tissage en fibre de carbone sur le mât, détail",
    "cfFrame": "Baleines et mât central du parapluie de golf, gros plan",
    "cfColour": "Option de verrière bicolore personnalisée, parapluie ouvert",
-   "cfSpecDrawing": "Schéma de dimensions : verrière 123 cm, longueur repliée 93 cm"
+   "cfSpecDrawing": "Schéma de dimensions : verrière 123 cm, longueur repliée 93 cm",
+   "fanFourColors": "Parapluie ventilateur avec brumisation en quatre couleurs, replié, côte à côte",
+   "fanOpenSideYellow": "Parapluie ventilateur avec brumisation jaune, ouvert, vue de côté",
+   "fanOpenSideBlue": "Parapluie ventilateur avec brumisation bleu, ouvert, vue de côté",
+   "fanOpenTopGrey": "Parapluie ventilateur avec brumisation gris, ouvert, vue de dessus de la verrière",
+   "fanUndersideYellow": "Parapluie ventilateur avec brumisation jaune, ouvert, vue de dessous de la structure",
+   "fanControlButton": "Poignée du parapluie ventilateur, interrupteur orange actionné au doigt, détail",
+   "fanBottleDetail": "Poignée du parapluie ventilateur avec flacon transparent fixé, détail",
+   "fanFoldedHandle": "Parapluie ventilateur replié, poignée recto-verso et dragonne"
   },
   "prev": "Image précédente",
   "next": "Image suivante",

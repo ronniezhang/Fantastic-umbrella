@@ -96,5 +96,39 @@
    "file": "/images/products/carbon-fibre-golf-umbrella-spec.png",
    "altKey": "cfSpecDrawing"
   }
+ ],
+ "fan-spray-umbrella": [
+  {
+   "file": "/images/products/fan-spray-umbrella-1.jpg",
+   "altKey": "fanFourColors"
+  },
+  {
+   "file": "/images/products/fan-spray-umbrella-2.jpg",
+   "altKey": "fanOpenSideYellow"
+  },
+  {
+   "file": "/images/products/fan-spray-umbrella-3.jpg",
+   "altKey": "fanOpenSideBlue"
+  },
+  {
+   "file": "/images/products/fan-spray-umbrella-4.jpg",
+   "altKey": "fanOpenTopGrey"
+  },
+  {
+   "file": "/images/products/fan-spray-umbrella-5.jpg",
+   "altKey": "fanUndersideYellow"
+  },
+  {
+   "file": "/images/products/fan-spray-umbrella-6.jpg",
+   "altKey": "fanControlButton"
+  },
+  {
+   "file": "/images/products/fan-spray-umbrella-7.jpg",
+   "altKey": "fanBottleDetail"
+  },
+  {
+   "file": "/images/products/fan-spray-umbrella-8.jpg",
+   "altKey": "fanFoldedHandle"
+  }
  ]
 }

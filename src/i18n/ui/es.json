@@ -344,7 +344,15 @@
    "cfShaft": "Tejido de fibra de carbono en el mástil, detalle",
    "cfFrame": "Varillas y mástil central del paraguas de golf, primer plano",
    "cfColour": "Opción de color de copa bicolor personalizada, paraguas abierto",
-   "cfSpecDrawing": "Dibujo de medidas: copa de 123 cm, longitud plegada de 93 cm"
+   "cfSpecDrawing": "Dibujo de medidas: copa de 123 cm, longitud plegada de 93 cm",
+   "fanFourColors": "Paraguas ventilador con pulverizador en cuatro colores, plegado, en fila",
+   "fanOpenSideYellow": "Paraguas ventilador con pulverizador amarillo, abierto, vista lateral",
+   "fanOpenSideBlue": "Paraguas ventilador con pulverizador azul, abierto, vista lateral",
+   "fanOpenTopGrey": "Paraguas ventilador con pulverizador gris, abierto, vista superior de la copa",
+   "fanUndersideYellow": "Paraguas ventilador con pulverizador amarillo, abierto, vista inferior de la estructura",
+   "fanControlButton": "Mango del paraguas ventilador, interruptor naranja pulsado con el dedo, detalle",
+   "fanBottleDetail": "Mango del paraguas ventilador con botella transparente acoplada, detalle",
+   "fanFoldedHandle": "Paraguas ventilador plegado, mango por ambas caras y correa de muñeca"
   },
   "prev": "Imagen anterior",
   "next": "Imagen siguiente",

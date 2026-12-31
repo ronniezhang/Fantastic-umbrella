@@ -344,7 +344,15 @@
    "cfShaft": "Carbonfaser-Gewebe am Schaft, Detail",
    "cfFrame": "Rippen und Mittelstange des Golfschirms, Nahaufnahme",
    "cfColour": "Zweifarbige Wunschfarbe des Schirmdachs, geöffneter Schirm",
-   "cfSpecDrawing": "Maßzeichnung: 123 cm Schirmdach, 93 cm zusammengeklappt"
+   "cfSpecDrawing": "Maßzeichnung: 123 cm Schirmdach, 93 cm zusammengeklappt",
+   "fanFourColors": "Ventilator- und Sprüh-Schirm in vier Farben, zusammengeklappt, nebeneinander",
+   "fanOpenSideYellow": "Ventilator- und Sprüh-Schirm in Gelb, geöffnet, Seitenansicht",
+   "fanOpenSideBlue": "Ventilator- und Sprüh-Schirm in Blau, geöffnet, Seitenansicht",
+   "fanOpenTopGrey": "Ventilator- und Sprüh-Schirm in Grau, geöffnet, Draufsicht auf das Schirmdach",
+   "fanUndersideYellow": "Ventilator- und Sprüh-Schirm in Gelb, geöffnet, Unteransicht des Gestells",
+   "fanControlButton": "Griff des Ventilator-Schirms, orangefarbener Schalter mit Fingerbetätigung, Detail",
+   "fanBottleDetail": "Griff des Ventilator-Schirms mit angeschlossener transparenter Flasche, Detail",
+   "fanFoldedHandle": "Ventilator-Schirm zusammengeklappt, Griff Vorder- und Rückseite mit Handschlaufe"
   },
   "prev": "Vorheriges Bild",
   "next": "Nächstes Bild",
